@@ -1,0 +1,17 @@
+/build/
+/dist/
+/.v8-project.json
+/.mcp.json
+/.claude/
+/.v8-xsd/
+*.1CD
+*.1CL
+*.dt
+*.cf
+*.cfe
+*.epf
+*.erf
+*.log
+__pycache__/
+.DS_Store
+Thumbs.db

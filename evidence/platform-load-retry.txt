@@ -1,0 +1,3 @@
+Executing full configuration load...
+Running: 1cv8.exe DESIGNER /F "<PROJECT_ROOT>\build\probe-db" /LoadConfigFromFiles "<PROJECT_ROOT>\build\probe-src" -Format Hierarchical /Out "<USERPROFILE>\AppData\Local\Temp\db_load_xml_1931112201\load_log.txt" /DisableStartupDialogs
+Load completed successfully

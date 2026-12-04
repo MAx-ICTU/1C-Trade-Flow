@@ -1,0 +1,6 @@
+Running: 1cv8.exe CREATEINFOBASE File="<PROJECT_ROOT>\build\probe-db" /Out "<USERPROFILE>\AppData\Local\Temp\db_create_291670653\create_log.txt" /DisableStartupDialogs
+Information base created successfully: <PROJECT_ROOT>\build\probe-db
+--- Log ---
+Создание информационной базы ("File="<PROJECT_ROOT>\build\probe-db";Locale = "ru_RU";") успешно завершено
+
+--- End ---

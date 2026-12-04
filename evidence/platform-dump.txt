@@ -1,0 +1,5 @@
+Created output directory: <PROJECT_ROOT>\build\probe-roundtrip
+Executing full configuration dump...
+Running: 1cv8.exe DESIGNER /F "<PROJECT_ROOT>\build\probe-db" /DumpConfigToFiles "<PROJECT_ROOT>\build\probe-roundtrip" -Format Hierarchical /Out "<USERPROFILE>\AppData\Local\Temp\db_dump_xml_1670644958\dump_log.txt" /DisableStartupDialogs
+Dump completed successfully
+Configuration dumped to: <PROJECT_ROOT>\build\probe-roundtrip

@@ -1,0 +1,10 @@
+System.Management.Automation.MethodInvocationException: Исключение при вызове "Connect" с "1" аргументами: "Библиотека не зарегистрирована. (Исключение из HRESULT: 0x8002801D (TYPE_E_LIBNOTREGISTERED))" ---> System.Runtime.InteropServices.COMException: Библиотека не зарегистрирована. (Исключение из HRESULT: 0x8002801D (TYPE_E_LIBNOTREGISTERED))
+   в System.RuntimeType.InvokeDispMethod(String name, BindingFlags invokeAttr, Object target, Object[] args, Boolean[] byrefModifiers, Int32 culture, String[] namedParameters)
+   в System.RuntimeType.InvokeMember(String name, BindingFlags bindingFlags, Binder binder, Object target, Object[] providedArgs, ParameterModifier[] modifiers, CultureInfo culture, String[] namedParams)
+   в TradeProbe.Connect(String path)
+   в CallSite.Target(Closure , CallSite , Type , Object )
+   --- Конец трассировки внутреннего стека исключений ---
+   в System.Management.Automation.ExceptionHandlingOps.CheckActionPreference(FunctionContext funcContext, Exception exception)
+   в System.Management.Automation.Interpreter.ActionCallInstruction`2.Run(InterpretedFrame frame)
+   в System.Management.Automation.Interpreter.EnterTryCatchFinallyInstruction.Run(InterpretedFrame frame)
+   в System.Management.Automation.Interpreter.EnterTryCatchFinallyInstruction.Run(InterpretedFrame frame)

@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-04",
+  "platform": "8.3.27.2342",
+  "configurationFormat": "2.20",
+  "compatibilityMode": "Version8_3_27",
+  "scope": "Empty configuration, not application acceptance",
+  "results": [
+    { "operation": "CREATEINFOBASE", "status": "passed", "evidence": "platform-create.txt" },
+    { "operation": "cf-validate", "status": "passed", "evidence": "probe-xml-validation.txt" },
+    { "operation": "LoadConfigFromFiles sandbox attempt", "status": "failed", "reason": "Access denied to platform AppData cache", "evidence": "platform-load.txt" },
+    { "operation": "LoadConfigFromFiles retry with cache access", "status": "passed", "evidence": "platform-load-retry.txt" },
+    { "operation": "UpdateDBCfg", "status": "passed", "evidence": "platform-update.txt" },
+    { "operation": "CheckConfig -Server -ThinClient -ExternalConnection", "status": "passed", "exitCode": 0, "evidence": "platform-check.txt" },
+    { "operation": "DumpConfigToFiles", "status": "passed", "evidence": "platform-dump.txt" }
+  ]
+}

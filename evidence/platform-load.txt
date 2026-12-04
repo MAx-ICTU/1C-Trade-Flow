@@ -1,0 +1,7 @@
+Executing full configuration load...
+Running: 1cv8.exe DESIGNER /F "<PROJECT_ROOT>\build\probe-db" /LoadConfigFromFiles "<PROJECT_ROOT>\build\probe-src" -Format Hierarchical /Out "<USERPROFILE>\AppData\Local\Temp\db_load_xml_406590531\load_log.txt" /DisableStartupDialogs
+Error loading configuration (code: 1)
+--- Log ---
+Ошибка доступа к файлу '<USERPROFILE>\AppData\Local\1C\1cv8\73ef5e43-d47b-4cc6-8673-187a0f431e79'. 5(0x00000005): Отказано в доступе. 
+
+--- End ---

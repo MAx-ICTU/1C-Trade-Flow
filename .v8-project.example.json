@@ -1,0 +1,8 @@
+{
+  "v8path": "C:\\Program Files (x86)\\1cv8\\8.3.27.2342\\bin",
+  "databases": [
+    { "id": "dev", "name": "Торговый контур — разработка", "type": "file", "path": "build/dev-db", "configSrc": "src", "branches": ["main"] },
+    { "id": "restored", "name": "Проверка итогового DT", "type": "file", "path": "build/restored-db" }
+  ],
+  "default": "dev"
+}

@@ -1,0 +1,10 @@
+Running: 1cv8.exe DESIGNER /F "<PROJECT_ROOT>\build\probe-db" /UpdateDBCfg /Out "<USERPROFILE>\AppData\Local\Temp\db_update_324983865\update_log.txt" /DisableStartupDialogs
+Database configuration updated successfully
+--- Log ---
+Сбор служебной информации...
+
+Принятие изменений...
+
+Обновление конфигурации успешно завершено
+
+--- End ---
