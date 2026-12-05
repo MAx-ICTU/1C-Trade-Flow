@@ -1,0 +1,13 @@
+{
+  "type": "Catalog",
+  "name": "Договоры",
+  "descriptionLength": 150,
+  "codeLength": 12,
+  "checkUnique": true,
+  "attributes": [
+    "Организация: CatalogRef.Организации | req",
+    "Контрагент: CatalogRef.Контрагенты | req",
+    "НомерДоговора: String(40)",
+    "ДатаДоговора: Date"
+  ]
+}

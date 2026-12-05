@@ -1,0 +1,15 @@
+{
+  "type": "AccumulationRegister",
+  "name": "Расчеты",
+  "dimensions": [
+    "Организация: CatalogRef.Организации",
+    "Контрагент: CatalogRef.Контрагенты",
+    "Договор: CatalogRef.Договоры",
+    "ОснованиеРасчетов: DefinedType.УчетныйДокумент",
+    "ВидРасчетов: String(30)"
+  ],
+  "resources": [
+    "Сумма: Number(18,2)"
+  ],
+  "registerType": "Balance"
+}

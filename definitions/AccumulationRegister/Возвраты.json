@@ -1,0 +1,15 @@
+{
+  "type": "AccumulationRegister",
+  "name": "Возвраты",
+  "dimensions": [
+    "Реализация: DocumentRef.РеализацияТоваров",
+    "СтрокаРеализации: String(36)"
+  ],
+  "resources": [
+    "Количество: Number(18,3)",
+    "Себестоимость: Number(18,2)",
+    "СуммаБезНДС: Number(18,2)",
+    "НДС: Number(18,2)"
+  ],
+  "registerType": "Turnovers"
+}

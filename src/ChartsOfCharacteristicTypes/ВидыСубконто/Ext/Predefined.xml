@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="PlanOfCharacteristicKindPredefinedItems" version="2.20" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config">
+	<Item id="00edc855-afbf-49c4-a798-0d5cbe257cfe">
+		<Name>Номенклатура</Name>
+		<Code />
+		<Description>Номенклатура</Description>
+		<Type>
+			<v8:Type xmlns:d5p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d5p1:CatalogRef.Номенклатура</v8:Type>
+		</Type>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="28d999a2-6d9b-4549-819c-1edc5594b1c4">
+		<Name>Склады</Name>
+		<Code />
+		<Description>Склады</Description>
+		<Type>
+			<v8:Type xmlns:d5p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d5p1:CatalogRef.Склады</v8:Type>
+		</Type>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="858c20dd-5a60-4b6d-a4f7-66e56e32dab1">
+		<Name>Контрагенты</Name>
+		<Code />
+		<Description>Контрагенты</Description>
+		<Type>
+			<v8:Type xmlns:d5p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d5p1:CatalogRef.Контрагенты</v8:Type>
+		</Type>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="89fe1bbc-54d5-4990-8e3e-834ba76fc35a">
+		<Name>Договоры</Name>
+		<Code />
+		<Description>Договоры</Description>
+		<Type>
+			<v8:Type xmlns:d5p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d5p1:CatalogRef.Договоры</v8:Type>
+		</Type>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="cd65d6b7-fcbf-42ad-849b-006fb13c5253">
+		<Name>ДокументыРасчетов</Name>
+		<Code />
+		<Description>Документы расчетов</Description>
+		<Type>
+			<v8:TypeSet>cfg:DefinedType.УчетныйДокумент</v8:TypeSet>
+		</Type>
+		<IsFolder>false</IsFolder>
+	</Item>
+</PredefinedData>

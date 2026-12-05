@@ -1,0 +1,11 @@
+{
+  "type": "Catalog",
+  "name": "Номенклатура",
+  "descriptionLength": 150,
+  "codeLength": 12,
+  "checkUnique": true,
+  "attributes": [
+    "ЕдиницаИзмерения: CatalogRef.ЕдиницыИзмерения | req",
+    "Артикул: String(30)"
+  ]
+}

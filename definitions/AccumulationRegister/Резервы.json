@@ -1,0 +1,15 @@
+{
+  "type": "AccumulationRegister",
+  "name": "Резервы",
+  "dimensions": [
+    "Организация: CatalogRef.Организации",
+    "Склад: CatalogRef.Склады",
+    "Номенклатура: CatalogRef.Номенклатура",
+    "Заказ: DocumentRef.ЗаказПокупателя",
+    "СтрокаЗаказа: String(36)"
+  ],
+  "resources": [
+    "Количество: Number(18,3)"
+  ],
+  "registerType": "Balance"
+}

@@ -1,0 +1,241 @@
+{
+  "columns": 10,
+  "page": "A4-landscape",
+  "columnWidths": {
+    "1": "0.4x",
+    "2": "4x",
+    "3": "0.6x",
+    "4": "0.6x",
+    "5": "0.8x",
+    "6": "0.9x",
+    "7": "0.7x",
+    "8-10": "1x"
+  },
+  "fonts": {
+    "default": {
+      "face": "Arial",
+      "size": 9
+    },
+    "bold": {
+      "face": "Arial",
+      "size": 9,
+      "bold": true
+    },
+    "title": {
+      "face": "Arial",
+      "size": 14,
+      "bold": true
+    }
+  },
+  "styles": {
+    "title": {
+      "font": "title",
+      "textPlacement": "Wrap"
+    },
+    "header": {
+      "font": "bold",
+      "border": "Solid",
+      "textPlacement": "Wrap",
+      "horizontalAlignment": "Center",
+      "verticalAlignment": "Center"
+    },
+    "text": {
+      "textPlacement": "Wrap",
+      "verticalAlignment": "Top"
+    },
+    "cell": {
+      "border": "Solid",
+      "textPlacement": "Wrap",
+      "verticalAlignment": "Top"
+    },
+    "money": {
+      "border": "Solid",
+      "horizontalAlignment": "Right",
+      "format": "ЧЦ=15;ЧДЦ=2"
+    },
+    "quantity": {
+      "border": "Solid",
+      "horizontalAlignment": "Right",
+      "format": "ЧЦ=15;ЧДЦ=3"
+    },
+    "price": {
+      "border": "Solid",
+      "horizontalAlignment": "Right",
+      "format": "ЧЦ=15;ЧДЦ=4"
+    },
+    "total": {
+      "font": "bold",
+      "topBorder": "Solid",
+      "horizontalAlignment": "Right",
+      "format": "ЧЦ=15;ЧДЦ=2"
+    }
+  },
+  "footer": {
+    "center": "Стр. [&НомерСтраницы] из [&СтраницВсего]"
+  },
+  "printSettings": {
+    "pageOrientation": "Landscape",
+    "fitToPage": true,
+    "leftMargin": 500,
+    "rightMargin": 500,
+    "topMargin": 500,
+    "bottomMargin": 500
+  },
+  "areas": [
+    {
+      "name": "Заголовок",
+      "rows": [
+        {
+          "height": 26,
+          "cells": [
+            {
+              "col": 1,
+              "span": 10,
+              "style": "title",
+              "template": "Акт сверки взаимных расчётов за [Период]"
+            }
+          ]
+        },
+        {
+          "height": 20,
+          "cells": [
+            {
+              "col": 1,
+              "span": 10,
+              "style": "text",
+              "template": "Между [Организация] и [Контрагент] по договору [Договор]"
+            }
+          ]
+        },
+        {
+          "height": 20,
+          "cells": [
+            {
+              "col": 1,
+              "span": 10,
+              "style": "text",
+              "template": "Сальдо на начало: [НачальныйБаланс] руб. (положительное - задолженность контрагента, отрицательное - задолженность организации)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ШапкаТаблицы",
+      "rows": [
+        {
+          "height": 32,
+          "rowStyle": "header",
+          "cells": [
+            {
+              "col": 1,
+              "span": 2,
+              "text": "Дата"
+            },
+            {
+              "col": 3,
+              "span": 4,
+              "text": "Документ"
+            },
+            {
+              "col": 7,
+              "span": 2,
+              "text": "Дебет, руб."
+            },
+            {
+              "col": 9,
+              "span": 2,
+              "text": "Кредит, руб."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Строка",
+      "rows": [
+        {
+          "rowStyle": "cell",
+          "cells": [
+            {
+              "col": 1,
+              "span": 2,
+              "param": "Дата"
+            },
+            {
+              "col": 3,
+              "span": 4,
+              "param": "Документ"
+            },
+            {
+              "col": 7,
+              "span": 2,
+              "param": "Дебет",
+              "style": "money"
+            },
+            {
+              "col": 9,
+              "span": 2,
+              "param": "Кредит",
+              "style": "money"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Итого",
+      "rows": [
+        {
+          "height": 24,
+          "cells": [
+            {
+              "col": 1,
+              "span": 10,
+              "style": "total",
+              "template": "Оборот дебет [Дебет], кредит [Кредит]; сальдо на конец [КонечныйБаланс] руб."
+            }
+          ]
+        },
+        {
+          "height": 20,
+          "cells": [
+            {
+              "col": 1,
+              "span": 10,
+              "style": "text",
+              "template": "По данным [Организация]: положительное сальдо - задолженность контрагента; отрицательное - задолженность организации."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Подписи",
+      "rows": [
+        {
+          "height": 20,
+          "cells": [
+            {
+              "col": 1,
+              "span": 10,
+              "style": "text",
+              "template": "От [Организация]: [ДолжностьОтпустившего] _________________ [ФИООтпустившего]"
+            }
+          ]
+        },
+        {
+          "height": 20,
+          "cells": [
+            {
+              "col": 1,
+              "span": 10,
+              "style": "text",
+              "template": "От [Контрагент]: [ДолжностьПолучившего] _________________ [ФИОПолучившего]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

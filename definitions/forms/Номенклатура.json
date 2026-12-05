@@ -1,0 +1,33 @@
+{
+  "title": "",
+  "attributes": [
+    {
+      "name": "Объект",
+      "type": "CatalogObject.Номенклатура",
+      "main": true
+    }
+  ],
+  "elements": [
+    {
+      "input": "Наименование",
+      "path": "Объект.Наименование",
+      "readOnly": false
+    },
+    {
+      "input": "Код",
+      "path": "Объект.Код",
+      "readOnly": false
+    },
+    {
+      "input": "ЕдиницаИзмерения",
+      "path": "Объект.ЕдиницаИзмерения",
+      "readOnly": false
+    },
+    {
+      "input": "Артикул",
+      "path": "Объект.Артикул",
+      "readOnly": false
+    }
+  ],
+  "commands": []
+}

@@ -1,0 +1,17 @@
+{
+  "type": "AccumulationRegister",
+  "name": "НДС",
+  "dimensions": [
+    "Организация: CatalogRef.Организации",
+    "ВидСобытия: String(30)",
+    "Основание: DefinedType.УчетныйДокумент",
+    "СчетФактура: DefinedType.УчетныйДокумент",
+    "ИдентификаторСобытия: String(150)",
+    "Ставка: Number(5,2)"
+  ],
+  "resources": [
+    "База: Number(18,2)",
+    "НДС: Number(18,2)"
+  ],
+  "registerType": "Turnovers"
+}

@@ -1,0 +1,43 @@
+{
+  "title": "",
+  "attributes": [
+    {
+      "name": "Объект",
+      "type": "CatalogObject.Договоры",
+      "main": true
+    }
+  ],
+  "elements": [
+    {
+      "input": "Наименование",
+      "path": "Объект.Наименование",
+      "readOnly": false
+    },
+    {
+      "input": "Код",
+      "path": "Объект.Код",
+      "readOnly": false
+    },
+    {
+      "input": "Организация",
+      "path": "Объект.Организация",
+      "readOnly": false
+    },
+    {
+      "input": "Контрагент",
+      "path": "Объект.Контрагент",
+      "readOnly": false
+    },
+    {
+      "input": "НомерДоговора",
+      "path": "Объект.НомерДоговора",
+      "readOnly": false
+    },
+    {
+      "input": "ДатаДоговора",
+      "path": "Объект.ДатаДоговора",
+      "readOnly": false
+    }
+  ],
+  "commands": []
+}

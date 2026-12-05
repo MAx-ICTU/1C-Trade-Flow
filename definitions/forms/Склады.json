@@ -1,0 +1,38 @@
+{
+  "title": "",
+  "attributes": [
+    {
+      "name": "Объект",
+      "type": "CatalogObject.Склады",
+      "main": true
+    }
+  ],
+  "elements": [
+    {
+      "input": "Наименование",
+      "path": "Объект.Наименование",
+      "readOnly": false
+    },
+    {
+      "input": "Код",
+      "path": "Объект.Код",
+      "readOnly": false
+    },
+    {
+      "input": "Организация",
+      "path": "Объект.Организация",
+      "readOnly": false
+    },
+    {
+      "input": "Адрес",
+      "path": "Объект.Адрес",
+      "readOnly": false
+    },
+    {
+      "input": "Ответственный",
+      "path": "Объект.Ответственный",
+      "readOnly": false
+    }
+  ],
+  "commands": []
+}

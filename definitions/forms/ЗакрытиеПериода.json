@@ -1,0 +1,44 @@
+{
+  "title": "",
+  "attributes": [
+    {
+      "name": "Объект",
+      "type": "DocumentObject.ЗакрытиеПериода",
+      "main": true
+    }
+  ],
+  "elements": [
+    {
+      "group": "horizontalIfPossible",
+      "name": "ГруппаШапка",
+      "children": [
+        {
+          "input": "Номер",
+          "path": "Объект.Номер",
+          "readOnly": false
+        },
+        {
+          "input": "Дата",
+          "path": "Объект.Дата",
+          "readOnly": false
+        },
+        {
+          "input": "Организация",
+          "path": "Объект.Организация",
+          "readOnly": false
+        },
+        {
+          "input": "МесяцЗакрытия",
+          "path": "Объект.МесяцЗакрытия",
+          "readOnly": false
+        }
+      ]
+    },
+    {
+      "input": "Комментарий",
+      "path": "Объект.Комментарий",
+      "readOnly": false
+    }
+  ],
+  "commands": []
+}

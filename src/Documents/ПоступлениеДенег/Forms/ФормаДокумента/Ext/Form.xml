@@ -1,0 +1,126 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+		<UsualGroup name="ГруппаШапка" id="1">
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаШапкаРасширеннаяПодсказка" id="2"/>
+			<ChildItems>
+				<InputField name="Номер" id="3">
+					<DataPath>Объект.Номер</DataPath>
+					<ContextMenu name="НомерКонтекстноеМеню" id="4"/>
+					<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="5"/>
+				</InputField>
+				<InputField name="Дата" id="6">
+					<DataPath>Объект.Дата</DataPath>
+					<ContextMenu name="ДатаКонтекстноеМеню" id="7"/>
+					<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="8"/>
+				</InputField>
+				<InputField name="Организация" id="9">
+					<DataPath>Объект.Организация</DataPath>
+					<ContextMenu name="ОрганизацияКонтекстноеМеню" id="10"/>
+					<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="11"/>
+				</InputField>
+				<InputField name="Контрагент" id="12">
+					<DataPath>Объект.Контрагент</DataPath>
+					<ContextMenu name="КонтрагентКонтекстноеМеню" id="13"/>
+					<ExtendedTooltip name="КонтрагентРасширеннаяПодсказка" id="14"/>
+				</InputField>
+				<InputField name="Договор" id="15">
+					<DataPath>Объект.Договор</DataPath>
+					<ContextMenu name="ДоговорКонтекстноеМеню" id="16"/>
+					<ExtendedTooltip name="ДоговорРасширеннаяПодсказка" id="17"/>
+				</InputField>
+				<InputField name="БанковскийСчет" id="18">
+					<DataPath>Объект.БанковскийСчет</DataPath>
+					<ContextMenu name="БанковскийСчетКонтекстноеМеню" id="19"/>
+					<ExtendedTooltip name="БанковскийСчетРасширеннаяПодсказка" id="20"/>
+				</InputField>
+				<InputField name="ВидОперации" id="21">
+					<DataPath>Объект.ВидОперации</DataPath>
+					<ContextMenu name="ВидОперацииКонтекстноеМеню" id="22"/>
+					<ExtendedTooltip name="ВидОперацииРасширеннаяПодсказка" id="23"/>
+				</InputField>
+				<InputField name="Сумма" id="24">
+					<DataPath>Объект.Сумма</DataPath>
+					<ContextMenu name="СуммаКонтекстноеМеню" id="25"/>
+					<ExtendedTooltip name="СуммаРасширеннаяПодсказка" id="26"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<Table name="Распределение" id="27">
+			<ChangeRowSet>true</ChangeRowSet>
+			<DataPath>Объект.Распределение</DataPath>
+			<ContextMenu name="РаспределениеКонтекстноеМеню" id="28"/>
+			<AutoCommandBar name="РаспределениеКоманднаяПанель" id="29"/>
+			<ExtendedTooltip name="РаспределениеРасширеннаяПодсказка" id="30"/>
+			<SearchStringAddition name="РаспределениеСтрокаПоиска" id="31">
+				<AdditionSource>
+					<Item>Распределение</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="РаспределениеСтрокаПоискаКонтекстноеМеню" id="32"/>
+				<ExtendedTooltip name="РаспределениеСтрокаПоискаРасширеннаяПодсказка" id="33"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="РаспределениеСостояниеПросмотра" id="34">
+				<AdditionSource>
+					<Item>Распределение</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="РаспределениеСостояниеПросмотраКонтекстноеМеню" id="35"/>
+				<ExtendedTooltip name="РаспределениеСостояниеПросмотраРасширеннаяПодсказка" id="36"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="РаспределениеУправлениеПоиском" id="37">
+				<AdditionSource>
+					<Item>Распределение</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="РаспределениеУправлениеПоискомКонтекстноеМеню" id="38"/>
+				<ExtendedTooltip name="РаспределениеУправлениеПоискомРасширеннаяПодсказка" id="39"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<InputField name="РаспределениеОснованиеРасчетов" id="40">
+					<DataPath>Объект.Распределение.ОснованиеРасчетов</DataPath>
+					<ContextMenu name="РаспределениеОснованиеРасчетовКонтекстноеМеню" id="41"/>
+					<ExtendedTooltip name="РаспределениеОснованиеРасчетовРасширеннаяПодсказка" id="42"/>
+				</InputField>
+				<InputField name="РаспределениеВидРаспределения" id="43">
+					<DataPath>Объект.Распределение.ВидРаспределения</DataPath>
+					<ContextMenu name="РаспределениеВидРаспределенияКонтекстноеМеню" id="44"/>
+					<ExtendedTooltip name="РаспределениеВидРаспределенияРасширеннаяПодсказка" id="45"/>
+				</InputField>
+				<InputField name="РаспределениеСумма" id="46">
+					<DataPath>Объект.Распределение.Сумма</DataPath>
+					<ContextMenu name="РаспределениеСуммаКонтекстноеМеню" id="47"/>
+					<ExtendedTooltip name="РаспределениеСуммаРасширеннаяПодсказка" id="48"/>
+				</InputField>
+				<InputField name="РаспределениеСуммаАванса" id="49">
+					<DataPath>Объект.Распределение.СуммаАванса</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<ContextMenu name="РаспределениеСуммаАвансаКонтекстноеМеню" id="50"/>
+					<ExtendedTooltip name="РаспределениеСуммаАвансаРасширеннаяПодсказка" id="51"/>
+				</InputField>
+				<InputField name="РаспределениеНДСАванса" id="52">
+					<DataPath>Объект.Распределение.НДСАванса</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<ContextMenu name="РаспределениеНДСАвансаКонтекстноеМеню" id="53"/>
+					<ExtendedTooltip name="РаспределениеНДСАвансаРасширеннаяПодсказка" id="54"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+		<InputField name="Комментарий" id="55">
+			<DataPath>Объект.Комментарий</DataPath>
+			<ContextMenu name="КомментарийКонтекстноеМеню" id="56"/>
+			<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="57"/>
+		</InputField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="58">
+			<Type>
+				<v8:Type>cfg:DocumentObject.ПоступлениеДенег</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+</Form>

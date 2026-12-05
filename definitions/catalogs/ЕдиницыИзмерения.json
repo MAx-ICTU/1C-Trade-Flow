@@ -1,0 +1,10 @@
+{
+  "type": "Catalog",
+  "name": "ЕдиницыИзмерения",
+  "descriptionLength": 150,
+  "codeLength": 12,
+  "checkUnique": true,
+  "attributes": [
+    "КодОКЕИ: String(3)"
+  ]
+}

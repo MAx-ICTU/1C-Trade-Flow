@@ -1,0 +1,142 @@
+{
+  "title": "",
+  "attributes": [
+    {
+      "name": "Объект",
+      "type": "DocumentObject.ВозвратПокупателя",
+      "main": true
+    }
+  ],
+  "elements": [
+    {
+      "group": "horizontalIfPossible",
+      "name": "ГруппаШапка",
+      "children": [
+        {
+          "input": "Номер",
+          "path": "Объект.Номер",
+          "readOnly": false
+        },
+        {
+          "input": "Дата",
+          "path": "Объект.Дата",
+          "readOnly": false
+        },
+        {
+          "input": "Организация",
+          "path": "Объект.Организация",
+          "readOnly": false
+        },
+        {
+          "input": "Контрагент",
+          "path": "Объект.Контрагент",
+          "readOnly": false
+        },
+        {
+          "input": "Договор",
+          "path": "Объект.Договор",
+          "readOnly": false
+        },
+        {
+          "input": "Склад",
+          "path": "Объект.Склад",
+          "readOnly": false
+        },
+        {
+          "input": "Основание",
+          "path": "Объект.Основание",
+          "readOnly": false
+        }
+      ]
+    },
+    {
+      "table": "Товары",
+      "path": "Объект.Товары",
+      "changeRowSet": true,
+      "columns": [
+        {
+          "input": "ТоварыНоменклатура",
+          "path": "Объект.Товары.Номенклатура",
+          "readOnly": false
+        },
+        {
+          "input": "ТоварыКоличество",
+          "path": "Объект.Товары.Количество",
+          "readOnly": false
+        },
+        {
+          "input": "ТоварыЦенаБезНДС",
+          "path": "Объект.Товары.ЦенаБезНДС",
+          "readOnly": false
+        },
+        {
+          "input": "ТоварыСкидкаПроцент",
+          "path": "Объект.Товары.СкидкаПроцент",
+          "readOnly": false
+        },
+        {
+          "input": "ТоварыСтавкаНДС",
+          "path": "Объект.Товары.СтавкаНДС",
+          "readOnly": false
+        },
+        {
+          "input": "ТоварыСуммаБезНДС",
+          "path": "Объект.Товары.СуммаБезНДС",
+          "readOnly": true
+        },
+        {
+          "input": "ТоварыНДС",
+          "path": "Объект.Товары.НДС",
+          "readOnly": true
+        },
+        {
+          "input": "ТоварыСуммаСНДС",
+          "path": "Объект.Товары.СуммаСНДС",
+          "readOnly": true
+        }
+      ]
+    },
+    {
+      "group": "alwaysHorizontal",
+      "name": "ГруппаИтоги",
+      "children": [
+        {
+          "input": "СуммаБезНДС",
+          "path": "Объект.СуммаБезНДС",
+          "readOnly": true
+        },
+        {
+          "input": "НДС",
+          "path": "Объект.НДС",
+          "readOnly": true
+        },
+        {
+          "input": "СуммаСНДС",
+          "path": "Объект.СуммаСНДС",
+          "readOnly": true
+        }
+      ]
+    },
+    {
+      "input": "Комментарий",
+      "path": "Объект.Комментарий",
+      "readOnly": false
+    },
+    {
+      "autoCmdBar": "ФормаКоманднаяПанель",
+      "children": [
+        {
+          "button": "ПечатьКнопка",
+          "command": "Печать"
+        }
+      ]
+    }
+  ],
+  "commands": [
+    {
+      "name": "Печать",
+      "action": "Печать",
+      "title": "Печать"
+    }
+  ]
+}

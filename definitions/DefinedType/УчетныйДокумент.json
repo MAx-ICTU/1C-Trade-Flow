@@ -1,0 +1,5 @@
+{
+  "type": "DefinedType",
+  "name": "УчетныйДокумент",
+  "valueType": "DocumentRef.ВводНачальныхОстатков + DocumentRef.ПоступлениеТоваров + DocumentRef.ЗаказПокупателя + DocumentRef.ОтменаРезерва + DocumentRef.ПеремещениеТоваров + DocumentRef.РеализацияТоваров + DocumentRef.ВозвратПокупателя + DocumentRef.ПоступлениеДенег + DocumentRef.СписаниеДенег + DocumentRef.СчетФактураПолученный + DocumentRef.СчетФактураВыданный + DocumentRef.СчетФактураАвансовый + DocumentRef.СчетФактураКорректировочный + DocumentRef.ЗакрытиеПериода"
+}

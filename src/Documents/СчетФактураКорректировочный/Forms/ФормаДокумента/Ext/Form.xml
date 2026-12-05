@@ -1,0 +1,117 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="ПечатьКнопка" id="1">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.Печать</CommandName>
+				<ExtendedTooltip name="ПечатьКнопкаРасширеннаяПодсказка" id="2"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<ChildItems>
+		<UsualGroup name="ГруппаШапка" id="3">
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаШапкаРасширеннаяПодсказка" id="4"/>
+			<ChildItems>
+				<InputField name="Номер" id="5">
+					<DataPath>Объект.Номер</DataPath>
+					<ContextMenu name="НомерКонтекстноеМеню" id="6"/>
+					<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="7"/>
+				</InputField>
+				<InputField name="Дата" id="8">
+					<DataPath>Объект.Дата</DataPath>
+					<ContextMenu name="ДатаКонтекстноеМеню" id="9"/>
+					<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="10"/>
+				</InputField>
+				<InputField name="Организация" id="11">
+					<DataPath>Объект.Организация</DataPath>
+					<ContextMenu name="ОрганизацияКонтекстноеМеню" id="12"/>
+					<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="13"/>
+				</InputField>
+				<InputField name="Контрагент" id="14">
+					<DataPath>Объект.Контрагент</DataPath>
+					<ContextMenu name="КонтрагентКонтекстноеМеню" id="15"/>
+					<ExtendedTooltip name="КонтрагентРасширеннаяПодсказка" id="16"/>
+				</InputField>
+				<InputField name="Договор" id="17">
+					<DataPath>Объект.Договор</DataPath>
+					<ContextMenu name="ДоговорКонтекстноеМеню" id="18"/>
+					<ExtendedTooltip name="ДоговорРасширеннаяПодсказка" id="19"/>
+				</InputField>
+				<InputField name="Основание" id="20">
+					<DataPath>Объект.Основание</DataPath>
+					<ContextMenu name="ОснованиеКонтекстноеМеню" id="21"/>
+					<ExtendedTooltip name="ОснованиеРасширеннаяПодсказка" id="22"/>
+				</InputField>
+				<InputField name="НомерВходящегоДокумента" id="23">
+					<DataPath>Объект.НомерВходящегоДокумента</DataPath>
+					<ContextMenu name="НомерВходящегоДокументаКонтекстноеМеню" id="24"/>
+					<ExtendedTooltip name="НомерВходящегоДокументаРасширеннаяПодсказка" id="25"/>
+				</InputField>
+				<InputField name="ДатаВходящегоДокумента" id="26">
+					<DataPath>Объект.ДатаВходящегоДокумента</DataPath>
+					<ContextMenu name="ДатаВходящегоДокументаКонтекстноеМеню" id="27"/>
+					<ExtendedTooltip name="ДатаВходящегоДокументаРасширеннаяПодсказка" id="28"/>
+				</InputField>
+				<CheckBoxField name="УсловияВычетаВыполнены" id="29">
+					<DataPath>Объект.УсловияВычетаВыполнены</DataPath>
+					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="УсловияВычетаВыполненыКонтекстноеМеню" id="30"/>
+					<ExtendedTooltip name="УсловияВычетаВыполненыРасширеннаяПодсказка" id="31"/>
+				</CheckBoxField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаИтоги" id="32">
+			<Group>AlwaysHorizontal</Group>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаИтогиРасширеннаяПодсказка" id="33"/>
+			<ChildItems>
+				<InputField name="СуммаБезНДС" id="34">
+					<DataPath>Объект.СуммаБезНДС</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<ContextMenu name="СуммаБезНДСКонтекстноеМеню" id="35"/>
+					<ExtendedTooltip name="СуммаБезНДСРасширеннаяПодсказка" id="36"/>
+				</InputField>
+				<InputField name="НДС" id="37">
+					<DataPath>Объект.НДС</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<ContextMenu name="НДСКонтекстноеМеню" id="38"/>
+					<ExtendedTooltip name="НДСРасширеннаяПодсказка" id="39"/>
+				</InputField>
+				<InputField name="СуммаСНДС" id="40">
+					<DataPath>Объект.СуммаСНДС</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<ContextMenu name="СуммаСНДСКонтекстноеМеню" id="41"/>
+					<ExtendedTooltip name="СуммаСНДСРасширеннаяПодсказка" id="42"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="Комментарий" id="43">
+			<DataPath>Объект.Комментарий</DataPath>
+			<ContextMenu name="КомментарийКонтекстноеМеню" id="44"/>
+			<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="45"/>
+		</InputField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="46">
+			<Type>
+				<v8:Type>cfg:DocumentObject.СчетФактураКорректировочный</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="Печать" id="47">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Печать</v8:content>
+				</v8:item>
+			</Title>
+			<Action>Печать</Action>
+		</Command>
+	</Commands>
+</Form>

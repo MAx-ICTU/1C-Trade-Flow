@@ -1,0 +1,21 @@
+{
+  "type": "AccumulationRegister",
+  "name": "Продажи",
+  "dimensions": [
+    "Организация: CatalogRef.Организации",
+    "Склад: CatalogRef.Склады",
+    "Номенклатура: CatalogRef.Номенклатура",
+    "Контрагент: CatalogRef.Контрагенты",
+    "Договор: CatalogRef.Договоры",
+    "Заказ: DocumentRef.ЗаказПокупателя",
+    "Реализация: DocumentRef.РеализацияТоваров",
+    "СтрокаРеализации: String(36)"
+  ],
+  "resources": [
+    "Количество: Number(18,3)",
+    "ВыручкаБезНДС: Number(18,2)",
+    "НДС: Number(18,2)",
+    "Себестоимость: Number(18,2)"
+  ],
+  "registerType": "Turnovers"
+}

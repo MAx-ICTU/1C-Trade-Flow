@@ -1,0 +1,311 @@
+{
+  "columns": 10,
+  "page": "A4-landscape",
+  "columnWidths": {
+    "1": "0.4x",
+    "2": "4x",
+    "3": "0.6x",
+    "4": "0.6x",
+    "5": "0.8x",
+    "6": "0.9x",
+    "7": "0.7x",
+    "8-10": "1x"
+  },
+  "fonts": {
+    "default": {
+      "face": "Arial",
+      "size": 9
+    },
+    "bold": {
+      "face": "Arial",
+      "size": 9,
+      "bold": true
+    },
+    "title": {
+      "face": "Arial",
+      "size": 14,
+      "bold": true
+    }
+  },
+  "styles": {
+    "title": {
+      "font": "title",
+      "textPlacement": "Wrap"
+    },
+    "header": {
+      "font": "bold",
+      "border": "Solid",
+      "textPlacement": "Wrap",
+      "horizontalAlignment": "Center",
+      "verticalAlignment": "Center"
+    },
+    "text": {
+      "textPlacement": "Wrap",
+      "verticalAlignment": "Top"
+    },
+    "cell": {
+      "border": "Solid",
+      "textPlacement": "Wrap",
+      "verticalAlignment": "Top"
+    },
+    "money": {
+      "border": "Solid",
+      "horizontalAlignment": "Right",
+      "format": "ЧЦ=15;ЧДЦ=2"
+    },
+    "quantity": {
+      "border": "Solid",
+      "horizontalAlignment": "Right",
+      "format": "ЧЦ=15;ЧДЦ=3"
+    },
+    "price": {
+      "border": "Solid",
+      "horizontalAlignment": "Right",
+      "format": "ЧЦ=15;ЧДЦ=4"
+    },
+    "total": {
+      "font": "bold",
+      "topBorder": "Solid",
+      "horizontalAlignment": "Right",
+      "format": "ЧЦ=15;ЧДЦ=2"
+    }
+  },
+  "footer": {
+    "center": "Стр. [&НомерСтраницы] из [&СтраницВсего]"
+  },
+  "printSettings": {
+    "pageOrientation": "Landscape",
+    "fitToPage": true,
+    "leftMargin": 500,
+    "rightMargin": 500,
+    "topMargin": 500,
+    "bottomMargin": 500
+  },
+  "areas": [
+    {
+      "name": "Заголовок",
+      "rows": [
+        {
+          "height": 26,
+          "cells": [
+            {
+              "col": 1,
+              "span": 10,
+              "style": "title",
+              "template": "Товарная накладная (собственная форма) № [Номер] от [Дата]"
+            }
+          ]
+        },
+        {
+          "height": 20,
+          "cells": [
+            {
+              "col": 1,
+              "span": 10,
+              "style": "text",
+              "template": "Организация: [Организация]"
+            }
+          ]
+        },
+        {
+          "height": 20,
+          "cells": [
+            {
+              "col": 1,
+              "span": 10,
+              "style": "text",
+              "template": "ИНН [ИНН] / КПП [КПП]; адрес: [АдресОрганизации]"
+            }
+          ]
+        },
+        {
+          "height": 20,
+          "cells": [
+            {
+              "col": 1,
+              "span": 10,
+              "style": "text",
+              "template": "Контрагент: [Контрагент]"
+            }
+          ]
+        },
+        {
+          "height": 20,
+          "cells": [
+            {
+              "col": 1,
+              "span": 10,
+              "style": "text",
+              "template": "ИНН [ИННКонтрагента] / КПП [КППКонтрагента]; адрес: [АдресКонтрагента]"
+            }
+          ]
+        },
+        {
+          "height": 20,
+          "cells": [
+            {
+              "col": 1,
+              "span": 10,
+              "style": "text",
+              "template": "Основание: [Основание]"
+            }
+          ]
+        },
+        {
+          "height": 20,
+          "cells": [
+            {
+              "col": 1,
+              "span": 10,
+              "style": "text",
+              "template": "Банк: [Банк]; БИК [БИК]; р/с [РасчетныйСчет]; к/с [КорреспондентскийСчет]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ШапкаТаблицы",
+      "rows": [
+        {
+          "height": 32,
+          "rowStyle": "header",
+          "cells": [
+            "№",
+            "Наименование товара",
+            "ОКЕИ",
+            "Ед.",
+            "Количество",
+            "Цена без НДС",
+            "Скидка, %",
+            "Без НДС",
+            "НДС",
+            "Всего"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Строка",
+      "rows": [
+        {
+          "rowStyle": "cell",
+          "cells": [
+            {
+              "param": "НомерСтроки"
+            },
+            {
+              "param": "Номенклатура"
+            },
+            {
+              "param": "КодОКЕИ"
+            },
+            {
+              "param": "ЕдиницаИзмерения"
+            },
+            {
+              "param": "Количество",
+              "style": "quantity"
+            },
+            {
+              "param": "ЦенаБезНДС",
+              "style": "price"
+            },
+            {
+              "param": "СкидкаПроцент",
+              "style": "money"
+            },
+            {
+              "param": "СуммаБезНДС",
+              "style": "money"
+            },
+            {
+              "param": "НДС",
+              "style": "money"
+            },
+            {
+              "param": "СуммаСНДС",
+              "style": "money"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Итого",
+      "rows": [
+        {
+          "rowStyle": "total",
+          "cells": [
+            {
+              "col": 1,
+              "span": 7,
+              "text": "Итого, руб.:"
+            },
+            {
+              "col": 8,
+              "param": "СуммаБезНДС"
+            },
+            {
+              "col": 9,
+              "param": "НДС"
+            },
+            {
+              "col": 10,
+              "param": "СуммаСНДС"
+            }
+          ]
+        },
+        {
+          "height": 20,
+          "cells": [
+            {
+              "col": 1,
+              "span": 10,
+              "style": "text",
+              "template": "Всего наименований [ВсегоСтрок], на сумму [СуммаПрописью]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Подписи",
+      "rows": [
+        {
+          "height": 20,
+          "cells": [
+            {
+              "col": 1,
+              "span": 10,
+              "style": "text",
+              "template": "Содержание операции: [СодержаниеОперации]"
+            }
+          ]
+        },
+        {
+          "height": 20,
+          "cells": [
+            {
+              "col": 1,
+              "span": 10,
+              "style": "text",
+              "template": "Отпустил: [ДолжностьОтпустившего] __________________ [ФИООтпустившего]"
+            }
+          ]
+        },
+        {
+          "height": 20,
+          "cells": [
+            {
+              "col": 1,
+              "span": 10,
+              "style": "text",
+              "template": "Принял: [ДолжностьПолучившего] __________________ [ФИОПолучившего]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

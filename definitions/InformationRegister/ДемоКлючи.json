@@ -1,0 +1,12 @@
+{
+  "type": "InformationRegister",
+  "name": "ДемоКлючи",
+  "dimensions": [
+    "Набор: String(40)",
+    "Ключ: String(100)"
+  ],
+  "resources": [
+    "СсылкаОбъекта: DefinedType.УчетныйДокумент + CatalogRef.Организации + CatalogRef.Склады + CatalogRef.ЕдиницыИзмерения + CatalogRef.Номенклатура + CatalogRef.Контрагенты + CatalogRef.Договоры + CatalogRef.БанковскиеСчета"
+  ],
+  "periodicity": "Nonperiodical"
+}

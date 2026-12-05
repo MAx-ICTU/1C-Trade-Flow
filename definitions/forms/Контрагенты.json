@@ -1,0 +1,53 @@
+{
+  "title": "",
+  "attributes": [
+    {
+      "name": "Объект",
+      "type": "CatalogObject.Контрагенты",
+      "main": true
+    }
+  ],
+  "elements": [
+    {
+      "input": "Наименование",
+      "path": "Объект.Наименование",
+      "readOnly": false
+    },
+    {
+      "input": "Код",
+      "path": "Объект.Код",
+      "readOnly": false
+    },
+    {
+      "input": "ИНН",
+      "path": "Объект.ИНН",
+      "readOnly": false
+    },
+    {
+      "input": "КПП",
+      "path": "Объект.КПП",
+      "readOnly": false
+    },
+    {
+      "input": "ПолноеНаименование",
+      "path": "Объект.ПолноеНаименование",
+      "readOnly": false
+    },
+    {
+      "input": "Адрес",
+      "path": "Объект.Адрес",
+      "readOnly": false
+    },
+    {
+      "input": "Поставщик",
+      "path": "Объект.Поставщик",
+      "readOnly": false
+    },
+    {
+      "input": "Покупатель",
+      "path": "Объект.Покупатель",
+      "readOnly": false
+    }
+  ],
+  "commands": []
+}

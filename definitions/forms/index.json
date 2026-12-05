@@ -1,0 +1,128 @@
+[
+  {
+    "kind": "Catalog",
+    "name": "Организации",
+    "form": "ФормаЭлемента",
+    "print": false
+  },
+  {
+    "kind": "Catalog",
+    "name": "Склады",
+    "form": "ФормаЭлемента",
+    "print": false
+  },
+  {
+    "kind": "Catalog",
+    "name": "ЕдиницыИзмерения",
+    "form": "ФормаЭлемента",
+    "print": false
+  },
+  {
+    "kind": "Catalog",
+    "name": "Номенклатура",
+    "form": "ФормаЭлемента",
+    "print": false
+  },
+  {
+    "kind": "Catalog",
+    "name": "Контрагенты",
+    "form": "ФормаЭлемента",
+    "print": false
+  },
+  {
+    "kind": "Catalog",
+    "name": "Договоры",
+    "form": "ФормаЭлемента",
+    "print": false
+  },
+  {
+    "kind": "Catalog",
+    "name": "БанковскиеСчета",
+    "form": "ФормаЭлемента",
+    "print": false
+  },
+  {
+    "kind": "Document",
+    "name": "ВводНачальныхОстатков",
+    "form": "ФормаДокумента",
+    "print": false
+  },
+  {
+    "kind": "Document",
+    "name": "ПоступлениеТоваров",
+    "form": "ФормаДокумента",
+    "print": false
+  },
+  {
+    "kind": "Document",
+    "name": "ЗаказПокупателя",
+    "form": "ФормаДокумента",
+    "print": true
+  },
+  {
+    "kind": "Document",
+    "name": "ОтменаРезерва",
+    "form": "ФормаДокумента",
+    "print": false
+  },
+  {
+    "kind": "Document",
+    "name": "ПеремещениеТоваров",
+    "form": "ФормаДокумента",
+    "print": false
+  },
+  {
+    "kind": "Document",
+    "name": "РеализацияТоваров",
+    "form": "ФормаДокумента",
+    "print": true
+  },
+  {
+    "kind": "Document",
+    "name": "ВозвратПокупателя",
+    "form": "ФормаДокумента",
+    "print": true
+  },
+  {
+    "kind": "Document",
+    "name": "ПоступлениеДенег",
+    "form": "ФормаДокумента",
+    "print": false
+  },
+  {
+    "kind": "Document",
+    "name": "СписаниеДенег",
+    "form": "ФормаДокумента",
+    "print": false
+  },
+  {
+    "kind": "Document",
+    "name": "СчетФактураПолученный",
+    "form": "ФормаДокумента",
+    "print": true
+  },
+  {
+    "kind": "Document",
+    "name": "СчетФактураВыданный",
+    "form": "ФормаДокумента",
+    "print": true
+  },
+  {
+    "kind": "Document",
+    "name": "СчетФактураАвансовый",
+    "form": "ФормаДокумента",
+    "print": true
+  },
+  {
+    "kind": "Document",
+    "name": "СчетФактураКорректировочный",
+    "form": "ФормаДокумента",
+    "print": true
+  },
+  {
+    "kind": "Document",
+    "name": "ЗакрытиеПериода",
+    "form": "ФормаДокумента",
+    "print": false
+  }
+]

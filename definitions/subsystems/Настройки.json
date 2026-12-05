@@ -1,0 +1,14 @@
+{
+  "name": "Настройки",
+  "content": [
+    "Catalog.Организации",
+    "Catalog.Склады",
+    "Catalog.ЕдиницыИзмерения",
+    "Catalog.Номенклатура",
+    "Catalog.Контрагенты",
+    "Catalog.Договоры",
+    "Catalog.БанковскиеСчета",
+    "InformationRegister.СтавкиНалогов",
+    "DataProcessor.РабочееМесто"
+  ]
+}

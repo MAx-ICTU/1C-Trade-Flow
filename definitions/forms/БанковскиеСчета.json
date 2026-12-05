@@ -1,0 +1,53 @@
+{
+  "title": "",
+  "attributes": [
+    {
+      "name": "Объект",
+      "type": "CatalogObject.БанковскиеСчета",
+      "main": true
+    }
+  ],
+  "elements": [
+    {
+      "input": "Наименование",
+      "path": "Объект.Наименование",
+      "readOnly": false
+    },
+    {
+      "input": "Код",
+      "path": "Объект.Код",
+      "readOnly": false
+    },
+    {
+      "input": "Организация",
+      "path": "Объект.Организация",
+      "readOnly": false
+    },
+    {
+      "input": "Контрагент",
+      "path": "Объект.Контрагент",
+      "readOnly": false
+    },
+    {
+      "input": "НомерСчета",
+      "path": "Объект.НомерСчета",
+      "readOnly": false
+    },
+    {
+      "input": "БИК",
+      "path": "Объект.БИК",
+      "readOnly": false
+    },
+    {
+      "input": "Банк",
+      "path": "Объект.Банк",
+      "readOnly": false
+    },
+    {
+      "input": "КорреспондентскийСчет",
+      "path": "Объект.КорреспондентскийСчет",
+      "readOnly": false
+    }
+  ],
+  "commands": []
+}

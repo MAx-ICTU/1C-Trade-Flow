@@ -1,0 +1,96 @@
+{
+  "title": "",
+  "attributes": [
+    {
+      "name": "Объект",
+      "type": "DocumentObject.ПоступлениеДенег",
+      "main": true
+    }
+  ],
+  "elements": [
+    {
+      "group": "horizontalIfPossible",
+      "name": "ГруппаШапка",
+      "children": [
+        {
+          "input": "Номер",
+          "path": "Объект.Номер",
+          "readOnly": false
+        },
+        {
+          "input": "Дата",
+          "path": "Объект.Дата",
+          "readOnly": false
+        },
+        {
+          "input": "Организация",
+          "path": "Объект.Организация",
+          "readOnly": false
+        },
+        {
+          "input": "Контрагент",
+          "path": "Объект.Контрагент",
+          "readOnly": false
+        },
+        {
+          "input": "Договор",
+          "path": "Объект.Договор",
+          "readOnly": false
+        },
+        {
+          "input": "БанковскийСчет",
+          "path": "Объект.БанковскийСчет",
+          "readOnly": false
+        },
+        {
+          "input": "ВидОперации",
+          "path": "Объект.ВидОперации",
+          "readOnly": false
+        },
+        {
+          "input": "Сумма",
+          "path": "Объект.Сумма",
+          "readOnly": false
+        }
+      ]
+    },
+    {
+      "table": "Распределение",
+      "path": "Объект.Распределение",
+      "changeRowSet": true,
+      "columns": [
+        {
+          "input": "РаспределениеОснованиеРасчетов",
+          "path": "Объект.Распределение.ОснованиеРасчетов",
+          "readOnly": false
+        },
+        {
+          "input": "РаспределениеВидРаспределения",
+          "path": "Объект.Распределение.ВидРаспределения",
+          "readOnly": false
+        },
+        {
+          "input": "РаспределениеСумма",
+          "path": "Объект.Распределение.Сумма",
+          "readOnly": false
+        },
+        {
+          "input": "РаспределениеСуммаАванса",
+          "path": "Объект.Распределение.СуммаАванса",
+          "readOnly": true
+        },
+        {
+          "input": "РаспределениеНДСАванса",
+          "path": "Объект.Распределение.НДСАванса",
+          "readOnly": true
+        }
+      ]
+    },
+    {
+      "input": "Комментарий",
+      "path": "Объект.Комментарий",
+      "readOnly": false
+    }
+  ],
+  "commands": []
+}

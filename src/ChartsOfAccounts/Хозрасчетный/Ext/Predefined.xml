@@ -1,0 +1,305 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="ChartOfAccountsPredefinedItems" version="2.20">
+	<Item id="e0246e77-e863-4307-8113-28a6191bbce4">
+		<Name>Вспомогательный</Name>
+		<Code>000</Code>
+		<Description>Вспомогательный</Description>
+		<AccountType>ActivePassive</AccountType>
+		<OffBalance>false</OffBalance>
+		<Order></Order>
+		<AccountingFlags>
+			<Flag ref="ChartOfAccounts.Хозрасчетный.AccountingFlag.Количественный">false</Flag>
+		</AccountingFlags>
+		<ExtDimensionTypes />
+	</Item>
+	<Item id="fba11c89-76af-4155-ba28-9cabc690aff0">
+		<Name>Товары</Name>
+		<Code>41.01</Code>
+		<Description>Товары</Description>
+		<AccountType>Active</AccountType>
+		<OffBalance>false</OffBalance>
+		<Order></Order>
+		<AccountingFlags>
+			<Flag ref="ChartOfAccounts.Хозрасчетный.AccountingFlag.Количественный">true</Flag>
+		</AccountingFlags>
+		<ExtDimensionTypes>
+			<ExtDimensionType name="ChartOfCharacteristicTypes.ВидыСубконто.Номенклатура">
+				<Turnover>false</Turnover>
+				<AccountingFlags />
+			</ExtDimensionType>
+			<ExtDimensionType name="ChartOfCharacteristicTypes.ВидыСубконто.Склады">
+				<Turnover>false</Turnover>
+				<AccountingFlags />
+			</ExtDimensionType>
+		</ExtDimensionTypes>
+	</Item>
+	<Item id="305e16af-71ca-446b-80ca-c95796af57f9">
+		<Name>ВходнойНДС</Name>
+		<Code>19.03</Code>
+		<Description>ВходнойНДС</Description>
+		<AccountType>Active</AccountType>
+		<OffBalance>false</OffBalance>
+		<Order></Order>
+		<AccountingFlags>
+			<Flag ref="ChartOfAccounts.Хозрасчетный.AccountingFlag.Количественный">false</Flag>
+		</AccountingFlags>
+		<ExtDimensionTypes />
+	</Item>
+	<Item id="c9bd7e7a-3c00-4b69-a912-d10ab9859e1a">
+		<Name>НДСВозвратов</Name>
+		<Code>19.09</Code>
+		<Description>НДСВозвратов</Description>
+		<AccountType>Active</AccountType>
+		<OffBalance>false</OffBalance>
+		<Order></Order>
+		<AccountingFlags>
+			<Flag ref="ChartOfAccounts.Хозрасчетный.AccountingFlag.Количественный">false</Flag>
+		</AccountingFlags>
+		<ExtDimensionTypes />
+	</Item>
+	<Item id="5f68b3f0-8e01-4f7d-a1e9-32a13af07f2b">
+		<Name>РасчетныйСчет</Name>
+		<Code>51</Code>
+		<Description>РасчетныйСчет</Description>
+		<AccountType>Active</AccountType>
+		<OffBalance>false</OffBalance>
+		<Order></Order>
+		<AccountingFlags>
+			<Flag ref="ChartOfAccounts.Хозрасчетный.AccountingFlag.Количественный">false</Flag>
+		</AccountingFlags>
+		<ExtDimensionTypes />
+	</Item>
+	<Item id="4ec12ee4-de32-4cdc-a568-d1ac0748c1a2">
+		<Name>РасчетыСПоставщиками</Name>
+		<Code>60.01</Code>
+		<Description>РасчетыСПоставщиками</Description>
+		<AccountType>ActivePassive</AccountType>
+		<OffBalance>false</OffBalance>
+		<Order></Order>
+		<AccountingFlags>
+			<Flag ref="ChartOfAccounts.Хозрасчетный.AccountingFlag.Количественный">false</Flag>
+		</AccountingFlags>
+		<ExtDimensionTypes>
+			<ExtDimensionType name="ChartOfCharacteristicTypes.ВидыСубконто.Контрагенты">
+				<Turnover>false</Turnover>
+				<AccountingFlags />
+			</ExtDimensionType>
+			<ExtDimensionType name="ChartOfCharacteristicTypes.ВидыСубконто.Договоры">
+				<Turnover>false</Turnover>
+				<AccountingFlags />
+			</ExtDimensionType>
+			<ExtDimensionType name="ChartOfCharacteristicTypes.ВидыСубконто.ДокументыРасчетов">
+				<Turnover>false</Turnover>
+				<AccountingFlags />
+			</ExtDimensionType>
+		</ExtDimensionTypes>
+	</Item>
+	<Item id="db5cf300-8996-4868-86f6-b9c5373399e6">
+		<Name>АвансыПоставщикам</Name>
+		<Code>60.02</Code>
+		<Description>АвансыПоставщикам</Description>
+		<AccountType>Active</AccountType>
+		<OffBalance>false</OffBalance>
+		<Order></Order>
+		<AccountingFlags>
+			<Flag ref="ChartOfAccounts.Хозрасчетный.AccountingFlag.Количественный">false</Flag>
+		</AccountingFlags>
+		<ExtDimensionTypes>
+			<ExtDimensionType name="ChartOfCharacteristicTypes.ВидыСубконто.Контрагенты">
+				<Turnover>false</Turnover>
+				<AccountingFlags />
+			</ExtDimensionType>
+			<ExtDimensionType name="ChartOfCharacteristicTypes.ВидыСубконто.Договоры">
+				<Turnover>false</Turnover>
+				<AccountingFlags />
+			</ExtDimensionType>
+			<ExtDimensionType name="ChartOfCharacteristicTypes.ВидыСубконто.ДокументыРасчетов">
+				<Turnover>false</Turnover>
+				<AccountingFlags />
+			</ExtDimensionType>
+		</ExtDimensionTypes>
+	</Item>
+	<Item id="afd811d8-91b8-4ba7-9355-7d5c4de19da0">
+		<Name>РасчетыСПокупателями</Name>
+		<Code>62.01</Code>
+		<Description>РасчетыСПокупателями</Description>
+		<AccountType>ActivePassive</AccountType>
+		<OffBalance>false</OffBalance>
+		<Order></Order>
+		<AccountingFlags>
+			<Flag ref="ChartOfAccounts.Хозрасчетный.AccountingFlag.Количественный">false</Flag>
+		</AccountingFlags>
+		<ExtDimensionTypes>
+			<ExtDimensionType name="ChartOfCharacteristicTypes.ВидыСубконто.Контрагенты">
+				<Turnover>false</Turnover>
+				<AccountingFlags />
+			</ExtDimensionType>
+			<ExtDimensionType name="ChartOfCharacteristicTypes.ВидыСубконто.Договоры">
+				<Turnover>false</Turnover>
+				<AccountingFlags />
+			</ExtDimensionType>
+			<ExtDimensionType name="ChartOfCharacteristicTypes.ВидыСубконто.ДокументыРасчетов">
+				<Turnover>false</Turnover>
+				<AccountingFlags />
+			</ExtDimensionType>
+		</ExtDimensionTypes>
+	</Item>
+	<Item id="dfe35156-1f32-466a-9407-79c65eb7d4cf">
+		<Name>АвансыПокупателей</Name>
+		<Code>62.02</Code>
+		<Description>АвансыПокупателей</Description>
+		<AccountType>Passive</AccountType>
+		<OffBalance>false</OffBalance>
+		<Order></Order>
+		<AccountingFlags>
+			<Flag ref="ChartOfAccounts.Хозрасчетный.AccountingFlag.Количественный">false</Flag>
+		</AccountingFlags>
+		<ExtDimensionTypes>
+			<ExtDimensionType name="ChartOfCharacteristicTypes.ВидыСубконто.Контрагенты">
+				<Turnover>false</Turnover>
+				<AccountingFlags />
+			</ExtDimensionType>
+			<ExtDimensionType name="ChartOfCharacteristicTypes.ВидыСубконто.Договоры">
+				<Turnover>false</Turnover>
+				<AccountingFlags />
+			</ExtDimensionType>
+			<ExtDimensionType name="ChartOfCharacteristicTypes.ВидыСубконто.ДокументыРасчетов">
+				<Turnover>false</Turnover>
+				<AccountingFlags />
+			</ExtDimensionType>
+		</ExtDimensionTypes>
+	</Item>
+	<Item id="02e76f61-c27c-4eee-b9c8-9c3d07d1a069">
+		<Name>РасчетыПоНДС</Name>
+		<Code>68.02</Code>
+		<Description>РасчетыПоНДС</Description>
+		<AccountType>ActivePassive</AccountType>
+		<OffBalance>false</OffBalance>
+		<Order></Order>
+		<AccountingFlags>
+			<Flag ref="ChartOfAccounts.Хозрасчетный.AccountingFlag.Количественный">false</Flag>
+		</AccountingFlags>
+		<ExtDimensionTypes />
+	</Item>
+	<Item id="04b5baa1-aeb6-47ea-9f21-282540af0689">
+		<Name>НалогНаПрибыль</Name>
+		<Code>68.04</Code>
+		<Description>НалогНаПрибыль</Description>
+		<AccountType>ActivePassive</AccountType>
+		<OffBalance>false</OffBalance>
+		<Order></Order>
+		<AccountingFlags>
+			<Flag ref="ChartOfAccounts.Хозрасчетный.AccountingFlag.Количественный">false</Flag>
+		</AccountingFlags>
+		<ExtDimensionTypes />
+	</Item>
+	<Item id="7f44ad71-405e-426a-b6c2-43121079d164">
+		<Name>НалогФедеральный</Name>
+		<Code>68.04.1</Code>
+		<Description>НалогФедеральный</Description>
+		<AccountType>ActivePassive</AccountType>
+		<OffBalance>false</OffBalance>
+		<Order></Order>
+		<AccountingFlags>
+			<Flag ref="ChartOfAccounts.Хозрасчетный.AccountingFlag.Количественный">false</Flag>
+		</AccountingFlags>
+		<ExtDimensionTypes />
+	</Item>
+	<Item id="972d5b77-d220-4ed8-b76c-6ed6234b7be1">
+		<Name>НалогРегиональный</Name>
+		<Code>68.04.2</Code>
+		<Description>НалогРегиональный</Description>
+		<AccountType>ActivePassive</AccountType>
+		<OffBalance>false</OffBalance>
+		<Order></Order>
+		<AccountingFlags>
+			<Flag ref="ChartOfAccounts.Хозрасчетный.AccountingFlag.Количественный">false</Flag>
+		</AccountingFlags>
+		<ExtDimensionTypes />
+	</Item>
+	<Item id="66bada5f-93ba-4dd6-870f-54969961d7d9">
+		<Name>НДСАвансов</Name>
+		<Code>76.АВ</Code>
+		<Description>НДСАвансов</Description>
+		<AccountType>Active</AccountType>
+		<OffBalance>false</OffBalance>
+		<Order></Order>
+		<AccountingFlags>
+			<Flag ref="ChartOfAccounts.Хозрасчетный.AccountingFlag.Количественный">false</Flag>
+		</AccountingFlags>
+		<ExtDimensionTypes>
+			<ExtDimensionType name="ChartOfCharacteristicTypes.ВидыСубконто.Контрагенты">
+				<Turnover>false</Turnover>
+				<AccountingFlags />
+			</ExtDimensionType>
+			<ExtDimensionType name="ChartOfCharacteristicTypes.ВидыСубконто.Договоры">
+				<Turnover>false</Turnover>
+				<AccountingFlags />
+			</ExtDimensionType>
+			<ExtDimensionType name="ChartOfCharacteristicTypes.ВидыСубконто.ДокументыРасчетов">
+				<Turnover>false</Turnover>
+				<AccountingFlags />
+			</ExtDimensionType>
+		</ExtDimensionTypes>
+	</Item>
+	<Item id="c2c0ac56-499a-470d-bef6-c72dfb7b41cf">
+		<Name>Выручка</Name>
+		<Code>90.01</Code>
+		<Description>Выручка</Description>
+		<AccountType>Passive</AccountType>
+		<OffBalance>false</OffBalance>
+		<Order></Order>
+		<AccountingFlags>
+			<Flag ref="ChartOfAccounts.Хозрасчетный.AccountingFlag.Количественный">false</Flag>
+		</AccountingFlags>
+		<ExtDimensionTypes />
+	</Item>
+	<Item id="0471be5c-c77f-4e5f-af61-1e0fdde07bb8">
+		<Name>Себестоимость</Name>
+		<Code>90.02</Code>
+		<Description>Себестоимость</Description>
+		<AccountType>Active</AccountType>
+		<OffBalance>false</OffBalance>
+		<Order></Order>
+		<AccountingFlags>
+			<Flag ref="ChartOfAccounts.Хозрасчетный.AccountingFlag.Количественный">false</Flag>
+		</AccountingFlags>
+		<ExtDimensionTypes />
+	</Item>
+	<Item id="9a0cc80d-38c8-4461-b992-ac0e09efd6ee">
+		<Name>НДСПродаж</Name>
+		<Code>90.03</Code>
+		<Description>НДСПродаж</Description>
+		<AccountType>Active</AccountType>
+		<OffBalance>false</OffBalance>
+		<Order></Order>
+		<AccountingFlags>
+			<Flag ref="ChartOfAccounts.Хозрасчетный.AccountingFlag.Количественный">false</Flag>
+		</AccountingFlags>
+		<ExtDimensionTypes />
+	</Item>
+	<Item id="a0382b5f-95f6-4ea5-b532-b8716c760ded">
+		<Name>РезультатПродаж</Name>
+		<Code>90.09</Code>
+		<Description>РезультатПродаж</Description>
+		<AccountType>ActivePassive</AccountType>
+		<OffBalance>false</OffBalance>
+		<Order></Order>
+		<AccountingFlags>
+			<Flag ref="ChartOfAccounts.Хозрасчетный.AccountingFlag.Количественный">false</Flag>
+		</AccountingFlags>
+		<ExtDimensionTypes />
+	</Item>
+	<Item id="a564fa81-9cb3-4346-b3a2-91afe0c7d3b4">
+		<Name>ПрибылиИУбытки</Name>
+		<Code>99</Code>
+		<Description>ПрибылиИУбытки</Description>
+		<AccountType>ActivePassive</AccountType>
+		<OffBalance>false</OffBalance>
+		<Order></Order>
+		<AccountingFlags>
+			<Flag ref="ChartOfAccounts.Хозрасчетный.AccountingFlag.Количественный">false</Flag>
+		</AccountingFlags>
+		<ExtDimensionTypes />
+	</Item>
+<Item id="78746e3c-35f6-4b0e-a950-a9933a0fd2e1"><Name>УставныйКапитал</Name><Code>80</Code><Description>УставныйКапитал</Description><AccountType>Passive</AccountType><OffBalance>false</OffBalance><Order /><AccountingFlags><Flag ref="ChartOfAccounts.Хозрасчетный.AccountingFlag.Количественный">false</Flag></AccountingFlags><ExtDimensionTypes /></Item><Item id="71ae65bd-9cfc-4be8-b3f7-3a44f359d5cd"><Name>НераспределеннаяПрибыль</Name><Code>84</Code><Description>НераспределеннаяПрибыль</Description><AccountType>ActivePassive</AccountType><OffBalance>false</OffBalance><Order /><AccountingFlags><Flag ref="ChartOfAccounts.Хозрасчетный.AccountingFlag.Количественный">false</Flag></AccountingFlags><ExtDimensionTypes /></Item></PredefinedData>

@@ -1,0 +1,14 @@
+{
+  "type": "InformationRegister",
+  "name": "ЖурналОпераций",
+  "dimensions": [
+    "Организация: CatalogRef.Организации",
+    "Документ: DefinedType.УчетныйДокумент"
+  ],
+  "resources": [
+    "ДатаОперации: DateTime",
+    "Порядок: Number(15,0)",
+    "Предшественник: DefinedType.УчетныйДокумент"
+  ],
+  "periodicity": "Nonperiodical"
+}

@@ -1,0 +1,171 @@
+{
+  "type": "ChartOfAccounts",
+  "name": "Хозрасчетный",
+  "codeLength": 8,
+  "descriptionLength": 100,
+  "extDimensionTypes": "ChartOfCharacteristicTypes.ВидыСубконто",
+  "maxExtDimensionCount": 3,
+  "accountingFlags": [
+    "Количественный"
+  ],
+  "predefined": [
+    {
+      "name": "Вспомогательный",
+      "code": "000",
+      "description": "Вспомогательный",
+      "accountType": "ActivePassive"
+    },
+    {
+      "name": "Товары",
+      "code": "41.01",
+      "description": "Товары",
+      "accountType": "Active",
+      "flags": [
+        "Количественный"
+      ],
+      "subconto": [
+        "Номенклатура",
+        "Склады"
+      ]
+    },
+    {
+      "name": "ВходнойНДС",
+      "code": "19.03",
+      "description": "ВходнойНДС",
+      "accountType": "Active"
+    },
+    {
+      "name": "НДСВозвратов",
+      "code": "19.09",
+      "description": "НДСВозвратов",
+      "accountType": "Active"
+    },
+    {
+      "name": "РасчетныйСчет",
+      "code": "51",
+      "description": "РасчетныйСчет",
+      "accountType": "Active"
+    },
+    {
+      "name": "РасчетыСПоставщиками",
+      "code": "60.01",
+      "description": "РасчетыСПоставщиками",
+      "accountType": "ActivePassive",
+      "subconto": [
+        "Контрагенты",
+        "Договоры",
+        "ДокументыРасчетов"
+      ]
+    },
+    {
+      "name": "АвансыПоставщикам",
+      "code": "60.02",
+      "description": "АвансыПоставщикам",
+      "accountType": "Active",
+      "subconto": [
+        "Контрагенты",
+        "Договоры",
+        "ДокументыРасчетов"
+      ]
+    },
+    {
+      "name": "РасчетыСПокупателями",
+      "code": "62.01",
+      "description": "РасчетыСПокупателями",
+      "accountType": "ActivePassive",
+      "subconto": [
+        "Контрагенты",
+        "Договоры",
+        "ДокументыРасчетов"
+      ]
+    },
+    {
+      "name": "АвансыПокупателей",
+      "code": "62.02",
+      "description": "АвансыПокупателей",
+      "accountType": "Passive",
+      "subconto": [
+        "Контрагенты",
+        "Договоры",
+        "ДокументыРасчетов"
+      ]
+    },
+    {
+      "name": "РасчетыПоНДС",
+      "code": "68.02",
+      "description": "РасчетыПоНДС",
+      "accountType": "ActivePassive"
+    },
+    {
+      "name": "НалогНаПрибыль",
+      "code": "68.04",
+      "description": "НалогНаПрибыль",
+      "accountType": "ActivePassive"
+    },
+    {
+      "name": "НалогФедеральный",
+      "code": "68.04.1",
+      "description": "НалогФедеральный",
+      "accountType": "ActivePassive"
+    },
+    {
+      "name": "НалогРегиональный",
+      "code": "68.04.2",
+      "description": "НалогРегиональный",
+      "accountType": "ActivePassive"
+    },
+    {
+      "name": "НДСАвансов",
+      "code": "76.АВ",
+      "description": "НДСАвансов",
+      "accountType": "Active",
+      "subconto": [
+        "Контрагенты",
+        "Договоры",
+        "ДокументыРасчетов"
+      ]
+    },
+    {
+      "name": "Выручка",
+      "code": "90.01",
+      "description": "Выручка",
+      "accountType": "Passive"
+    },
+    {
+      "name": "Себестоимость",
+      "code": "90.02",
+      "description": "Себестоимость",
+      "accountType": "Active"
+    },
+    {
+      "name": "НДСПродаж",
+      "code": "90.03",
+      "description": "НДСПродаж",
+      "accountType": "Active"
+    },
+    {
+      "name": "РезультатПродаж",
+      "code": "90.09",
+      "description": "РезультатПродаж",
+      "accountType": "ActivePassive"
+    },
+    {
+      "name": "ПрибылиИУбытки",
+      "code": "99",
+      "description": "ПрибылиИУбытки",
+      "accountType": "ActivePassive"
+    },
+    {
+      "name": "УставныйКапитал",
+      "code": "80",
+      "description": "УставныйКапитал",
+      "accountType": "Passive"
+    },
+    {
+      "name": "НераспределеннаяПрибыль",
+      "code": "84",
+      "description": "НераспределеннаяПрибыль",
+      "accountType": "ActivePassive"
+    }
+  ]
+}

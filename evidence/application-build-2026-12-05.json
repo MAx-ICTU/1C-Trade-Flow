@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-05",
+  "businessTests": "not yet executed",
+  "updateDB": "passed",
+  "xmlLoad": "passed",
+  "evidence": "application-build-2026-12-05.txt",
+  "platform": "8.3.27.2342",
+  "checkConfig": {
+    "exitCode": 0,
+    "contexts": [
+      "server",
+      "thinClient",
+      "externalConnection"
+    ]
+  }
+}

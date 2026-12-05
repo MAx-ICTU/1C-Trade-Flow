@@ -1,0 +1,26 @@
+{
+  "type": "AccountingRegister",
+  "name": "Хозрасчетный",
+  "chartOfAccounts": "ChartOfAccounts.Хозрасчетный",
+  "correspondence": true,
+  "dimensions": [
+    {
+      "name": "Организация",
+      "type": "CatalogRef.Организации",
+      "balance": true
+    }
+  ],
+  "resources": [
+    {
+      "name": "Сумма",
+      "type": "Number(18,2)",
+      "balance": true
+    },
+    {
+      "name": "Количество",
+      "type": "Number(18,3)",
+      "balance": false,
+      "accountingFlag": "ChartOfAccounts.Хозрасчетный.AccountingFlag.Количественный"
+    }
+  ]
+}

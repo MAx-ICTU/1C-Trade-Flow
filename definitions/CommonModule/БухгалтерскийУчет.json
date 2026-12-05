@@ -1,0 +1,7 @@
+{
+  "type": "CommonModule",
+  "name": "БухгалтерскийУчет",
+  "server": true,
+  "serverCall": true,
+  "externalConnection": true
+}

@@ -1,0 +1,7 @@
+{
+  "type": "DataProcessor",
+  "name": "РабочееМесто",
+  "attributes": [
+    "Информация: String(1000)"
+  ]
+}

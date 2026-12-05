@@ -1,0 +1,10 @@
+{
+  "type": "InformationRegister",
+  "name": "ЗависимостиДокументов",
+  "dimensions": [
+    "Предшественник: DefinedType.УчетныйДокумент",
+    "Зависимый: DefinedType.УчетныйДокумент"
+  ],
+  "resources": [],
+  "periodicity": "Nonperiodical"
+}

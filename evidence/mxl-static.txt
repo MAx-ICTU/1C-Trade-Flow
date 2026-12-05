@@ -1,0 +1,36 @@
+[OK] Compiled: C:\Users\maksi\Documents\ChatGPT\Разработка идей-бизнеса\1c-trade-flow\src\CommonTemplates\СчетНаОплату\Ext\Template.xml
+     Page: A4-landscape -> target 780, defaultWidth=71
+     Areas: 5, Rows: 14, Columns: 10
+     Fonts: 2, Lines: 1, Formats: 21
+     Merges: 12
+=== Validation OK: Template.СчетНаОплату (6 checks) ===
+[OK] Compiled: C:\Users\maksi\Documents\ChatGPT\Разработка идей-бизнеса\1c-trade-flow\src\CommonTemplates\Накладная\Ext\Template.xml
+     Page: A4-landscape -> target 780, defaultWidth=71
+     Areas: 5, Rows: 14, Columns: 10
+     Fonts: 2, Lines: 1, Formats: 21
+     Merges: 12
+=== Validation OK: Template.Накладная (6 checks) ===
+[OK] Compiled: C:\Users\maksi\Documents\ChatGPT\Разработка идей-бизнеса\1c-trade-flow\src\CommonTemplates\Возврат\Ext\Template.xml
+     Page: A4-landscape -> target 780, defaultWidth=71
+     Areas: 5, Rows: 14, Columns: 10
+     Fonts: 2, Lines: 1, Formats: 21
+     Merges: 12
+=== Validation OK: Template.Возврат (6 checks) ===
+[OK] Compiled: C:\Users\maksi\Documents\ChatGPT\Разработка идей-бизнеса\1c-trade-flow\src\CommonTemplates\АктСверки\Ext\Template.xml
+     Page: A4-landscape -> target 780, defaultWidth=71
+     Areas: 5, Rows: 9, Columns: 10
+     Fonts: 2, Lines: 1, Formats: 19
+     Merges: 15
+=== Validation OK: Template.АктСверки (6 checks) ===
+[OK] Compiled: C:\Users\maksi\Documents\ChatGPT\Разработка идей-бизнеса\1c-trade-flow\src\CommonTemplates\СчетФактура\Ext\Template.xml
+     Page: A4-landscape -> target 780, defaultWidth=40
+     Areas: 5, Rows: 22, Columns: 19
+     Fonts: 1, Lines: 1, Formats: 21
+     Merges: 20
+=== Validation OK: Template.СчетФактура (6 checks) ===
+[OK] Compiled: C:\Users\maksi\Documents\ChatGPT\Разработка идей-бизнеса\1c-trade-flow\src\CommonTemplates\КорректировочныйСчетФактура\Ext\Template.xml
+     Page: A4-landscape -> target 780, defaultWidth=38
+     Areas: 9, Rows: 22, Columns: 20
+     Fonts: 1, Lines: 1, Formats: 20
+     Merges: 17
+=== Validation OK: Template.КорректировочныйСчетФактура (6 checks) ===

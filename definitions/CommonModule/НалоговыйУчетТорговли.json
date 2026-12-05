@@ -1,0 +1,7 @@
+{
+  "type": "CommonModule",
+  "name": "НалоговыйУчетТорговли",
+  "server": true,
+  "serverCall": true,
+  "externalConnection": true
+}

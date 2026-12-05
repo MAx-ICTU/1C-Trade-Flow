@@ -1,0 +1,15 @@
+{
+  "type": "Catalog",
+  "name": "БанковскиеСчета",
+  "descriptionLength": 150,
+  "codeLength": 12,
+  "checkUnique": true,
+  "attributes": [
+    "Организация: CatalogRef.Организации",
+    "Контрагент: CatalogRef.Контрагенты",
+    "НомерСчета: String(20)",
+    "БИК: String(9)",
+    "Банк: String(150)",
+    "КорреспондентскийСчет: String(20)"
+  ]
+}

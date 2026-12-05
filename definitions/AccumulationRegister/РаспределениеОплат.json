@@ -1,0 +1,17 @@
+{
+  "type": "AccumulationRegister",
+  "name": "РаспределениеОплат",
+  "dimensions": [
+    "Организация: CatalogRef.Организации",
+    "Контрагент: CatalogRef.Контрагенты",
+    "Договор: CatalogRef.Договоры",
+    "Платеж: DefinedType.УчетныйДокумент",
+    "ОснованиеРасчетов: DefinedType.УчетныйДокумент"
+  ],
+  "resources": [
+    "Сумма: Number(18,2)",
+    "СуммаАванса: Number(18,2)",
+    "НДСАванса: Number(18,2)"
+  ],
+  "registerType": "Balance"
+}

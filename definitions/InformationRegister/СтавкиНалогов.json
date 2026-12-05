@@ -1,0 +1,11 @@
+{
+  "type": "InformationRegister",
+  "name": "СтавкиНалогов",
+  "dimensions": [
+    "ВидНалога: String(30)"
+  ],
+  "resources": [
+    "Ставка: Number(5,2)"
+  ],
+  "periodicity": "Day"
+}

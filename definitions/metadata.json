@@ -1,0 +1,1416 @@
+[
+  {
+    "type": "DefinedType",
+    "name": "УчетныйДокумент",
+    "valueType": "DocumentRef.ВводНачальныхОстатков + DocumentRef.ПоступлениеТоваров + DocumentRef.ЗаказПокупателя + DocumentRef.ОтменаРезерва + DocumentRef.ПеремещениеТоваров + DocumentRef.РеализацияТоваров + DocumentRef.ВозвратПокупателя + DocumentRef.ПоступлениеДенег + DocumentRef.СписаниеДенег + DocumentRef.СчетФактураПолученный + DocumentRef.СчетФактураВыданный + DocumentRef.СчетФактураАвансовый + DocumentRef.СчетФактураКорректировочный + DocumentRef.ЗакрытиеПериода"
+  },
+  {
+    "type": "Catalog",
+    "name": "Организации",
+    "descriptionLength": 150,
+    "codeLength": 12,
+    "checkUnique": true,
+    "attributes": [
+      "ИНН: String(12)",
+      "КПП: String(9)",
+      "ПолноеНаименование: String(200)",
+      "Адрес: String(300)",
+      "Руководитель: String(100)",
+      "ГлавныйБухгалтер: String(100)",
+      "Телефон: String(30)"
+    ]
+  },
+  {
+    "type": "Catalog",
+    "name": "Склады",
+    "descriptionLength": 150,
+    "codeLength": 12,
+    "checkUnique": true,
+    "attributes": [
+      "Организация: CatalogRef.Организации | req",
+      "Адрес: String(300)",
+      "Ответственный: String(100)"
+    ]
+  },
+  {
+    "type": "Catalog",
+    "name": "ЕдиницыИзмерения",
+    "descriptionLength": 150,
+    "codeLength": 12,
+    "checkUnique": true,
+    "attributes": [
+      "КодОКЕИ: String(3)"
+    ]
+  },
+  {
+    "type": "Catalog",
+    "name": "Номенклатура",
+    "descriptionLength": 150,
+    "codeLength": 12,
+    "checkUnique": true,
+    "attributes": [
+      "ЕдиницаИзмерения: CatalogRef.ЕдиницыИзмерения | req",
+      "Артикул: String(30)"
+    ]
+  },
+  {
+    "type": "Catalog",
+    "name": "Контрагенты",
+    "descriptionLength": 150,
+    "codeLength": 12,
+    "checkUnique": true,
+    "attributes": [
+      "ИНН: String(12)",
+      "КПП: String(9)",
+      "ПолноеНаименование: String(200)",
+      "Адрес: String(300)",
+      "Поставщик: Boolean",
+      "Покупатель: Boolean"
+    ]
+  },
+  {
+    "type": "Catalog",
+    "name": "Договоры",
+    "descriptionLength": 150,
+    "codeLength": 12,
+    "checkUnique": true,
+    "attributes": [
+      "Организация: CatalogRef.Организации | req",
+      "Контрагент: CatalogRef.Контрагенты | req",
+      "НомерДоговора: String(40)",
+      "ДатаДоговора: Date"
+    ]
+  },
+  {
+    "type": "Catalog",
+    "name": "БанковскиеСчета",
+    "descriptionLength": 150,
+    "codeLength": 12,
+    "checkUnique": true,
+    "attributes": [
+      "Организация: CatalogRef.Организации",
+      "Контрагент: CatalogRef.Контрагенты",
+      "НомерСчета: String(20)",
+      "БИК: String(9)",
+      "Банк: String(150)",
+      "КорреспондентскийСчет: String(20)"
+    ]
+  },
+  {
+    "type": "Enum",
+    "name": "ВидыОперацийДенег",
+    "values": [
+      "ОплатаПокупателя",
+      "ОплатаПоставщику",
+      "ВозвратПокупателю"
+    ]
+  },
+  {
+    "type": "Enum",
+    "name": "ВидыСчетовФактур",
+    "values": [
+      "Полученный",
+      "Выданный",
+      "Авансовый",
+      "Корректировочный"
+    ]
+  },
+  {
+    "type": "Enum",
+    "name": "ВидыНалоговыхСобытий",
+    "values": [
+      "Входной",
+      "Продажа",
+      "АвансПолученный",
+      "ЗачетАванса",
+      "Возврат",
+      "ВозвратАванса"
+    ]
+  },
+  {
+    "type": "Enum",
+    "name": "ВидыНачальныхОстатков",
+    "values": [
+      "Товары",
+      "ДолгПокупателя",
+      "ДолгПоставщику",
+      "Деньги",
+      "Баланс"
+    ]
+  },
+  {
+    "type": "ChartOfCharacteristicTypes",
+    "name": "ВидыСубконто",
+    "valueType": "CatalogRef.Номенклатура + CatalogRef.Склады + CatalogRef.Контрагенты + CatalogRef.Договоры + DefinedType.УчетныйДокумент",
+    "predefined": [
+      "Номенклатура: CatalogRef.Номенклатура",
+      "Склады: CatalogRef.Склады",
+      "Контрагенты: CatalogRef.Контрагенты",
+      "Договоры: CatalogRef.Договоры",
+      "ДокументыРасчетов: DefinedType.УчетныйДокумент"
+    ]
+  },
+  {
+    "type": "ChartOfAccounts",
+    "name": "Хозрасчетный",
+    "codeLength": 8,
+    "descriptionLength": 100,
+    "extDimensionTypes": "ChartOfCharacteristicTypes.ВидыСубконто",
+    "maxExtDimensionCount": 3,
+    "accountingFlags": [
+      "Количественный"
+    ],
+    "predefined": [
+      {
+        "name": "Вспомогательный",
+        "code": "000",
+        "description": "Вспомогательный",
+        "accountType": "ActivePassive"
+      },
+      {
+        "name": "Товары",
+        "code": "41.01",
+        "description": "Товары",
+        "accountType": "Active",
+        "flags": [
+          "Количественный"
+        ],
+        "subconto": [
+          "Номенклатура",
+          "Склады"
+        ]
+      },
+      {
+        "name": "ВходнойНДС",
+        "code": "19.03",
+        "description": "ВходнойНДС",
+        "accountType": "Active"
+      },
+      {
+        "name": "НДСВозвратов",
+        "code": "19.09",
+        "description": "НДСВозвратов",
+        "accountType": "Active"
+      },
+      {
+        "name": "РасчетныйСчет",
+        "code": "51",
+        "description": "РасчетныйСчет",
+        "accountType": "Active"
+      },
+      {
+        "name": "РасчетыСПоставщиками",
+        "code": "60.01",
+        "description": "РасчетыСПоставщиками",
+        "accountType": "ActivePassive",
+        "subconto": [
+          "Контрагенты",
+          "Договоры",
+          "ДокументыРасчетов"
+        ]
+      },
+      {
+        "name": "АвансыПоставщикам",
+        "code": "60.02",
+        "description": "АвансыПоставщикам",
+        "accountType": "Active",
+        "subconto": [
+          "Контрагенты",
+          "Договоры",
+          "ДокументыРасчетов"
+        ]
+      },
+      {
+        "name": "РасчетыСПокупателями",
+        "code": "62.01",
+        "description": "РасчетыСПокупателями",
+        "accountType": "ActivePassive",
+        "subconto": [
+          "Контрагенты",
+          "Договоры",
+          "ДокументыРасчетов"
+        ]
+      },
+      {
+        "name": "АвансыПокупателей",
+        "code": "62.02",
+        "description": "АвансыПокупателей",
+        "accountType": "Passive",
+        "subconto": [
+          "Контрагенты",
+          "Договоры",
+          "ДокументыРасчетов"
+        ]
+      },
+      {
+        "name": "РасчетыПоНДС",
+        "code": "68.02",
+        "description": "РасчетыПоНДС",
+        "accountType": "ActivePassive"
+      },
+      {
+        "name": "НалогНаПрибыль",
+        "code": "68.04",
+        "description": "НалогНаПрибыль",
+        "accountType": "ActivePassive"
+      },
+      {
+        "name": "НалогФедеральный",
+        "code": "68.04.1",
+        "description": "НалогФедеральный",
+        "accountType": "ActivePassive"
+      },
+      {
+        "name": "НалогРегиональный",
+        "code": "68.04.2",
+        "description": "НалогРегиональный",
+        "accountType": "ActivePassive"
+      },
+      {
+        "name": "НДСАвансов",
+        "code": "76.АВ",
+        "description": "НДСАвансов",
+        "accountType": "Active",
+        "subconto": [
+          "Контрагенты",
+          "Договоры",
+          "ДокументыРасчетов"
+        ]
+      },
+      {
+        "name": "Выручка",
+        "code": "90.01",
+        "description": "Выручка",
+        "accountType": "Passive"
+      },
+      {
+        "name": "Себестоимость",
+        "code": "90.02",
+        "description": "Себестоимость",
+        "accountType": "Active"
+      },
+      {
+        "name": "НДСПродаж",
+        "code": "90.03",
+        "description": "НДСПродаж",
+        "accountType": "Active"
+      },
+      {
+        "name": "РезультатПродаж",
+        "code": "90.09",
+        "description": "РезультатПродаж",
+        "accountType": "ActivePassive"
+      },
+      {
+        "name": "ПрибылиИУбытки",
+        "code": "99",
+        "description": "ПрибылиИУбытки",
+        "accountType": "ActivePassive"
+      },
+      {
+        "name": "УставныйКапитал",
+        "code": "80",
+        "description": "УставныйКапитал",
+        "accountType": "Passive"
+      },
+      {
+        "name": "НераспределеннаяПрибыль",
+        "code": "84",
+        "description": "НераспределеннаяПрибыль",
+        "accountType": "ActivePassive"
+      }
+    ]
+  },
+  {
+    "type": "AccountingRegister",
+    "name": "Хозрасчетный",
+    "chartOfAccounts": "ChartOfAccounts.Хозрасчетный",
+    "correspondence": true,
+    "dimensions": [
+      {
+        "name": "Организация",
+        "type": "CatalogRef.Организации",
+        "balance": true
+      }
+    ],
+    "resources": [
+      {
+        "name": "Сумма",
+        "type": "Number(18,2)",
+        "balance": true
+      },
+      {
+        "name": "Количество",
+        "type": "Number(18,3)",
+        "balance": false,
+        "accountingFlag": "ChartOfAccounts.Хозрасчетный.AccountingFlag.Количественный"
+      }
+    ]
+  },
+  {
+    "type": "AccumulationRegister",
+    "name": "ТоварыНаСкладах",
+    "dimensions": [
+      "Организация: CatalogRef.Организации",
+      "Склад: CatalogRef.Склады",
+      "Номенклатура: CatalogRef.Номенклатура"
+    ],
+    "resources": [
+      "Количество: Number(18,3)",
+      "Стоимость: Number(18,2)"
+    ],
+    "registerType": "Balance"
+  },
+  {
+    "type": "AccumulationRegister",
+    "name": "Резервы",
+    "dimensions": [
+      "Организация: CatalogRef.Организации",
+      "Склад: CatalogRef.Склады",
+      "Номенклатура: CatalogRef.Номенклатура",
+      "Заказ: DocumentRef.ЗаказПокупателя",
+      "СтрокаЗаказа: String(36)"
+    ],
+    "resources": [
+      "Количество: Number(18,3)"
+    ],
+    "registerType": "Balance"
+  },
+  {
+    "type": "AccumulationRegister",
+    "name": "ИсполнениеЗаказов",
+    "dimensions": [
+      "Заказ: DocumentRef.ЗаказПокупателя",
+      "СтрокаЗаказа: String(36)",
+      "ВидСобытия: String(30)"
+    ],
+    "resources": [
+      "КоличествоЗаказано: Number(18,3)",
+      "КоличествоОтгружено: Number(18,3)",
+      "КоличествоОтменено: Number(18,3)"
+    ],
+    "registerType": "Turnovers"
+  },
+  {
+    "type": "AccumulationRegister",
+    "name": "Продажи",
+    "dimensions": [
+      "Организация: CatalogRef.Организации",
+      "Склад: CatalogRef.Склады",
+      "Номенклатура: CatalogRef.Номенклатура",
+      "Контрагент: CatalogRef.Контрагенты",
+      "Договор: CatalogRef.Договоры",
+      "Заказ: DocumentRef.ЗаказПокупателя",
+      "Реализация: DocumentRef.РеализацияТоваров",
+      "СтрокаРеализации: String(36)"
+    ],
+    "resources": [
+      "Количество: Number(18,3)",
+      "ВыручкаБезНДС: Number(18,2)",
+      "НДС: Number(18,2)",
+      "Себестоимость: Number(18,2)"
+    ],
+    "registerType": "Turnovers"
+  },
+  {
+    "type": "AccumulationRegister",
+    "name": "Возвраты",
+    "dimensions": [
+      "Реализация: DocumentRef.РеализацияТоваров",
+      "СтрокаРеализации: String(36)"
+    ],
+    "resources": [
+      "Количество: Number(18,3)",
+      "Себестоимость: Number(18,2)",
+      "СуммаБезНДС: Number(18,2)",
+      "НДС: Number(18,2)"
+    ],
+    "registerType": "Turnovers"
+  },
+  {
+    "type": "AccumulationRegister",
+    "name": "Расчеты",
+    "dimensions": [
+      "Организация: CatalogRef.Организации",
+      "Контрагент: CatalogRef.Контрагенты",
+      "Договор: CatalogRef.Договоры",
+      "ОснованиеРасчетов: DefinedType.УчетныйДокумент",
+      "ВидРасчетов: String(30)"
+    ],
+    "resources": [
+      "Сумма: Number(18,2)"
+    ],
+    "registerType": "Balance"
+  },
+  {
+    "type": "AccumulationRegister",
+    "name": "ДенежныеСредства",
+    "dimensions": [
+      "Организация: CatalogRef.Организации",
+      "БанковскийСчет: CatalogRef.БанковскиеСчета"
+    ],
+    "resources": [
+      "Сумма: Number(18,2)"
+    ],
+    "registerType": "Balance"
+  },
+  {
+    "type": "AccumulationRegister",
+    "name": "НДС",
+    "dimensions": [
+      "Организация: CatalogRef.Организации",
+      "ВидСобытия: String(30)",
+      "Основание: DefinedType.УчетныйДокумент",
+      "СчетФактура: DefinedType.УчетныйДокумент",
+      "ИдентификаторСобытия: String(150)",
+      "Ставка: Number(5,2)"
+    ],
+    "resources": [
+      "База: Number(18,2)",
+      "НДС: Number(18,2)"
+    ],
+    "registerType": "Turnovers"
+  },
+  {
+    "type": "AccumulationRegister",
+    "name": "НалоговыйУчет",
+    "dimensions": [
+      "Организация: CatalogRef.Организации",
+      "ВидДоходаРасхода: String(30)",
+      "Основание: DefinedType.УчетныйДокумент"
+    ],
+    "resources": [
+      "Доход: Number(18,2)",
+      "Расход: Number(18,2)",
+      "Налог: Number(18,2)"
+    ],
+    "registerType": "Turnovers"
+  },
+  {
+    "type": "AccumulationRegister",
+    "name": "РаспределениеОплат",
+    "dimensions": [
+      "Организация: CatalogRef.Организации",
+      "Контрагент: CatalogRef.Контрагенты",
+      "Договор: CatalogRef.Договоры",
+      "Платеж: DefinedType.УчетныйДокумент",
+      "ОснованиеРасчетов: DefinedType.УчетныйДокумент"
+    ],
+    "resources": [
+      "Сумма: Number(18,2)",
+      "СуммаАванса: Number(18,2)",
+      "НДСАванса: Number(18,2)"
+    ],
+    "registerType": "Balance"
+  },
+  {
+    "type": "InformationRegister",
+    "name": "СтавкиНалогов",
+    "dimensions": [
+      "ВидНалога: String(30)"
+    ],
+    "resources": [
+      "Ставка: Number(5,2)"
+    ],
+    "periodicity": "Day"
+  },
+  {
+    "type": "InformationRegister",
+    "name": "ЖурналОпераций",
+    "dimensions": [
+      "Организация: CatalogRef.Организации",
+      "Документ: DefinedType.УчетныйДокумент"
+    ],
+    "resources": [
+      "ДатаОперации: DateTime",
+      "Порядок: Number(15,0)",
+      "Предшественник: DefinedType.УчетныйДокумент"
+    ],
+    "periodicity": "Nonperiodical"
+  },
+  {
+    "type": "InformationRegister",
+    "name": "ЗависимостиДокументов",
+    "dimensions": [
+      "Предшественник: DefinedType.УчетныйДокумент",
+      "Зависимый: DefinedType.УчетныйДокумент"
+    ],
+    "resources": [],
+    "periodicity": "Nonperiodical"
+  },
+  {
+    "type": "InformationRegister",
+    "name": "ЗакрытыеПериоды",
+    "dimensions": [
+      "Организация: CatalogRef.Организации",
+      "Месяц: Date"
+    ],
+    "resources": [
+      "ДатаГраницы: DateTime",
+      "ДокументЗакрытия: DocumentRef.ЗакрытиеПериода"
+    ],
+    "periodicity": "Nonperiodical"
+  },
+  {
+    "type": "InformationRegister",
+    "name": "ДемоКлючи",
+    "dimensions": [
+      "Набор: String(40)",
+      "Ключ: String(100)"
+    ],
+    "resources": [
+      "СсылкаОбъекта: DefinedType.УчетныйДокумент + CatalogRef.Организации + CatalogRef.Склады + CatalogRef.ЕдиницыИзмерения + CatalogRef.Номенклатура + CatalogRef.Контрагенты + CatalogRef.Договоры + CatalogRef.БанковскиеСчета"
+    ],
+    "periodicity": "Nonperiodical"
+  },
+  {
+    "type": "Document",
+    "name": "ВводНачальныхОстатков",
+    "attributes": [
+      "Организация: CatalogRef.Организации | req",
+      "Контрагент: CatalogRef.Контрагенты",
+      "Договор: CatalogRef.Договоры",
+      "Склад: CatalogRef.Склады",
+      "СкладПолучатель: CatalogRef.Склады",
+      "Основание: DefinedType.УчетныйДокумент",
+      "БанковскийСчет: CatalogRef.БанковскиеСчета",
+      "ВидОперации: EnumRef.ВидыОперацийДенег",
+      "Сумма: Number(18,2)",
+      "СуммаБезНДС: Number(18,2)",
+      "НДС: Number(18,2)",
+      "СуммаСНДС: Number(18,2)",
+      "УсловияВычетаВыполнены: Boolean",
+      "НомерВходящегоДокумента: String(40)",
+      "ДатаВходящегоДокумента: Date",
+      "МесяцЗакрытия: Date",
+      "Комментарий: String(300)"
+    ],
+    "tabularSections": {
+      "Товары": [
+        "ИдентификаторСтроки: String(36)",
+        "Номенклатура: CatalogRef.Номенклатура",
+        "Количество: Number(15,3)",
+        "ЦенаБезНДС: Number(15,4)",
+        "СкидкаПроцент: Number(5,2)",
+        "СтавкаНДС: Number(5,2)",
+        "СуммаБезНДС: Number(18,2)",
+        "НДС: Number(18,2)",
+        "СуммаСНДС: Number(18,2)",
+        "Себестоимость: Number(18,2)",
+        "СтрокаОснования: String(36)"
+      ],
+      "Остатки": [
+        "ВидОстатка: EnumRef.ВидыНачальныхОстатков",
+        "Контрагент: CatalogRef.Контрагенты",
+        "Договор: CatalogRef.Договоры",
+        "Счет: ChartOfAccountsRef.Хозрасчетный",
+        "Сумма: Number(18,2)",
+        "Дебет: Boolean"
+      ]
+    },
+    "registerRecords": [
+      "AccumulationRegister.ТоварыНаСкладах",
+      "AccumulationRegister.Резервы",
+      "AccumulationRegister.ИсполнениеЗаказов",
+      "AccumulationRegister.Продажи",
+      "AccumulationRegister.Возвраты",
+      "AccumulationRegister.Расчеты",
+      "AccumulationRegister.ДенежныеСредства",
+      "AccumulationRegister.НДС",
+      "AccumulationRegister.НалоговыйУчет",
+      "AccumulationRegister.РаспределениеОплат",
+      "AccountingRegister.Хозрасчетный"
+    ],
+    "basedOn": [],
+    "postInPrivilegedMode": true,
+    "unpostInPrivilegedMode": true
+  },
+  {
+    "type": "Document",
+    "name": "ПоступлениеТоваров",
+    "attributes": [
+      "Организация: CatalogRef.Организации | req",
+      "Контрагент: CatalogRef.Контрагенты",
+      "Договор: CatalogRef.Договоры",
+      "Склад: CatalogRef.Склады",
+      "СкладПолучатель: CatalogRef.Склады",
+      "Основание: DefinedType.УчетныйДокумент",
+      "БанковскийСчет: CatalogRef.БанковскиеСчета",
+      "ВидОперации: EnumRef.ВидыОперацийДенег",
+      "Сумма: Number(18,2)",
+      "СуммаБезНДС: Number(18,2)",
+      "НДС: Number(18,2)",
+      "СуммаСНДС: Number(18,2)",
+      "УсловияВычетаВыполнены: Boolean",
+      "НомерВходящегоДокумента: String(40)",
+      "ДатаВходящегоДокумента: Date",
+      "МесяцЗакрытия: Date",
+      "Комментарий: String(300)"
+    ],
+    "tabularSections": {
+      "Товары": [
+        "ИдентификаторСтроки: String(36)",
+        "Номенклатура: CatalogRef.Номенклатура",
+        "Количество: Number(15,3)",
+        "ЦенаБезНДС: Number(15,4)",
+        "СкидкаПроцент: Number(5,2)",
+        "СтавкаНДС: Number(5,2)",
+        "СуммаБезНДС: Number(18,2)",
+        "НДС: Number(18,2)",
+        "СуммаСНДС: Number(18,2)",
+        "Себестоимость: Number(18,2)",
+        "СтрокаОснования: String(36)"
+      ]
+    },
+    "registerRecords": [
+      "AccumulationRegister.ТоварыНаСкладах",
+      "AccumulationRegister.Резервы",
+      "AccumulationRegister.ИсполнениеЗаказов",
+      "AccumulationRegister.Продажи",
+      "AccumulationRegister.Возвраты",
+      "AccumulationRegister.Расчеты",
+      "AccumulationRegister.ДенежныеСредства",
+      "AccumulationRegister.НДС",
+      "AccumulationRegister.НалоговыйУчет",
+      "AccumulationRegister.РаспределениеОплат",
+      "AccountingRegister.Хозрасчетный"
+    ],
+    "basedOn": [],
+    "postInPrivilegedMode": true,
+    "unpostInPrivilegedMode": true
+  },
+  {
+    "type": "Document",
+    "name": "ЗаказПокупателя",
+    "attributes": [
+      "Организация: CatalogRef.Организации | req",
+      "Контрагент: CatalogRef.Контрагенты",
+      "Договор: CatalogRef.Договоры",
+      "Склад: CatalogRef.Склады",
+      "СкладПолучатель: CatalogRef.Склады",
+      "Основание: DefinedType.УчетныйДокумент",
+      "БанковскийСчет: CatalogRef.БанковскиеСчета",
+      "ВидОперации: EnumRef.ВидыОперацийДенег",
+      "Сумма: Number(18,2)",
+      "СуммаБезНДС: Number(18,2)",
+      "НДС: Number(18,2)",
+      "СуммаСНДС: Number(18,2)",
+      "УсловияВычетаВыполнены: Boolean",
+      "НомерВходящегоДокумента: String(40)",
+      "ДатаВходящегоДокумента: Date",
+      "МесяцЗакрытия: Date",
+      "Комментарий: String(300)"
+    ],
+    "tabularSections": {
+      "Товары": [
+        "ИдентификаторСтроки: String(36)",
+        "Номенклатура: CatalogRef.Номенклатура",
+        "Количество: Number(15,3)",
+        "ЦенаБезНДС: Number(15,4)",
+        "СкидкаПроцент: Number(5,2)",
+        "СтавкаНДС: Number(5,2)",
+        "СуммаБезНДС: Number(18,2)",
+        "НДС: Number(18,2)",
+        "СуммаСНДС: Number(18,2)",
+        "Себестоимость: Number(18,2)",
+        "СтрокаОснования: String(36)"
+      ]
+    },
+    "registerRecords": [
+      "AccumulationRegister.ТоварыНаСкладах",
+      "AccumulationRegister.Резервы",
+      "AccumulationRegister.ИсполнениеЗаказов",
+      "AccumulationRegister.Продажи",
+      "AccumulationRegister.Возвраты",
+      "AccumulationRegister.Расчеты",
+      "AccumulationRegister.ДенежныеСредства",
+      "AccumulationRegister.НДС",
+      "AccumulationRegister.НалоговыйУчет",
+      "AccumulationRegister.РаспределениеОплат",
+      "AccountingRegister.Хозрасчетный"
+    ],
+    "basedOn": [],
+    "postInPrivilegedMode": true,
+    "unpostInPrivilegedMode": true
+  },
+  {
+    "type": "Document",
+    "name": "ОтменаРезерва",
+    "attributes": [
+      "Организация: CatalogRef.Организации | req",
+      "Контрагент: CatalogRef.Контрагенты",
+      "Договор: CatalogRef.Договоры",
+      "Склад: CatalogRef.Склады",
+      "СкладПолучатель: CatalogRef.Склады",
+      "Основание: DefinedType.УчетныйДокумент",
+      "БанковскийСчет: CatalogRef.БанковскиеСчета",
+      "ВидОперации: EnumRef.ВидыОперацийДенег",
+      "Сумма: Number(18,2)",
+      "СуммаБезНДС: Number(18,2)",
+      "НДС: Number(18,2)",
+      "СуммаСНДС: Number(18,2)",
+      "УсловияВычетаВыполнены: Boolean",
+      "НомерВходящегоДокумента: String(40)",
+      "ДатаВходящегоДокумента: Date",
+      "МесяцЗакрытия: Date",
+      "Комментарий: String(300)"
+    ],
+    "tabularSections": {
+      "Товары": [
+        "ИдентификаторСтроки: String(36)",
+        "Номенклатура: CatalogRef.Номенклатура",
+        "Количество: Number(15,3)",
+        "ЦенаБезНДС: Number(15,4)",
+        "СкидкаПроцент: Number(5,2)",
+        "СтавкаНДС: Number(5,2)",
+        "СуммаБезНДС: Number(18,2)",
+        "НДС: Number(18,2)",
+        "СуммаСНДС: Number(18,2)",
+        "Себестоимость: Number(18,2)",
+        "СтрокаОснования: String(36)"
+      ]
+    },
+    "registerRecords": [
+      "AccumulationRegister.ТоварыНаСкладах",
+      "AccumulationRegister.Резервы",
+      "AccumulationRegister.ИсполнениеЗаказов",
+      "AccumulationRegister.Продажи",
+      "AccumulationRegister.Возвраты",
+      "AccumulationRegister.Расчеты",
+      "AccumulationRegister.ДенежныеСредства",
+      "AccumulationRegister.НДС",
+      "AccumulationRegister.НалоговыйУчет",
+      "AccumulationRegister.РаспределениеОплат",
+      "AccountingRegister.Хозрасчетный"
+    ],
+    "basedOn": [
+      "Document.ЗаказПокупателя"
+    ],
+    "postInPrivilegedMode": true,
+    "unpostInPrivilegedMode": true
+  },
+  {
+    "type": "Document",
+    "name": "ПеремещениеТоваров",
+    "attributes": [
+      "Организация: CatalogRef.Организации | req",
+      "Контрагент: CatalogRef.Контрагенты",
+      "Договор: CatalogRef.Договоры",
+      "Склад: CatalogRef.Склады",
+      "СкладПолучатель: CatalogRef.Склады",
+      "Основание: DefinedType.УчетныйДокумент",
+      "БанковскийСчет: CatalogRef.БанковскиеСчета",
+      "ВидОперации: EnumRef.ВидыОперацийДенег",
+      "Сумма: Number(18,2)",
+      "СуммаБезНДС: Number(18,2)",
+      "НДС: Number(18,2)",
+      "СуммаСНДС: Number(18,2)",
+      "УсловияВычетаВыполнены: Boolean",
+      "НомерВходящегоДокумента: String(40)",
+      "ДатаВходящегоДокумента: Date",
+      "МесяцЗакрытия: Date",
+      "Комментарий: String(300)"
+    ],
+    "tabularSections": {
+      "Товары": [
+        "ИдентификаторСтроки: String(36)",
+        "Номенклатура: CatalogRef.Номенклатура",
+        "Количество: Number(15,3)",
+        "ЦенаБезНДС: Number(15,4)",
+        "СкидкаПроцент: Number(5,2)",
+        "СтавкаНДС: Number(5,2)",
+        "СуммаБезНДС: Number(18,2)",
+        "НДС: Number(18,2)",
+        "СуммаСНДС: Number(18,2)",
+        "Себестоимость: Number(18,2)",
+        "СтрокаОснования: String(36)"
+      ]
+    },
+    "registerRecords": [
+      "AccumulationRegister.ТоварыНаСкладах",
+      "AccumulationRegister.Резервы",
+      "AccumulationRegister.ИсполнениеЗаказов",
+      "AccumulationRegister.Продажи",
+      "AccumulationRegister.Возвраты",
+      "AccumulationRegister.Расчеты",
+      "AccumulationRegister.ДенежныеСредства",
+      "AccumulationRegister.НДС",
+      "AccumulationRegister.НалоговыйУчет",
+      "AccumulationRegister.РаспределениеОплат",
+      "AccountingRegister.Хозрасчетный"
+    ],
+    "basedOn": [],
+    "postInPrivilegedMode": true,
+    "unpostInPrivilegedMode": true
+  },
+  {
+    "type": "Document",
+    "name": "РеализацияТоваров",
+    "attributes": [
+      "Организация: CatalogRef.Организации | req",
+      "Контрагент: CatalogRef.Контрагенты",
+      "Договор: CatalogRef.Договоры",
+      "Склад: CatalogRef.Склады",
+      "СкладПолучатель: CatalogRef.Склады",
+      "Основание: DefinedType.УчетныйДокумент",
+      "БанковскийСчет: CatalogRef.БанковскиеСчета",
+      "ВидОперации: EnumRef.ВидыОперацийДенег",
+      "Сумма: Number(18,2)",
+      "СуммаБезНДС: Number(18,2)",
+      "НДС: Number(18,2)",
+      "СуммаСНДС: Number(18,2)",
+      "УсловияВычетаВыполнены: Boolean",
+      "НомерВходящегоДокумента: String(40)",
+      "ДатаВходящегоДокумента: Date",
+      "МесяцЗакрытия: Date",
+      "Комментарий: String(300)"
+    ],
+    "tabularSections": {
+      "Товары": [
+        "ИдентификаторСтроки: String(36)",
+        "Номенклатура: CatalogRef.Номенклатура",
+        "Количество: Number(15,3)",
+        "ЦенаБезНДС: Number(15,4)",
+        "СкидкаПроцент: Number(5,2)",
+        "СтавкаНДС: Number(5,2)",
+        "СуммаБезНДС: Number(18,2)",
+        "НДС: Number(18,2)",
+        "СуммаСНДС: Number(18,2)",
+        "Себестоимость: Number(18,2)",
+        "СтрокаОснования: String(36)"
+      ]
+    },
+    "registerRecords": [
+      "AccumulationRegister.ТоварыНаСкладах",
+      "AccumulationRegister.Резервы",
+      "AccumulationRegister.ИсполнениеЗаказов",
+      "AccumulationRegister.Продажи",
+      "AccumulationRegister.Возвраты",
+      "AccumulationRegister.Расчеты",
+      "AccumulationRegister.ДенежныеСредства",
+      "AccumulationRegister.НДС",
+      "AccumulationRegister.НалоговыйУчет",
+      "AccumulationRegister.РаспределениеОплат",
+      "AccountingRegister.Хозрасчетный"
+    ],
+    "basedOn": [
+      "Document.ЗаказПокупателя"
+    ],
+    "postInPrivilegedMode": true,
+    "unpostInPrivilegedMode": true
+  },
+  {
+    "type": "Document",
+    "name": "ВозвратПокупателя",
+    "attributes": [
+      "Организация: CatalogRef.Организации | req",
+      "Контрагент: CatalogRef.Контрагенты",
+      "Договор: CatalogRef.Договоры",
+      "Склад: CatalogRef.Склады",
+      "СкладПолучатель: CatalogRef.Склады",
+      "Основание: DefinedType.УчетныйДокумент",
+      "БанковскийСчет: CatalogRef.БанковскиеСчета",
+      "ВидОперации: EnumRef.ВидыОперацийДенег",
+      "Сумма: Number(18,2)",
+      "СуммаБезНДС: Number(18,2)",
+      "НДС: Number(18,2)",
+      "СуммаСНДС: Number(18,2)",
+      "УсловияВычетаВыполнены: Boolean",
+      "НомерВходящегоДокумента: String(40)",
+      "ДатаВходящегоДокумента: Date",
+      "МесяцЗакрытия: Date",
+      "Комментарий: String(300)"
+    ],
+    "tabularSections": {
+      "Товары": [
+        "ИдентификаторСтроки: String(36)",
+        "Номенклатура: CatalogRef.Номенклатура",
+        "Количество: Number(15,3)",
+        "ЦенаБезНДС: Number(15,4)",
+        "СкидкаПроцент: Number(5,2)",
+        "СтавкаНДС: Number(5,2)",
+        "СуммаБезНДС: Number(18,2)",
+        "НДС: Number(18,2)",
+        "СуммаСНДС: Number(18,2)",
+        "Себестоимость: Number(18,2)",
+        "СтрокаОснования: String(36)"
+      ]
+    },
+    "registerRecords": [
+      "AccumulationRegister.ТоварыНаСкладах",
+      "AccumulationRegister.Резервы",
+      "AccumulationRegister.ИсполнениеЗаказов",
+      "AccumulationRegister.Продажи",
+      "AccumulationRegister.Возвраты",
+      "AccumulationRegister.Расчеты",
+      "AccumulationRegister.ДенежныеСредства",
+      "AccumulationRegister.НДС",
+      "AccumulationRegister.НалоговыйУчет",
+      "AccumulationRegister.РаспределениеОплат",
+      "AccountingRegister.Хозрасчетный"
+    ],
+    "basedOn": [
+      "Document.РеализацияТоваров"
+    ],
+    "postInPrivilegedMode": true,
+    "unpostInPrivilegedMode": true
+  },
+  {
+    "type": "Document",
+    "name": "ПоступлениеДенег",
+    "attributes": [
+      "Организация: CatalogRef.Организации | req",
+      "Контрагент: CatalogRef.Контрагенты",
+      "Договор: CatalogRef.Договоры",
+      "Склад: CatalogRef.Склады",
+      "СкладПолучатель: CatalogRef.Склады",
+      "Основание: DefinedType.УчетныйДокумент",
+      "БанковскийСчет: CatalogRef.БанковскиеСчета",
+      "ВидОперации: EnumRef.ВидыОперацийДенег",
+      "Сумма: Number(18,2)",
+      "СуммаБезНДС: Number(18,2)",
+      "НДС: Number(18,2)",
+      "СуммаСНДС: Number(18,2)",
+      "УсловияВычетаВыполнены: Boolean",
+      "НомерВходящегоДокумента: String(40)",
+      "ДатаВходящегоДокумента: Date",
+      "МесяцЗакрытия: Date",
+      "Комментарий: String(300)"
+    ],
+    "tabularSections": {
+      "Распределение": [
+        "ОснованиеРасчетов: DefinedType.УчетныйДокумент",
+        "ВидРаспределения: String(30)",
+        "Сумма: Number(18,2)",
+        "СуммаАванса: Number(18,2)",
+        "НДСАванса: Number(18,2)"
+      ]
+    },
+    "registerRecords": [
+      "AccumulationRegister.ТоварыНаСкладах",
+      "AccumulationRegister.Резервы",
+      "AccumulationRegister.ИсполнениеЗаказов",
+      "AccumulationRegister.Продажи",
+      "AccumulationRegister.Возвраты",
+      "AccumulationRegister.Расчеты",
+      "AccumulationRegister.ДенежныеСредства",
+      "AccumulationRegister.НДС",
+      "AccumulationRegister.НалоговыйУчет",
+      "AccumulationRegister.РаспределениеОплат",
+      "AccountingRegister.Хозрасчетный"
+    ],
+    "basedOn": [
+      "Document.РеализацияТоваров"
+    ],
+    "postInPrivilegedMode": true,
+    "unpostInPrivilegedMode": true
+  },
+  {
+    "type": "Document",
+    "name": "СписаниеДенег",
+    "attributes": [
+      "Организация: CatalogRef.Организации | req",
+      "Контрагент: CatalogRef.Контрагенты",
+      "Договор: CatalogRef.Договоры",
+      "Склад: CatalogRef.Склады",
+      "СкладПолучатель: CatalogRef.Склады",
+      "Основание: DefinedType.УчетныйДокумент",
+      "БанковскийСчет: CatalogRef.БанковскиеСчета",
+      "ВидОперации: EnumRef.ВидыОперацийДенег",
+      "Сумма: Number(18,2)",
+      "СуммаБезНДС: Number(18,2)",
+      "НДС: Number(18,2)",
+      "СуммаСНДС: Number(18,2)",
+      "УсловияВычетаВыполнены: Boolean",
+      "НомерВходящегоДокумента: String(40)",
+      "ДатаВходящегоДокумента: Date",
+      "МесяцЗакрытия: Date",
+      "Комментарий: String(300)"
+    ],
+    "tabularSections": {
+      "Распределение": [
+        "ОснованиеРасчетов: DefinedType.УчетныйДокумент",
+        "ВидРаспределения: String(30)",
+        "Сумма: Number(18,2)",
+        "СуммаАванса: Number(18,2)",
+        "НДСАванса: Number(18,2)"
+      ]
+    },
+    "registerRecords": [
+      "AccumulationRegister.ТоварыНаСкладах",
+      "AccumulationRegister.Резервы",
+      "AccumulationRegister.ИсполнениеЗаказов",
+      "AccumulationRegister.Продажи",
+      "AccumulationRegister.Возвраты",
+      "AccumulationRegister.Расчеты",
+      "AccumulationRegister.ДенежныеСредства",
+      "AccumulationRegister.НДС",
+      "AccumulationRegister.НалоговыйУчет",
+      "AccumulationRegister.РаспределениеОплат",
+      "AccountingRegister.Хозрасчетный"
+    ],
+    "basedOn": [],
+    "postInPrivilegedMode": true,
+    "unpostInPrivilegedMode": true
+  },
+  {
+    "type": "Document",
+    "name": "СчетФактураПолученный",
+    "attributes": [
+      "Организация: CatalogRef.Организации | req",
+      "Контрагент: CatalogRef.Контрагенты",
+      "Договор: CatalogRef.Договоры",
+      "Склад: CatalogRef.Склады",
+      "СкладПолучатель: CatalogRef.Склады",
+      "Основание: DefinedType.УчетныйДокумент",
+      "БанковскийСчет: CatalogRef.БанковскиеСчета",
+      "ВидОперации: EnumRef.ВидыОперацийДенег",
+      "Сумма: Number(18,2)",
+      "СуммаБезНДС: Number(18,2)",
+      "НДС: Number(18,2)",
+      "СуммаСНДС: Number(18,2)",
+      "УсловияВычетаВыполнены: Boolean",
+      "НомерВходящегоДокумента: String(40)",
+      "ДатаВходящегоДокумента: Date",
+      "МесяцЗакрытия: Date",
+      "Комментарий: String(300)"
+    ],
+    "tabularSections": {
+      "Товары": [
+        "ИдентификаторСтроки: String(36)",
+        "Номенклатура: CatalogRef.Номенклатура",
+        "Количество: Number(15,3)",
+        "ЦенаБезНДС: Number(15,4)",
+        "СкидкаПроцент: Number(5,2)",
+        "СтавкаНДС: Number(5,2)",
+        "СуммаБезНДС: Number(18,2)",
+        "НДС: Number(18,2)",
+        "СуммаСНДС: Number(18,2)",
+        "Себестоимость: Number(18,2)",
+        "СтрокаОснования: String(36)"
+      ]
+    },
+    "registerRecords": [
+      "AccumulationRegister.ТоварыНаСкладах",
+      "AccumulationRegister.Резервы",
+      "AccumulationRegister.ИсполнениеЗаказов",
+      "AccumulationRegister.Продажи",
+      "AccumulationRegister.Возвраты",
+      "AccumulationRegister.Расчеты",
+      "AccumulationRegister.ДенежныеСредства",
+      "AccumulationRegister.НДС",
+      "AccumulationRegister.НалоговыйУчет",
+      "AccumulationRegister.РаспределениеОплат",
+      "AccountingRegister.Хозрасчетный"
+    ],
+    "basedOn": [
+      "Document.ПоступлениеТоваров"
+    ],
+    "postInPrivilegedMode": true,
+    "unpostInPrivilegedMode": true
+  },
+  {
+    "type": "Document",
+    "name": "СчетФактураВыданный",
+    "attributes": [
+      "Организация: CatalogRef.Организации | req",
+      "Контрагент: CatalogRef.Контрагенты",
+      "Договор: CatalogRef.Договоры",
+      "Склад: CatalogRef.Склады",
+      "СкладПолучатель: CatalogRef.Склады",
+      "Основание: DefinedType.УчетныйДокумент",
+      "БанковскийСчет: CatalogRef.БанковскиеСчета",
+      "ВидОперации: EnumRef.ВидыОперацийДенег",
+      "Сумма: Number(18,2)",
+      "СуммаБезНДС: Number(18,2)",
+      "НДС: Number(18,2)",
+      "СуммаСНДС: Number(18,2)",
+      "УсловияВычетаВыполнены: Boolean",
+      "НомерВходящегоДокумента: String(40)",
+      "ДатаВходящегоДокумента: Date",
+      "МесяцЗакрытия: Date",
+      "Комментарий: String(300)"
+    ],
+    "tabularSections": {
+      "Товары": [
+        "ИдентификаторСтроки: String(36)",
+        "Номенклатура: CatalogRef.Номенклатура",
+        "Количество: Number(15,3)",
+        "ЦенаБезНДС: Number(15,4)",
+        "СкидкаПроцент: Number(5,2)",
+        "СтавкаНДС: Number(5,2)",
+        "СуммаБезНДС: Number(18,2)",
+        "НДС: Number(18,2)",
+        "СуммаСНДС: Number(18,2)",
+        "Себестоимость: Number(18,2)",
+        "СтрокаОснования: String(36)"
+      ]
+    },
+    "registerRecords": [
+      "AccumulationRegister.ТоварыНаСкладах",
+      "AccumulationRegister.Резервы",
+      "AccumulationRegister.ИсполнениеЗаказов",
+      "AccumulationRegister.Продажи",
+      "AccumulationRegister.Возвраты",
+      "AccumulationRegister.Расчеты",
+      "AccumulationRegister.ДенежныеСредства",
+      "AccumulationRegister.НДС",
+      "AccumulationRegister.НалоговыйУчет",
+      "AccumulationRegister.РаспределениеОплат",
+      "AccountingRegister.Хозрасчетный"
+    ],
+    "basedOn": [
+      "Document.РеализацияТоваров"
+    ],
+    "postInPrivilegedMode": true,
+    "unpostInPrivilegedMode": true
+  },
+  {
+    "type": "Document",
+    "name": "СчетФактураАвансовый",
+    "attributes": [
+      "Организация: CatalogRef.Организации | req",
+      "Контрагент: CatalogRef.Контрагенты",
+      "Договор: CatalogRef.Договоры",
+      "Склад: CatalogRef.Склады",
+      "СкладПолучатель: CatalogRef.Склады",
+      "Основание: DefinedType.УчетныйДокумент",
+      "БанковскийСчет: CatalogRef.БанковскиеСчета",
+      "ВидОперации: EnumRef.ВидыОперацийДенег",
+      "Сумма: Number(18,2)",
+      "СуммаБезНДС: Number(18,2)",
+      "НДС: Number(18,2)",
+      "СуммаСНДС: Number(18,2)",
+      "УсловияВычетаВыполнены: Boolean",
+      "НомерВходящегоДокумента: String(40)",
+      "ДатаВходящегоДокумента: Date",
+      "МесяцЗакрытия: Date",
+      "Комментарий: String(300)"
+    ],
+    "tabularSections": {
+      "Товары": [
+        "ИдентификаторСтроки: String(36)",
+        "Номенклатура: CatalogRef.Номенклатура",
+        "Количество: Number(15,3)",
+        "ЦенаБезНДС: Number(15,4)",
+        "СкидкаПроцент: Number(5,2)",
+        "СтавкаНДС: Number(5,2)",
+        "СуммаБезНДС: Number(18,2)",
+        "НДС: Number(18,2)",
+        "СуммаСНДС: Number(18,2)",
+        "Себестоимость: Number(18,2)",
+        "СтрокаОснования: String(36)"
+      ]
+    },
+    "registerRecords": [
+      "AccumulationRegister.ТоварыНаСкладах",
+      "AccumulationRegister.Резервы",
+      "AccumulationRegister.ИсполнениеЗаказов",
+      "AccumulationRegister.Продажи",
+      "AccumulationRegister.Возвраты",
+      "AccumulationRegister.Расчеты",
+      "AccumulationRegister.ДенежныеСредства",
+      "AccumulationRegister.НДС",
+      "AccumulationRegister.НалоговыйУчет",
+      "AccumulationRegister.РаспределениеОплат",
+      "AccountingRegister.Хозрасчетный"
+    ],
+    "basedOn": [
+      "Document.ПоступлениеДенег"
+    ],
+    "postInPrivilegedMode": true,
+    "unpostInPrivilegedMode": true
+  },
+  {
+    "type": "Document",
+    "name": "СчетФактураКорректировочный",
+    "attributes": [
+      "Организация: CatalogRef.Организации | req",
+      "Контрагент: CatalogRef.Контрагенты",
+      "Договор: CatalogRef.Договоры",
+      "Склад: CatalogRef.Склады",
+      "СкладПолучатель: CatalogRef.Склады",
+      "Основание: DefinedType.УчетныйДокумент",
+      "БанковскийСчет: CatalogRef.БанковскиеСчета",
+      "ВидОперации: EnumRef.ВидыОперацийДенег",
+      "Сумма: Number(18,2)",
+      "СуммаБезНДС: Number(18,2)",
+      "НДС: Number(18,2)",
+      "СуммаСНДС: Number(18,2)",
+      "УсловияВычетаВыполнены: Boolean",
+      "НомерВходящегоДокумента: String(40)",
+      "ДатаВходящегоДокумента: Date",
+      "МесяцЗакрытия: Date",
+      "Комментарий: String(300)"
+    ],
+    "tabularSections": {
+      "Товары": [
+        "ИдентификаторСтроки: String(36)",
+        "Номенклатура: CatalogRef.Номенклатура",
+        "Количество: Number(15,3)",
+        "ЦенаБезНДС: Number(15,4)",
+        "СкидкаПроцент: Number(5,2)",
+        "СтавкаНДС: Number(5,2)",
+        "СуммаБезНДС: Number(18,2)",
+        "НДС: Number(18,2)",
+        "СуммаСНДС: Number(18,2)",
+        "Себестоимость: Number(18,2)",
+        "СтрокаОснования: String(36)"
+      ]
+    },
+    "registerRecords": [
+      "AccumulationRegister.ТоварыНаСкладах",
+      "AccumulationRegister.Резервы",
+      "AccumulationRegister.ИсполнениеЗаказов",
+      "AccumulationRegister.Продажи",
+      "AccumulationRegister.Возвраты",
+      "AccumulationRegister.Расчеты",
+      "AccumulationRegister.ДенежныеСредства",
+      "AccumulationRegister.НДС",
+      "AccumulationRegister.НалоговыйУчет",
+      "AccumulationRegister.РаспределениеОплат",
+      "AccountingRegister.Хозрасчетный"
+    ],
+    "basedOn": [
+      "Document.ВозвратПокупателя"
+    ],
+    "postInPrivilegedMode": true,
+    "unpostInPrivilegedMode": true
+  },
+  {
+    "type": "Document",
+    "name": "ЗакрытиеПериода",
+    "attributes": [
+      "Организация: CatalogRef.Организации | req",
+      "Контрагент: CatalogRef.Контрагенты",
+      "Договор: CatalogRef.Договоры",
+      "Склад: CatalogRef.Склады",
+      "СкладПолучатель: CatalogRef.Склады",
+      "Основание: DefinedType.УчетныйДокумент",
+      "БанковскийСчет: CatalogRef.БанковскиеСчета",
+      "ВидОперации: EnumRef.ВидыОперацийДенег",
+      "Сумма: Number(18,2)",
+      "СуммаБезНДС: Number(18,2)",
+      "НДС: Number(18,2)",
+      "СуммаСНДС: Number(18,2)",
+      "УсловияВычетаВыполнены: Boolean",
+      "НомерВходящегоДокумента: String(40)",
+      "ДатаВходящегоДокумента: Date",
+      "МесяцЗакрытия: Date",
+      "Комментарий: String(300)"
+    ],
+    "tabularSections": {},
+    "registerRecords": [
+      "AccumulationRegister.ТоварыНаСкладах",
+      "AccumulationRegister.Резервы",
+      "AccumulationRegister.ИсполнениеЗаказов",
+      "AccumulationRegister.Продажи",
+      "AccumulationRegister.Возвраты",
+      "AccumulationRegister.Расчеты",
+      "AccumulationRegister.ДенежныеСредства",
+      "AccumulationRegister.НДС",
+      "AccumulationRegister.НалоговыйУчет",
+      "AccumulationRegister.РаспределениеОплат",
+      "AccountingRegister.Хозрасчетный"
+    ],
+    "basedOn": [],
+    "postInPrivilegedMode": true,
+    "unpostInPrivilegedMode": true
+  },
+  {
+    "type": "CommonModule",
+    "name": "ТорговыеРасчеты",
+    "server": true,
+    "serverCall": true,
+    "externalConnection": true
+  },
+  {
+    "type": "CommonModule",
+    "name": "ТорговыеОперации",
+    "server": true,
+    "serverCall": true,
+    "externalConnection": true
+  },
+  {
+    "type": "CommonModule",
+    "name": "ЗащитаЗаписи",
+    "server": true,
+    "serverCall": true,
+    "externalConnection": true
+  },
+  {
+    "type": "CommonModule",
+    "name": "БухгалтерскийУчет",
+    "server": true,
+    "serverCall": true,
+    "externalConnection": true
+  },
+  {
+    "type": "CommonModule",
+    "name": "НалоговыйУчетТорговли",
+    "server": true,
+    "serverCall": true,
+    "externalConnection": true
+  },
+  {
+    "type": "CommonModule",
+    "name": "ПечатьТорговыхДокументов",
+    "server": true,
+    "serverCall": true,
+    "externalConnection": true
+  },
+  {
+    "type": "CommonModule",
+    "name": "ЗаполнениеДемо",
+    "server": true,
+    "serverCall": true,
+    "externalConnection": true
+  },
+  {
+    "type": "Report",
+    "name": "ОстаткиТоваров"
+  },
+  {
+    "type": "Report",
+    "name": "РезервыИЗаказы"
+  },
+  {
+    "type": "Report",
+    "name": "АнализПродаж"
+  },
+  {
+    "type": "Report",
+    "name": "Взаиморасчеты"
+  },
+  {
+    "type": "Report",
+    "name": "ОборотноСальдоваяВедомость"
+  },
+  {
+    "type": "Report",
+    "name": "КарточкаСчета"
+  },
+  {
+    "type": "Report",
+    "name": "КнигаПокупок"
+  },
+  {
+    "type": "Report",
+    "name": "КнигаПродаж"
+  },
+  {
+    "type": "Report",
+    "name": "РасчетНДС"
+  },
+  {
+    "type": "Report",
+    "name": "НалогНаПрибыль"
+  },
+  {
+    "type": "DataProcessor",
+    "name": "РабочееМесто",
+    "attributes": [
+      "Информация: String(1000)"
+    ]
+  }
+]

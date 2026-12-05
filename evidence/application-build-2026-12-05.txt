@@ -1,0 +1,23 @@
+Executing full configuration load...
+Running: 1cv8.exe DESIGNER /F "<PROJECT_ROOT>\build\dev-db" /LoadConfigFromFiles "<PROJECT_ROOT>\src" -Format Hierarchical /Out "<USERPROFILE>\AppData\Local\Temp\db_load_xml_2034100563\load_log.txt" /DisableStartupDialogs
+Load completed successfully
+Running: 1cv8.exe DESIGNER /F "<PROJECT_ROOT>\build\dev-db" /UpdateDBCfg /Out "<USERPROFILE>\AppData\Local\Temp\db_update_1368874901\update_log.txt" /DisableStartupDialogs
+Database configuration updated successfully
+--- Log ---
+Обработка структуры базы данных...
+
+Сбор служебной информации...
+
+Объект изменен: ПланВидовХарактеристик.ВидыСубконто
+Объект изменен: ПланСчетов.Хозрасчетный
+Принятие изменений...
+
+Построение индекса справки...
+
+Обновление конфигурации успешно завершено
+
+--- End ---
+Ошибок не обнаружено
+
+CheckConfig passed (server, thin client, external connection).
+Build and platform configuration check passed.

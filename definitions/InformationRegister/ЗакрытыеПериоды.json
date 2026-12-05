@@ -1,0 +1,13 @@
+{
+  "type": "InformationRegister",
+  "name": "ЗакрытыеПериоды",
+  "dimensions": [
+    "Организация: CatalogRef.Организации",
+    "Месяц: Date"
+  ],
+  "resources": [
+    "ДатаГраницы: DateTime",
+    "ДокументЗакрытия: DocumentRef.ЗакрытиеПериода"
+  ],
+  "periodicity": "Nonperiodical"
+}

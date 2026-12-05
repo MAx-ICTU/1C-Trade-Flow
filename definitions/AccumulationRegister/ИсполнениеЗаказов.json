@@ -1,0 +1,15 @@
+{
+  "type": "AccumulationRegister",
+  "name": "ИсполнениеЗаказов",
+  "dimensions": [
+    "Заказ: DocumentRef.ЗаказПокупателя",
+    "СтрокаЗаказа: String(36)",
+    "ВидСобытия: String(30)"
+  ],
+  "resources": [
+    "КоличествоЗаказано: Number(18,3)",
+    "КоличествоОтгружено: Number(18,3)",
+    "КоличествоОтменено: Number(18,3)"
+  ],
+  "registerType": "Turnovers"
+}

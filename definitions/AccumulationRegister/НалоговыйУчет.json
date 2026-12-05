@@ -1,0 +1,15 @@
+{
+  "type": "AccumulationRegister",
+  "name": "НалоговыйУчет",
+  "dimensions": [
+    "Организация: CatalogRef.Организации",
+    "ВидДоходаРасхода: String(30)",
+    "Основание: DefinedType.УчетныйДокумент"
+  ],
+  "resources": [
+    "Доход: Number(18,2)",
+    "Расход: Number(18,2)",
+    "Налог: Number(18,2)"
+  ],
+  "registerType": "Turnovers"
+}

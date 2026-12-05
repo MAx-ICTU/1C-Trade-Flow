@@ -1,0 +1,12 @@
+{
+  "type": "AccumulationRegister",
+  "name": "ДенежныеСредства",
+  "dimensions": [
+    "Организация: CatalogRef.Организации",
+    "БанковскийСчет: CatalogRef.БанковскиеСчета"
+  ],
+  "resources": [
+    "Сумма: Number(18,2)"
+  ],
+  "registerType": "Balance"
+}

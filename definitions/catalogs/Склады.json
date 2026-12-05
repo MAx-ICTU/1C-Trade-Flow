@@ -1,0 +1,12 @@
+{
+  "type": "Catalog",
+  "name": "Склады",
+  "descriptionLength": 150,
+  "codeLength": 12,
+  "checkUnique": true,
+  "attributes": [
+    "Организация: CatalogRef.Организации | req",
+    "Адрес: String(300)",
+    "Ответственный: String(100)"
+  ]
+}

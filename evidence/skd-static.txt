@@ -1,0 +1,110 @@
+[OK] Создан макет: ОсновнаяСхемаКомпоновкиДанных (DataCompositionSchema)
+     Метаданные: C:\Users\maksi\Documents\ChatGPT\Разработка идей-бизнеса\1c-trade-flow\src\Reports\АнализПродаж\Templates\ОсновнаяСхемаКомпоновкиДанных.xml
+     Содержимое: C:\Users\maksi\Documents\ChatGPT\Разработка идей-бизнеса\1c-trade-flow\src\Reports\АнализПродаж\Templates\ОсновнаяСхемаКомпоновкиДанных\Ext\Template.xml
+     MainDataCompositionSchema: Report.АнализПродаж.Template.ОсновнаяСхемаКомпоновкиДанных
+OK  C:\Users\maksi\Documents\ChatGPT\Разработка идей-бизнеса\1c-trade-flow\src\Reports\АнализПродаж\Templates\ОсновнаяСхемаКомпоновкиДанных\Ext\Template.xml
+    DataSets: 1  Fields: 13  Calculated: 0  Totals: 6  Params: 2  Variants: 1
+    Size: 10494 bytes
+=== Validation OK: Template.xml (11 checks; XSD not checked: no schemas (/v8-xsd-fetch)) ===
+[OK] Создан макет: ОсновнаяСхемаКомпоновкиДанных (DataCompositionSchema)
+     Метаданные: C:\Users\maksi\Documents\ChatGPT\Разработка идей-бизнеса\1c-trade-flow\src\Reports\Взаиморасчеты\Templates\ОсновнаяСхемаКомпоновкиДанных.xml
+     Содержимое: C:\Users\maksi\Documents\ChatGPT\Разработка идей-бизнеса\1c-trade-flow\src\Reports\Взаиморасчеты\Templates\ОсновнаяСхемаКомпоновкиДанных\Ext\Template.xml
+     MainDataCompositionSchema: Report.Взаиморасчеты.Template.ОсновнаяСхемаКомпоновкиДанных
+OK  C:\Users\maksi\Documents\ChatGPT\Разработка идей-бизнеса\1c-trade-flow\src\Reports\Взаиморасчеты\Templates\ОсновнаяСхемаКомпоновкиДанных\Ext\Template.xml
+    DataSets: 1  Fields: 11  Calculated: 0  Totals: 6  Params: 2  Variants: 1
+    Size: 10548 bytes
+=== Validation OK: Template.xml (11 checks; XSD not checked: no schemas (/v8-xsd-fetch)) ===
+[OK] Создан макет: ОсновнаяСхемаКомпоновкиДанных (DataCompositionSchema)
+     Метаданные: C:\Users\maksi\Documents\ChatGPT\Разработка идей-бизнеса\1c-trade-flow\src\Reports\КарточкаСчета\Templates\ОсновнаяСхемаКомпоновкиДанных.xml
+     Содержимое: C:\Users\maksi\Documents\ChatGPT\Разработка идей-бизнеса\1c-trade-flow\src\Reports\КарточкаСчета\Templates\ОсновнаяСхемаКомпоновкиДанных\Ext\Template.xml
+     MainDataCompositionSchema: Report.КарточкаСчета.Template.ОсновнаяСхемаКомпоновкиДанных
+OK  C:\Users\maksi\Documents\ChatGPT\Разработка идей-бизнеса\1c-trade-flow\src\Reports\КарточкаСчета\Templates\ОсновнаяСхемаКомпоновкиДанных\Ext\Template.xml
+    DataSets: 1  Fields: 15  Calculated: 1  Totals: 4  Params: 3  Variants: 1
+    Size: 12870 bytes
+=== Validation OK: Template.xml (12 checks; XSD not checked: no schemas (/v8-xsd-fetch)) ===
+[OK] Создан макет: ОсновнаяСхемаКомпоновкиДанных (DataCompositionSchema)
+     Метаданные: C:\Users\maksi\Documents\ChatGPT\Разработка идей-бизнеса\1c-trade-flow\src\Reports\КнигаПокупок\Templates\ОсновнаяСхемаКомпоновкиДанных.xml
+     Содержимое: C:\Users\maksi\Documents\ChatGPT\Разработка идей-бизнеса\1c-trade-flow\src\Reports\КнигаПокупок\Templates\ОсновнаяСхемаКомпоновкиДанных\Ext\Template.xml
+     MainDataCompositionSchema: Report.КнигаПокупок.Template.ОсновнаяСхемаКомпоновкиДанных
+OK  C:\Users\maksi\Documents\ChatGPT\Разработка идей-бизнеса\1c-trade-flow\src\Reports\КнигаПокупок\Templates\ОсновнаяСхемаКомпоновкиДанных\Ext\Template.xml
+    DataSets: 1  Fields: 28  Calculated: 0  Totals: 3  Params: 2  Variants: 1
+    Size: 16231 bytes
+=== Validation OK: Template.xml (11 checks; XSD not checked: no schemas (/v8-xsd-fetch)) ===
+[OK] Создан макет: ОсновнаяСхемаКомпоновкиДанных (DataCompositionSchema)
+     Метаданные: C:\Users\maksi\Documents\ChatGPT\Разработка идей-бизнеса\1c-trade-flow\src\Reports\КнигаПродаж\Templates\ОсновнаяСхемаКомпоновкиДанных.xml
+     Содержимое: C:\Users\maksi\Documents\ChatGPT\Разработка идей-бизнеса\1c-trade-flow\src\Reports\КнигаПродаж\Templates\ОсновнаяСхемаКомпоновкиДанных\Ext\Template.xml
+     MainDataCompositionSchema: Report.КнигаПродаж.Template.ОсновнаяСхемаКомпоновкиДанных
+OK  C:\Users\maksi\Documents\ChatGPT\Разработка идей-бизнеса\1c-trade-flow\src\Reports\КнигаПродаж\Templates\ОсновнаяСхемаКомпоновкиДанных\Ext\Template.xml
+    DataSets: 1  Fields: 28  Calculated: 1  Totals: 3  Params: 2  Variants: 1
+    Size: 16310 bytes
+=== Validation OK: Template.xml (12 checks; XSD not checked: no schemas (/v8-xsd-fetch)) ===
+[OK] Создан макет: ОсновнаяСхемаКомпоновкиДанных (DataCompositionSchema)
+     Метаданные: C:\Users\maksi\Documents\ChatGPT\Разработка идей-бизнеса\1c-trade-flow\src\Reports\НалогНаПрибыль\Templates\ОсновнаяСхемаКомпоновкиДанных.xml
+     Содержимое: C:\Users\maksi\Documents\ChatGPT\Разработка идей-бизнеса\1c-trade-flow\src\Reports\НалогНаПрибыль\Templates\ОсновнаяСхемаКомпоновкиДанных\Ext\Template.xml
+     MainDataCompositionSchema: Report.НалогНаПрибыль.Template.ОсновнаяСхемаКомпоновкиДанных
+OK  C:\Users\maksi\Documents\ChatGPT\Разработка идей-бизнеса\1c-trade-flow\src\Reports\НалогНаПрибыль\Templates\ОсновнаяСхемаКомпоновкиДанных\Ext\Template.xml
+    DataSets: 1  Fields: 8  Calculated: 1  Totals: 5  Params: 2  Variants: 1
+    Size: 8960 bytes
+=== Validation OK: Template.xml (12 checks; XSD not checked: no schemas (/v8-xsd-fetch)) ===
+[OK] Создан макет: ОсновнаяСхемаКомпоновкиДанных (DataCompositionSchema)
+     Метаданные: C:\Users\maksi\Documents\ChatGPT\Разработка идей-бизнеса\1c-trade-flow\src\Reports\ОборотноСальдоваяВедомость\Templates\ОсновнаяСхемаКомпоновкиДанных.xml
+     Содержимое: C:\Users\maksi\Documents\ChatGPT\Разработка идей-бизнеса\1c-trade-flow\src\Reports\ОборотноСальдоваяВедомость\Templates\ОсновнаяСхемаКомпоновкиДанных\Ext\Template.xml
+     MainDataCompositionSchema: Report.ОборотноСальдоваяВедомость.Template.ОсновнаяСхемаКомпоновкиДанных
+OK  C:\Users\maksi\Documents\ChatGPT\Разработка идей-бизнеса\1c-trade-flow\src\Reports\ОборотноСальдоваяВедомость\Templates\ОсновнаяСхемаКомпоновкиДанных\Ext\Template.xml
+    DataSets: 1  Fields: 11  Calculated: 0  Totals: 6  Params: 2  Variants: 1
+    Size: 9701 bytes
+=== Validation OK: Template.xml (11 checks; XSD not checked: no schemas (/v8-xsd-fetch)) ===
+[OK] Создан макет: ОсновнаяСхемаКомпоновкиДанных (DataCompositionSchema)
+     Метаданные: C:\Users\maksi\Documents\ChatGPT\Разработка идей-бизнеса\1c-trade-flow\src\Reports\ОстаткиТоваров\Templates\ОсновнаяСхемаКомпоновкиДанных.xml
+     Содержимое: C:\Users\maksi\Documents\ChatGPT\Разработка идей-бизнеса\1c-trade-flow\src\Reports\ОстаткиТоваров\Templates\ОсновнаяСхемаКомпоновкиДанных\Ext\Template.xml
+     MainDataCompositionSchema: Report.ОстаткиТоваров.Template.ОсновнаяСхемаКомпоновкиДанных
+OK  C:\Users\maksi\Documents\ChatGPT\Разработка идей-бизнеса\1c-trade-flow\src\Reports\ОстаткиТоваров\Templates\ОсновнаяСхемаКомпоновкиДанных\Ext\Template.xml
+    DataSets: 1  Fields: 8  Calculated: 0  Totals: 5  Params: 1  Variants: 1
+    Size: 8888 bytes
+=== Validation OK: Template.xml (11 checks; XSD not checked: no schemas (/v8-xsd-fetch)) ===
+[OK] Создан макет: ОсновнаяСхемаКомпоновкиДанных (DataCompositionSchema)
+     Метаданные: C:\Users\maksi\Documents\ChatGPT\Разработка идей-бизнеса\1c-trade-flow\src\Reports\РасчетНДС\Templates\ОсновнаяСхемаКомпоновкиДанных.xml
+     Содержимое: C:\Users\maksi\Documents\ChatGPT\Разработка идей-бизнеса\1c-trade-flow\src\Reports\РасчетНДС\Templates\ОсновнаяСхемаКомпоновкиДанных\Ext\Template.xml
+     MainDataCompositionSchema: Report.РасчетНДС.Template.ОсновнаяСхемаКомпоновкиДанных
+OK  C:\Users\maksi\Documents\ChatGPT\Разработка идей-бизнеса\1c-trade-flow\src\Reports\РасчетНДС\Templates\ОсновнаяСхемаКомпоновкиДанных\Ext\Template.xml
+    DataSets: 1  Fields: 7  Calculated: 0  Totals: 4  Params: 2  Variants: 1
+    Size: 7748 bytes
+=== Validation OK: Template.xml (11 checks; XSD not checked: no schemas (/v8-xsd-fetch)) ===
+[OK] Создан макет: ОсновнаяСхемаКомпоновкиДанных (DataCompositionSchema)
+     Метаданные: C:\Users\maksi\Documents\ChatGPT\Разработка идей-бизнеса\1c-trade-flow\src\Reports\РезервыИЗаказы\Templates\ОсновнаяСхемаКомпоновкиДанных.xml
+     Содержимое: C:\Users\maksi\Documents\ChatGPT\Разработка идей-бизнеса\1c-trade-flow\src\Reports\РезервыИЗаказы\Templates\ОсновнаяСхемаКомпоновкиДанных\Ext\Template.xml
+     MainDataCompositionSchema: Report.РезервыИЗаказы.Template.ОсновнаяСхемаКомпоновкиДанных
+OK  C:\Users\maksi\Documents\ChatGPT\Разработка идей-бизнеса\1c-trade-flow\src\Reports\РезервыИЗаказы\Templates\ОсновнаяСхемаКомпоновкиДанных\Ext\Template.xml
+    DataSets: 1  Fields: 11  Calculated: 0  Totals: 4  Params: 1  Variants: 1
+    Size: 10363 bytes
+=== Validation OK: Template.xml (11 checks; XSD not checked: no schemas (/v8-xsd-fetch)) ===
+OK  C:\Users\maksi\Documents\ChatGPT\Разработка идей-бизнеса\1c-trade-flow\src\Reports\АнализПродаж\Templates\ОсновнаяСхемаКомпоновкиДанных\Ext\Template.xml
+    DataSets: 1  Fields: 13  Calculated: 0  Totals: 6  Params: 2  Variants: 1
+    Size: 10494 bytes
+OK  C:\Users\maksi\Documents\ChatGPT\Разработка идей-бизнеса\1c-trade-flow\src\Reports\Взаиморасчеты\Templates\ОсновнаяСхемаКомпоновкиДанных\Ext\Template.xml
+    DataSets: 1  Fields: 11  Calculated: 0  Totals: 6  Params: 2  Variants: 1
+    Size: 10548 bytes
+OK  C:\Users\maksi\Documents\ChatGPT\Разработка идей-бизнеса\1c-trade-flow\src\Reports\КарточкаСчета\Templates\ОсновнаяСхемаКомпоновкиДанных\Ext\Template.xml
+    DataSets: 1  Fields: 15  Calculated: 1  Totals: 4  Params: 3  Variants: 1
+    Size: 12870 bytes
+OK  C:\Users\maksi\Documents\ChatGPT\Разработка идей-бизнеса\1c-trade-flow\src\Reports\КнигаПокупок\Templates\ОсновнаяСхемаКомпоновкиДанных\Ext\Template.xml
+    DataSets: 1  Fields: 28  Calculated: 0  Totals: 3  Params: 2  Variants: 1
+    Size: 16251 bytes
+OK  C:\Users\maksi\Documents\ChatGPT\Разработка идей-бизнеса\1c-trade-flow\src\Reports\КнигаПродаж\Templates\ОсновнаяСхемаКомпоновкиДанных\Ext\Template.xml
+    DataSets: 1  Fields: 28  Calculated: 1  Totals: 3  Params: 2  Variants: 1
+    Size: 16330 bytes
+OK  C:\Users\maksi\Documents\ChatGPT\Разработка идей-бизнеса\1c-trade-flow\src\Reports\НалогНаПрибыль\Templates\ОсновнаяСхемаКомпоновкиДанных\Ext\Template.xml
+    DataSets: 1  Fields: 8  Calculated: 1  Totals: 5  Params: 2  Variants: 1
+    Size: 8960 bytes
+OK  C:\Users\maksi\Documents\ChatGPT\Разработка идей-бизнеса\1c-trade-flow\src\Reports\ОборотноСальдоваяВедомость\Templates\ОсновнаяСхемаКомпоновкиДанных\Ext\Template.xml
+    DataSets: 1  Fields: 11  Calculated: 0  Totals: 6  Params: 2  Variants: 1
+    Size: 9701 bytes
+OK  C:\Users\maksi\Documents\ChatGPT\Разработка идей-бизнеса\1c-trade-flow\src\Reports\ОстаткиТоваров\Templates\ОсновнаяСхемаКомпоновкиДанных\Ext\Template.xml
+    DataSets: 1  Fields: 8  Calculated: 0  Totals: 5  Params: 1  Variants: 1
+    Size: 8888 bytes
+OK  C:\Users\maksi\Documents\ChatGPT\Разработка идей-бизнеса\1c-trade-flow\src\Reports\РасчетНДС\Templates\ОсновнаяСхемаКомпоновкиДанных\Ext\Template.xml
+    DataSets: 1  Fields: 7  Calculated: 0  Totals: 4  Params: 2  Variants: 1
+    Size: 7748 bytes
+OK  C:\Users\maksi\Documents\ChatGPT\Разработка идей-бизнеса\1c-trade-flow\src\Reports\РезервыИЗаказы\Templates\ОсновнаяСхемаКомпоновкиДанных\Ext\Template.xml
+    DataSets: 1  Fields: 11  Calculated: 0  Totals: 4  Params: 1  Variants: 1
+    Size: 10523 bytes

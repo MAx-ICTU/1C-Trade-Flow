@@ -1,0 +1,12 @@
+{
+  "type": "ChartOfCharacteristicTypes",
+  "name": "ВидыСубконто",
+  "valueType": "CatalogRef.Номенклатура + CatalogRef.Склады + CatalogRef.Контрагенты + CatalogRef.Договоры + DefinedType.УчетныйДокумент",
+  "predefined": [
+    "Номенклатура: CatalogRef.Номенклатура",
+    "Склады: CatalogRef.Склады",
+    "Контрагенты: CatalogRef.Контрагенты",
+    "Договоры: CatalogRef.Договоры",
+    "ДокументыРасчетов: DefinedType.УчетныйДокумент"
+  ]
+}

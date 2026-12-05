@@ -1,0 +1,104 @@
+{
+  "title": "",
+  "attributes": [
+    {
+      "name": "Объект",
+      "type": "DocumentObject.СчетФактураПолученный",
+      "main": true
+    }
+  ],
+  "elements": [
+    {
+      "group": "horizontalIfPossible",
+      "name": "ГруппаШапка",
+      "children": [
+        {
+          "input": "Номер",
+          "path": "Объект.Номер",
+          "readOnly": false
+        },
+        {
+          "input": "Дата",
+          "path": "Объект.Дата",
+          "readOnly": false
+        },
+        {
+          "input": "Организация",
+          "path": "Объект.Организация",
+          "readOnly": false
+        },
+        {
+          "input": "Контрагент",
+          "path": "Объект.Контрагент",
+          "readOnly": false
+        },
+        {
+          "input": "Договор",
+          "path": "Объект.Договор",
+          "readOnly": false
+        },
+        {
+          "input": "Основание",
+          "path": "Объект.Основание",
+          "readOnly": false
+        },
+        {
+          "input": "НомерВходящегоДокумента",
+          "path": "Объект.НомерВходящегоДокумента",
+          "readOnly": false
+        },
+        {
+          "input": "ДатаВходящегоДокумента",
+          "path": "Объект.ДатаВходящегоДокумента",
+          "readOnly": false
+        },
+        {
+          "check": "УсловияВычетаВыполнены",
+          "path": "Объект.УсловияВычетаВыполнены"
+        }
+      ]
+    },
+    {
+      "group": "alwaysHorizontal",
+      "name": "ГруппаИтоги",
+      "children": [
+        {
+          "input": "СуммаБезНДС",
+          "path": "Объект.СуммаБезНДС",
+          "readOnly": true
+        },
+        {
+          "input": "НДС",
+          "path": "Объект.НДС",
+          "readOnly": true
+        },
+        {
+          "input": "СуммаСНДС",
+          "path": "Объект.СуммаСНДС",
+          "readOnly": true
+        }
+      ]
+    },
+    {
+      "input": "Комментарий",
+      "path": "Объект.Комментарий",
+      "readOnly": false
+    },
+    {
+      "autoCmdBar": "ФормаКоманднаяПанель",
+      "children": [
+        {
+          "button": "ПечатьКнопка",
+          "command": "Печать"
+        }
+      ]
+    }
+  ],
+  "commands": [
+    {
+      "name": "Печать",
+      "action": "Печать",
+      "title": "Печать"
+    }
+  ]
+}

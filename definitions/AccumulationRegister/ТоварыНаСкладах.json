@@ -1,0 +1,14 @@
+{
+  "type": "AccumulationRegister",
+  "name": "ТоварыНаСкладах",
+  "dimensions": [
+    "Организация: CatalogRef.Организации",
+    "Склад: CatalogRef.Склады",
+    "Номенклатура: CatalogRef.Номенклатура"
+  ],
+  "resources": [
+    "Количество: Number(18,3)",
+    "Стоимость: Number(18,2)"
+  ],
+  "registerType": "Balance"
+}

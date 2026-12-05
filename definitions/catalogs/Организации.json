@@ -1,0 +1,16 @@
+{
+  "type": "Catalog",
+  "name": "Организации",
+  "descriptionLength": 150,
+  "codeLength": 12,
+  "checkUnique": true,
+  "attributes": [
+    "ИНН: String(12)",
+    "КПП: String(9)",
+    "ПолноеНаименование: String(200)",
+    "Адрес: String(300)",
+    "Руководитель: String(100)",
+    "ГлавныйБухгалтер: String(100)",
+    "Телефон: String(30)"
+  ]
+}

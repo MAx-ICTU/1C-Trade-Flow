@@ -1,0 +1,58 @@
+{
+  "title": "",
+  "attributes": [
+    {
+      "name": "Объект",
+      "type": "CatalogObject.Организации",
+      "main": true
+    }
+  ],
+  "elements": [
+    {
+      "input": "Наименование",
+      "path": "Объект.Наименование",
+      "readOnly": false
+    },
+    {
+      "input": "Код",
+      "path": "Объект.Код",
+      "readOnly": false
+    },
+    {
+      "input": "ИНН",
+      "path": "Объект.ИНН",
+      "readOnly": false
+    },
+    {
+      "input": "КПП",
+      "path": "Объект.КПП",
+      "readOnly": false
+    },
+    {
+      "input": "ПолноеНаименование",
+      "path": "Объект.ПолноеНаименование",
+      "readOnly": false
+    },
+    {
+      "input": "Адрес",
+      "path": "Объект.Адрес",
+      "readOnly": false
+    },
+    {
+      "input": "Руководитель",
+      "path": "Объект.Руководитель",
+      "readOnly": false
+    },
+    {
+      "input": "ГлавныйБухгалтер",
+      "path": "Объект.ГлавныйБухгалтер",
+      "readOnly": false
+    },
+    {
+      "input": "Телефон",
+      "path": "Объект.Телефон",
+      "readOnly": false
+    }
+  ],
+  "commands": []
+}

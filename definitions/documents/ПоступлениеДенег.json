@@ -1,0 +1,50 @@
+{
+  "type": "Document",
+  "name": "ПоступлениеДенег",
+  "attributes": [
+    "Организация: CatalogRef.Организации | req",
+    "Контрагент: CatalogRef.Контрагенты",
+    "Договор: CatalogRef.Договоры",
+    "Склад: CatalogRef.Склады",
+    "СкладПолучатель: CatalogRef.Склады",
+    "Основание: DefinedType.УчетныйДокумент",
+    "БанковскийСчет: CatalogRef.БанковскиеСчета",
+    "ВидОперации: EnumRef.ВидыОперацийДенег",
+    "Сумма: Number(18,2)",
+    "СуммаБезНДС: Number(18,2)",
+    "НДС: Number(18,2)",
+    "СуммаСНДС: Number(18,2)",
+    "УсловияВычетаВыполнены: Boolean",
+    "НомерВходящегоДокумента: String(40)",
+    "ДатаВходящегоДокумента: Date",
+    "МесяцЗакрытия: Date",
+    "Комментарий: String(300)"
+  ],
+  "tabularSections": {
+    "Распределение": [
+      "ОснованиеРасчетов: DefinedType.УчетныйДокумент",
+      "ВидРаспределения: String(30)",
+      "Сумма: Number(18,2)",
+      "СуммаАванса: Number(18,2)",
+      "НДСАванса: Number(18,2)"
+    ]
+  },
+  "registerRecords": [
+    "AccumulationRegister.ТоварыНаСкладах",
+    "AccumulationRegister.Резервы",
+    "AccumulationRegister.ИсполнениеЗаказов",
+    "AccumulationRegister.Продажи",
+    "AccumulationRegister.Возвраты",
+    "AccumulationRegister.Расчеты",
+    "AccumulationRegister.ДенежныеСредства",
+    "AccumulationRegister.НДС",
+    "AccumulationRegister.НалоговыйУчет",
+    "AccumulationRegister.РаспределениеОплат",
+    "AccountingRegister.Хозрасчетный"
+  ],
+  "basedOn": [
+    "Document.РеализацияТоваров"
+  ],
+  "postInPrivilegedMode": true,
+  "unpostInPrivilegedMode": true
+}

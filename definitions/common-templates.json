@@ -1,0 +1,32 @@
+[
+  {
+    "templateType": "SpreadsheetDocument",
+    "name": "СчетНаОплату",
+    "type": "CommonTemplate"
+  },
+  {
+    "templateType": "SpreadsheetDocument",
+    "name": "Накладная",
+    "type": "CommonTemplate"
+  },
+  {
+    "templateType": "SpreadsheetDocument",
+    "name": "Возврат",
+    "type": "CommonTemplate"
+  },
+  {
+    "templateType": "SpreadsheetDocument",
+    "name": "АктСверки",
+    "type": "CommonTemplate"
+  },
+  {
+    "templateType": "SpreadsheetDocument",
+    "name": "СчетФактура",
+    "type": "CommonTemplate"
+  },
+  {
+    "templateType": "SpreadsheetDocument",
+    "name": "КорректировочныйСчетФактура",
+    "type": "CommonTemplate"
+  }
+]

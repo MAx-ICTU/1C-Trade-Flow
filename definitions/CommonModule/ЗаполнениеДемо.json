@@ -1,0 +1,7 @@
+{
+  "type": "CommonModule",
+  "name": "ЗаполнениеДемо",
+  "server": true,
+  "serverCall": true,
+  "externalConnection": true
+}

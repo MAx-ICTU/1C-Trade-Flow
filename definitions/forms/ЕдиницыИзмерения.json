@@ -1,0 +1,28 @@
+{
+  "title": "",
+  "attributes": [
+    {
+      "name": "Объект",
+      "type": "CatalogObject.ЕдиницыИзмерения",
+      "main": true
+    }
+  ],
+  "elements": [
+    {
+      "input": "Наименование",
+      "path": "Объект.Наименование",
+      "readOnly": false
+    },
+    {
+      "input": "Код",
+      "path": "Объект.Код",
+      "readOnly": false
+    },
+    {
+      "input": "КодОКЕИ",
+      "path": "Объект.КодОКЕИ",
+      "readOnly": false
+    }
+  ],
+  "commands": []
+}
