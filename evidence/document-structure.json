@@ -1,0 +1,10 @@
+{
+  "check": "Documentation structural traceability; semantic review separate",
+  "requirements": 25,
+  "capabilities": 5,
+  "tasks": 99,
+  "missingRequirementsInSpecs": [],
+  "contiguousTaskIds": true,
+  "scenarios": 25,
+  "passed": true
+}

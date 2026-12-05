@@ -5,3 +5,5 @@
 *.cf binary
 *.dt binary
 *.png binary
+/evidence/*.txt -text
+/evidence/*.json -text
