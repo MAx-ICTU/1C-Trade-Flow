@@ -41,12 +41,12 @@
 		<dataSource>ИсточникДанных1</dataSource>
 		<query>ВЫБРАТЬ Р.Организация, Р.Склад, Р.Номенклатура, СУММА(Р.КоличествоОстаток) КАК Резерв
 ПОМЕСТИТЬ ВТРезервы
-ИЗ РегистрНакопления.Резервы.Остатки(&amp;Момент, ) КАК Р
+ИЗ РегистрНакопления.Резервы.Остатки(&amp;Момент, Организация=&amp;Организация) КАК Р
 СГРУППИРОВАТЬ ПО Р.Организация, Р.Склад, Р.Номенклатура
 ИНДЕКСИРОВАТЬ ПО Организация, Склад, Номенклатура;
 ВЫБРАТЬ Т.Организация, Т.Склад, Т.Номенклатура, Т.КоличествоОстаток КАК Количество, Т.СтоимостьОстаток КАК Стоимость
 ПОМЕСТИТЬ ВТТовары
-ИЗ РегистрНакопления.ТоварыНаСкладах.Остатки(&amp;Момент, ) КАК Т
+ИЗ РегистрНакопления.ТоварыНаСкладах.Остатки(&amp;Момент, Организация=&amp;Организация) КАК Т
 ИНДЕКСИРОВАТЬ ПО Организация, Склад, Номенклатура;
 ВЫБРАТЬ Т.Организация, Т.Склад, Т.Номенклатура, Т.Количество, Т.Стоимость,
 ЕСТЬNULL(Р.Резерв, 0) КАК Резерв, Т.Количество - ЕСТЬNULL(Р.Резерв, 0) КАК Свободно,
@@ -85,6 +85,22 @@
 		<value xsi:type="xs:dateTime">2026-12-31T23:59:59</value>
 		<useRestriction>false</useRestriction>
 	</parameter>
+	<parameter>
+		<name>Организация</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Организация</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type xmlns:d5p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d5p1:CatalogRef.Организации</v8:Type>
+		</valueType>
+		<value xsi:nil="true"/>
+		<useRestriction>false</useRestriction>
+		<denyIncompleteValues>true</denyIncompleteValues>
+		<use>Always</use>
+	</parameter>
 	<settingsVariant>
 		<dcsset:name>Основной</dcsset:name>
 		<dcsset:presentation xsi:type="v8:LocalStringType">
@@ -120,19 +136,17 @@
 					<dcsset:field>СредняяСтоимость</dcsset:field>
 				</dcsset:item>
 			</dcsset:selection>
-			<dcsset:filter>
-				<dcsset:item xsi:type="dcsset:FilterItemComparison">
-					<dcsset:use>false</dcsset:use>
-					<dcsset:left xsi:type="dcscor:Field">Организация</dcsset:left>
-					<dcsset:comparisonType>Equal</dcsset:comparisonType>
-					<dcsset:userSettingID>8e31fae5-882e-48e5-81ff-65a70cf207b8</dcsset:userSettingID>
-				</dcsset:item>
-			</dcsset:filter>
 			<dcsset:dataParameters>
 				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
 					<dcscor:parameter>Момент</dcscor:parameter>
 					<dcscor:value xsi:type="xs:dateTime">2026-12-31T23:59:59</dcscor:value>
-					<dcsset:userSettingID>930042bc-2b15-4046-9609-1e82fe4a11d0</dcsset:userSettingID>
+					<dcsset:userSettingID>d5d82226-17a5-4865-99f6-a565aa0311a8</dcsset:userSettingID>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>Организация</dcscor:parameter>
+					<dcscor:value xsi:nil="true"/>
+					<dcsset:userSettingID>e2988708-304e-42b1-9c30-e4cba8e2e94b</dcsset:userSettingID>
 				</dcscor:item>
 			</dcsset:dataParameters>
 			<dcsset:item xsi:type="dcsset:StructureItemGroup">

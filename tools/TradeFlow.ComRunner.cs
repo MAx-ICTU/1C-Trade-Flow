@@ -27,7 +27,7 @@ public static class TradeFlowComRunner
     }
     public static string Run(string connection, string processorPath, string method, string[] arguments)
     {
-        object connector=null, session=null, manager=null, processor=null, metadata=null;
+        object connector=null, session=null, manager=null, processor=null, metadata=null, protection=null;
         try
         {
             Type type=Type.GetTypeFromProgID("V83.COMConnector", true);
@@ -39,14 +39,18 @@ public static class TradeFlowComRunner
                 return Convert.ToString(Property(metadata,"Name"));
             }
             manager=Property(session,"ExternalDataProcessors");
-            processor=Call(manager,"Create",new object[] { processorPath, false });
+            // Per-load description for the project's own, locally built test processor.
+            // No platform-wide security or Windows registration settings are changed.
+            protection=Call(session,"NewObject",new object[] { "ОписаниеЗащитыОтОпасныхДействий" });
+            protection.GetType().InvokeMember("ПредупреждатьОбОпасныхДействиях",BindingFlags.SetProperty,null,protection,new object[] { false });
+            processor=Call(manager,"Create",new object[] { processorPath, false, protection });
             object[] values=new object[arguments.Length];
             for(int i=0;i<arguments.Length;i++) values[i]=arguments[i];
             return Convert.ToString(Call(processor,method,values));
         }
         finally
         {
-            Release(metadata); Release(processor); Release(manager); Release(session); Release(connector);
+            Release(metadata); Release(processor); Release(protection); Release(manager); Release(session); Release(connector);
             GC.Collect(); GC.WaitForPendingFinalizers();
         }
     }

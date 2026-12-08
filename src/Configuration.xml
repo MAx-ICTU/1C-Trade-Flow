@@ -285,6 +285,7 @@
 			<Document>СчетФактураАвансовый</Document>
 			<Document>СчетФактураКорректировочный</Document>
 			<Document>ЗакрытиеПериода</Document>
+			<DocumentNumerator>СчетаФактурыПродаж</DocumentNumerator>
 			<Enum>ВидыОперацийДенег</Enum>
 			<Enum>ВидыСчетовФактур</Enum>
 			<Enum>ВидыНалоговыхСобытий</Enum>

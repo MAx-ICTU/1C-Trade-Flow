@@ -1,0 +1,93 @@
+{
+    "schema":  "trade-flow-orchestration-v1",
+    "startedUtc":  "2026-12-06T19:09:30.6110270Z",
+    "finishedUtc":  "2026-12-06T19:10:01.5329118Z",
+    "platformVersion":  "8.3.27.2342",
+    "epfModuleSha256":  "5C77D9047D0083DF170226461F564600883B234634BEB184CD0463F1FA1CA886",
+    "epfBinarySha256":  "C65A2615FF08094910D6DEF9EDC9FCDF7E6717D8059A39ABFDAFC8637F706067",
+    "snapshotSha256":  "2B15FF65634DEB8CF96A4DE005516C16145874178F70E40EC350414B19600260",
+    "sourceFingerprint":  "40314A154FA4F5E22F6DC29EE1C954B9AB561517F90141D2252E685C3D799F3A",
+    "sourceFingerprintAfter":  "40314A154FA4F5E22F6DC29EE1C954B9AB561517F90141D2252E685C3D799F3A",
+    "sourceManifest":  "source-fingerprint.json",
+    "sourceFiles":  402,
+    "complete":  false,
+    "failedStages":  1,
+    "assertions":  184,
+    "failedAssertions":  0,
+    "error":  "A race participant exited before both ready barriers.",
+    "stages":  [
+                   {
+                       "name":  "build",
+                       "status":  "PASS",
+                       "checks":  0,
+                       "failed":  0,
+                       "detail":  "",
+                       "utc":  "2026-12-06T19:09:37.0602617Z"
+                   },
+                   {
+                       "name":  "compile-epf",
+                       "status":  "PASS",
+                       "checks":  0,
+                       "failed":  0,
+                       "detail":  "",
+                       "utc":  "2026-12-06T19:09:42.1098172Z"
+                   },
+                   {
+                       "name":  "create-demo",
+                       "status":  "PASS",
+                       "checks":  1,
+                       "failed":  0,
+                       "detail":  "create-demo.json",
+                       "utc":  "2026-12-06T19:09:45.3249334Z"
+                   },
+                   {
+                       "name":  "verify-demo",
+                       "status":  "PASS",
+                       "checks":  9,
+                       "failed":  0,
+                       "detail":  "verify-demo.json",
+                       "utc":  "2026-12-06T19:09:47.2844378Z"
+                   },
+                   {
+                       "name":  "snapshot",
+                       "status":  "PASS",
+                       "checks":  0,
+                       "failed":  0,
+                       "detail":  "",
+                       "utc":  "2026-12-06T19:09:48.4472309Z"
+                   },
+                   {
+                       "name":  "suite",
+                       "status":  "PASS",
+                       "checks":  173,
+                       "failed":  0,
+                       "detail":  "suite.json",
+                       "utc":  "2026-12-06T19:09:53.7627522Z"
+                   },
+                   {
+                       "name":  "clone-race",
+                       "status":  "PASS",
+                       "checks":  0,
+                       "failed":  0,
+                       "detail":  "",
+                       "utc":  "2026-12-06T19:09:54.8325478Z"
+                   },
+                   {
+                       "name":  "race-prepare",
+                       "status":  "PASS",
+                       "checks":  1,
+                       "failed":  0,
+                       "detail":  "prepared.json",
+                       "utc":  "2026-12-06T19:09:58.2902949Z"
+                   },
+                   {
+                       "name":  "orchestration",
+                       "status":  "FAIL",
+                       "checks":  0,
+                       "failed":  0,
+                       "detail":  "A race participant exited before both ready barriers.",
+                       "utc":  "2026-12-06T19:10:01.1111356Z"
+                   }
+               ],
+    "limitations":  "Programmatic checks do not replace visual print review or the open normative E2 gate."
+}

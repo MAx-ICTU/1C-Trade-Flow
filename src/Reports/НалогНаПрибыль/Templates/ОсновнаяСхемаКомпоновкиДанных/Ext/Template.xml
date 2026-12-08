@@ -38,21 +38,41 @@
 			<dataPath>НачисленныйНалог</dataPath>
 			<field>НачисленныйНалог</field>
 		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>НалоговаяБазаГода</dataPath>
+			<field>НалоговаяБазаГода</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>НачисленоДоПериода</dataPath>
+			<field>НачисленоДоПериода</field>
+		</field>
 		<dataSource>ИсточникДанных1</dataSource>
-		<query>ВЫБРАТЬ Н.Организация, Н.Основание, Н.ВидДоходаРасхода,
+		<query>ВЫБРАТЬ Г.Организация, СУММА(Г.ДоходОборот - Г.РасходОборот) КАК БазаГода
+ПОМЕСТИТЬ ВТГод
+ИЗ РегистрНакопления.НалоговыйУчет.Обороты(НАЧАЛОПЕРИОДА(&amp;КонецПериода, ГОД), &amp;КонецПериода, , Организация=&amp;Организация) КАК Г
+СГРУППИРОВАТЬ ПО Г.Организация ИНДЕКСИРОВАТЬ ПО Организация;
+ВЫБРАТЬ П.Организация, СУММА(П.Налог) КАК Начислено
+ПОМЕСТИТЬ ВТДоПериода
+ИЗ РегистрНакопления.НалоговыйУчет КАК П
+ГДЕ П.Активность И П.Организация=&amp;Организация
+И П.Период&gt;=НАЧАЛОПЕРИОДА(&amp;КонецПериода, ГОД) И П.Период&lt;&amp;НачалоПериода
+СГРУППИРОВАТЬ ПО П.Организация ИНДЕКСИРОВАТЬ ПО Организация;
+ВЫБРАТЬ Н.Организация, Н.Основание, Н.ВидДоходаРасхода,
 Н.ДоходОборот КАК Доход, Н.РасходОборот КАК Расход, Н.ДоходОборот - Н.РасходОборот КАК НалоговаяБаза,
-Н.НалогОборот КАК НачисленныйНалог, ЕСТЬNULL(С.Ставка, 0) КАК СтавкаПрибыли
-ИЗ РегистрНакопления.НалоговыйУчет.Обороты(&amp;НачалоПериода, &amp;КонецПериода, , ) КАК Н
-ЛЕВОЕ СОЕДИНЕНИЕ РегистрСведений.СтавкиНалогов.СрезПоследних(&amp;КонецПериода, ВидНалога = "Прибыль") КАК С
-ПО ИСТИНА</query>
+Н.НалогОборот КАК НачисленныйНалог, ЕСТЬNULL(С.Ставка, 0) КАК СтавкаПрибыли,
+ЕСТЬNULL(Г.БазаГода,0) КАК НалоговаяБазаГода, ЕСТЬNULL(П.Начислено,0) КАК НачисленоДоПериода
+ИЗ РегистрНакопления.НалоговыйУчет.Обороты(&amp;НачалоПериода, &amp;КонецПериода, , Организация=&amp;Организация) КАК Н
+ЛЕВОЕ СОЕДИНЕНИЕ ВТГод КАК Г ПО Н.Организация=Г.Организация
+ЛЕВОЕ СОЕДИНЕНИЕ ВТДоПериода КАК П ПО Н.Организация=П.Организация
+ЛЕВОЕ СОЕДИНЕНИЕ РегистрСведений.СтавкиНалогов.СрезПоследних(&amp;КонецПериода, ВидНалога = "Прибыль") КАК С ПО ИСТИНА</query>
 	</dataSet>
 	<calculatedField>
 		<dataPath>РасчетныйНалог</dataPath>
-		<expression>Выбор Когда НалоговаяБаза &gt; 0 Тогда НалоговаяБаза * СтавкаПрибыли / 100 Иначе 0 Конец</expression>
+		<expression>ТорговыеРасчеты.НалогНарастающимИтогом(НалоговаяБазаГода, СтавкаПрибыли, НачисленоДоПериода)</expression>
 		<title xsi:type="v8:LocalStringType">
 			<v8:item>
 				<v8:lang>ru</v8:lang>
-				<v8:content>Налог с положительной базы периода</v8:content>
+				<v8:content>Расчётное начисление периода (нарастающим итогом минус ранее)</v8:content>
 			</v8:item>
 		</title>
 		<valueType>
@@ -81,8 +101,16 @@
 		<expression>Сумма(НачисленныйНалог)</expression>
 	</totalField>
 	<totalField>
+		<dataPath>НалоговаяБазаГода</dataPath>
+		<expression>Максимум(НалоговаяБазаГода)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>НачисленоДоПериода</dataPath>
+		<expression>Максимум(НачисленоДоПериода)</expression>
+	</totalField>
+	<totalField>
 		<dataPath>РасчетныйНалог</dataPath>
-		<expression>Выбор Когда Сумма(НалоговаяБаза) &gt; 0 Тогда Сумма(НалоговаяБаза) * Максимум(СтавкаПрибыли) / 100 Иначе 0 Конец</expression>
+		<expression>Максимум(РасчетныйНалог)</expression>
 	</totalField>
 	<parameter>
 		<name>НачалоПериода</name>
@@ -105,6 +133,22 @@
 		</valueType>
 		<value xsi:type="xs:dateTime">2026-12-31T23:59:59</value>
 		<useRestriction>false</useRestriction>
+	</parameter>
+	<parameter>
+		<name>Организация</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Организация</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type xmlns:d5p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d5p1:CatalogRef.Организации</v8:Type>
+		</valueType>
+		<value xsi:nil="true"/>
+		<useRestriction>false</useRestriction>
+		<denyIncompleteValues>true</denyIncompleteValues>
+		<use>Always</use>
 	</parameter>
 	<settingsVariant>
 		<dcsset:name>Основной</dcsset:name>
@@ -143,25 +187,29 @@
 				<dcsset:item xsi:type="dcsset:SelectedItemField">
 					<dcsset:field>РасчетныйНалог</dcsset:field>
 				</dcsset:item>
-			</dcsset:selection>
-			<dcsset:filter>
-				<dcsset:item xsi:type="dcsset:FilterItemComparison">
-					<dcsset:use>false</dcsset:use>
-					<dcsset:left xsi:type="dcscor:Field">Организация</dcsset:left>
-					<dcsset:comparisonType>Equal</dcsset:comparisonType>
-					<dcsset:userSettingID>007c776f-6613-4fb1-bab1-2c2b988b46f6</dcsset:userSettingID>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>НалоговаяБазаГода</dcsset:field>
 				</dcsset:item>
-			</dcsset:filter>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>НачисленоДоПериода</dcsset:field>
+				</dcsset:item>
+			</dcsset:selection>
 			<dcsset:dataParameters>
 				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
 					<dcscor:parameter>НачалоПериода</dcscor:parameter>
 					<dcscor:value xsi:type="xs:dateTime">2026-01-01T00:00:00</dcscor:value>
-					<dcsset:userSettingID>36e559b1-6753-4df6-af73-2c3c0cb78c71</dcsset:userSettingID>
+					<dcsset:userSettingID>516989b9-291a-48c2-a09d-7193b4a6b2b8</dcsset:userSettingID>
 				</dcscor:item>
 				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
 					<dcscor:parameter>КонецПериода</dcscor:parameter>
 					<dcscor:value xsi:type="xs:dateTime">2026-12-31T23:59:59</dcscor:value>
-					<dcsset:userSettingID>8f91671b-24cd-421b-a7e7-858a7f0d7b22</dcsset:userSettingID>
+					<dcsset:userSettingID>47d86edc-9858-4e38-915c-fa0027c54fa9</dcsset:userSettingID>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>Организация</dcscor:parameter>
+					<dcscor:value xsi:nil="true"/>
+					<dcsset:userSettingID>6b95f119-bd13-4bad-9842-4b68ad2a06ad</dcsset:userSettingID>
 				</dcscor:item>
 			</dcsset:dataParameters>
 			<dcsset:item xsi:type="dcsset:StructureItemGroup">

@@ -1,0 +1,1159 @@
+{
+  "date": "2026-12-06",
+  "tool": "BSL Language Server MCP",
+  "configurationRoot": "src",
+  "results": [
+    {
+      "file": "src/CommonModules/ЗащитаЗаписи/Ext/Module.bsl",
+      "diagnosticsCount": 18,
+      "diagnostics": [
+        {
+          "range": {
+            "startLine": 57,
+            "startCharacter": 8,
+            "endLine": 57,
+            "endCharacter": 19
+          },
+          "severity": "Warning",
+          "code": "CognitiveComplexity",
+          "source": "bsl-language-server",
+          "message": "Уменьшите когнитивную сложность \"ДанныеРавны\" с 17 до 15"
+        },
+        {
+          "range": {
+            "startLine": 45,
+            "startCharacter": 9,
+            "endLine": 47,
+            "endCharacter": 68
+          },
+          "severity": "Information",
+          "code": "IfConditionComplexity",
+          "source": "bsl-language-server",
+          "message": "Выделите условие оператора Если в отдельный метод или переменную"
+        },
+        {
+          "range": {
+            "startLine": 100,
+            "startCharacter": 16,
+            "endLine": 101,
+            "endCharacter": 92
+          },
+          "severity": "Information",
+          "code": "NumberOfValuesInStructureConstructor",
+          "source": "bsl-language-server",
+          "message": "Уменьшите количество значений свойств, передаваемых в конструктор структуры"
+        },
+        {
+          "range": {
+            "startLine": 45,
+            "startCharacter": 40,
+            "endLine": 45,
+            "endCharacter": 41
+          },
+          "severity": "Hint",
+          "code": "IncorrectLineBreak",
+          "source": "bsl-language-server",
+          "message": "Проверьте правильность переноса операндов, операторов и параметров"
+        },
+        {
+          "range": {
+            "startLine": 50,
+            "startCharacter": 35,
+            "endLine": 50,
+            "endCharacter": 36
+          },
+          "severity": "Hint",
+          "code": "IncorrectLineBreak",
+          "source": "bsl-language-server",
+          "message": "Проверьте правильность переноса операндов, операторов и параметров"
+        },
+        {
+          "range": {
+            "startLine": 1,
+            "startCharacter": 10,
+            "endLine": 1,
+            "endCharacter": 22
+          },
+          "severity": "Warning",
+          "code": "MissingParameterDescription",
+          "source": "bsl-language-server",
+          "message": "Необходимо добавить описание всех параметров метода"
+        },
+        {
+          "range": {
+            "startLine": 24,
+            "startCharacter": 0,
+            "endLine": 24,
+            "endCharacter": 134
+          },
+          "severity": "Information",
+          "code": "LineLength",
+          "source": "bsl-language-server",
+          "message": "Длина строки 134 превышает максимально допустимую 120"
+        },
+        {
+          "range": {
+            "startLine": 93,
+            "startCharacter": 26,
+            "endLine": 93,
+            "endCharacter": 34
+          },
+          "severity": "Warning",
+          "code": "AssignAliasFieldsInQuery",
+          "source": "bsl-language-server",
+          "message": "Полю \"Документ\" не назначен псевдоним или пропущено ключевое слово КАК"
+        },
+        {
+          "range": {
+            "startLine": 93,
+            "startCharacter": 36,
+            "endLine": 93,
+            "endCharacter": 48
+          },
+          "severity": "Warning",
+          "code": "AssignAliasFieldsInQuery",
+          "source": "bsl-language-server",
+          "message": "Полю \"ДатаОперации\" не назначен псевдоним или пропущено ключевое слово КАК"
+        },
+        {
+          "range": {
+            "startLine": 93,
+            "startCharacter": 50,
+            "endLine": 93,
+            "endCharacter": 57
+          },
+          "severity": "Warning",
+          "code": "AssignAliasFieldsInQuery",
+          "source": "bsl-language-server",
+          "message": "Полю \"Порядок\" не назначен псевдоним или пропущено ключевое слово КАК"
+        },
+        {
+          "range": {
+            "startLine": 93,
+            "startCharacter": 59,
+            "endLine": 93,
+            "endCharacter": 73
+          },
+          "severity": "Warning",
+          "code": "AssignAliasFieldsInQuery",
+          "source": "bsl-language-server",
+          "message": "Полю \"Предшественник\" не назначен псевдоним или пропущено ключевое слово КАК"
+        },
+        {
+          "range": {
+            "startLine": 120,
+            "startCharacter": 44,
+            "endLine": 120,
+            "endCharacter": 52
+          },
+          "severity": "Warning",
+          "code": "AssignAliasFieldsInQuery",
+          "source": "bsl-language-server",
+          "message": "Полю \"Документ\" не назначен псевдоним или пропущено ключевое слово КАК"
+        },
+        {
+          "range": {
+            "startLine": 135,
+            "startCharacter": 17,
+            "endLine": 135,
+            "endCharacter": 33
+          },
+          "severity": "Warning",
+          "code": "AssignAliasFieldsInQuery",
+          "source": "bsl-language-server",
+          "message": "Полю \"ДокументЗакрытия\" не назначен псевдоним или пропущено ключевое слово КАК"
+        },
+        {
+          "range": {
+            "startLine": 207,
+            "startCharacter": 44,
+            "endLine": 207,
+            "endCharacter": 52
+          },
+          "severity": "Warning",
+          "code": "AssignAliasFieldsInQuery",
+          "source": "bsl-language-server",
+          "message": "Полю \"Документ\" не назначен псевдоним или пропущено ключевое слово КАК"
+        },
+        {
+          "range": {
+            "startLine": 34,
+            "startCharacter": 9,
+            "endLine": 34,
+            "endCharacter": 36
+          },
+          "severity": "Warning",
+          "code": "IsInRoleMethod",
+          "source": "bsl-language-server",
+          "message": "Для проверки прав доступа в коде следует использовать метод ПравоДоступа"
+        },
+        {
+          "range": {
+            "startLine": 42,
+            "startCharacter": 9,
+            "endLine": 42,
+            "endCharacter": 34
+          },
+          "severity": "Warning",
+          "code": "IsInRoleMethod",
+          "source": "bsl-language-server",
+          "message": "Для проверки прав доступа в коде следует использовать метод ПравоДоступа"
+        },
+        {
+          "range": {
+            "startLine": 45,
+            "startCharacter": 9,
+            "endLine": 45,
+            "endCharacter": 39
+          },
+          "severity": "Warning",
+          "code": "IsInRoleMethod",
+          "source": "bsl-language-server",
+          "message": "Для проверки прав доступа в коде следует использовать метод ПравоДоступа"
+        },
+        {
+          "range": {
+            "startLine": 50,
+            "startCharacter": 9,
+            "endLine": 50,
+            "endCharacter": 34
+          },
+          "severity": "Warning",
+          "code": "IsInRoleMethod",
+          "source": "bsl-language-server",
+          "message": "Для проверки прав доступа в коде следует использовать метод ПравоДоступа"
+        }
+      ]
+    },
+    {
+      "file": "src/CommonModules/БухгалтерскийУчет/Ext/Module.bsl",
+      "diagnosticsCount": 8,
+      "diagnostics": [
+        {
+          "range": {
+            "startLine": 1,
+            "startCharacter": 17,
+            "endLine": 5,
+            "endCharacter": 38
+          },
+          "severity": "Information",
+          "code": "NumberOfParams",
+          "source": "bsl-language-server",
+          "message": "Уменьшите количество параметров c 12 до допустимого 7"
+        },
+        {
+          "range": {
+            "startLine": 26,
+            "startCharacter": 29,
+            "endLine": 26,
+            "endCharacter": 94
+          },
+          "severity": "Information",
+          "code": "NumberOfParams",
+          "source": "bsl-language-server",
+          "message": "Уменьшите количество параметров c 8 до допустимого 7"
+        },
+        {
+          "range": {
+            "startLine": 1,
+            "startCharacter": 17,
+            "endLine": 5,
+            "endCharacter": 38
+          },
+          "severity": "Information",
+          "code": "NumberOfOptionalParams",
+          "source": "bsl-language-server",
+          "message": "Уменьшите количество необязательных параметров c 8 до допустимого 3"
+        },
+        {
+          "range": {
+            "startLine": 26,
+            "startCharacter": 10,
+            "endLine": 26,
+            "endCharacter": 28
+          },
+          "severity": "Warning",
+          "code": "CognitiveComplexity",
+          "source": "bsl-language-server",
+          "message": "Уменьшите когнитивную сложность \"ЗаполнитьАналитику\" с 28 до 15"
+        },
+        {
+          "range": {
+            "startLine": 1,
+            "startCharacter": 8,
+            "endLine": 1,
+            "endCharacter": 16
+          },
+          "severity": "Warning",
+          "code": "MissingReturnedValueDescription",
+          "source": "bsl-language-server",
+          "message": "Добавьте описание возвращаемого значения функции"
+        },
+        {
+          "range": {
+            "startLine": 1,
+            "startCharacter": 8,
+            "endLine": 1,
+            "endCharacter": 16
+          },
+          "severity": "Warning",
+          "code": "MissingParameterDescription",
+          "source": "bsl-language-server",
+          "message": "Необходимо добавить описание всех параметров метода"
+        },
+        {
+          "range": {
+            "startLine": 42,
+            "startCharacter": 0,
+            "endLine": 42,
+            "endCharacter": 139
+          },
+          "severity": "Information",
+          "code": "LineLength",
+          "source": "bsl-language-server",
+          "message": "Длина строки 139 превышает максимально допустимую 120"
+        },
+        {
+          "range": {
+            "startLine": 44,
+            "startCharacter": 0,
+            "endLine": 44,
+            "endCharacter": 138
+          },
+          "severity": "Information",
+          "code": "LineLength",
+          "source": "bsl-language-server",
+          "message": "Длина строки 138 превышает максимально допустимую 120"
+        }
+      ]
+    },
+    {
+      "file": "src/CommonModules/ТорговыеОперации/Ext/Module.bsl",
+      "diagnosticsCount": 42,
+      "diagnostics": [
+        {
+          "range": {
+            "startLine": 772,
+            "startCharacter": 27,
+            "endLine": 772,
+            "endCharacter": 44
+          },
+          "severity": "Warning",
+          "code": "FullOuterJoinQuery",
+          "source": "bsl-language-server",
+          "message": "Перепишите запрос без использования \"ПОЛНОЕ ВНЕШНЕЕ СОЕДИНЕНИЕ\""
+        },
+        {
+          "range": {
+            "startLine": 527,
+            "startCharacter": 8,
+            "endLine": 527,
+            "endCharacter": 17
+          },
+          "severity": "Warning",
+          "code": "IfElseIfEndsWithElse",
+          "source": "bsl-language-server",
+          "message": "Синтаксическая конструкция вида \"Если...Тогда...ИначеЕсли...\" должна содержать ветвь \"Иначе\"."
+        },
+        {
+          "range": {
+            "startLine": 696,
+            "startCharacter": 4,
+            "endLine": 696,
+            "endCharacter": 13
+          },
+          "severity": "Warning",
+          "code": "IfElseIfEndsWithElse",
+          "source": "bsl-language-server",
+          "message": "Синтаксическая конструкция вида \"Если...Тогда...ИначеЕсли...\" должна содержать ветвь \"Иначе\"."
+        },
+        {
+          "range": {
+            "startLine": 146,
+            "startCharacter": 25,
+            "endLine": 146,
+            "endCharacter": 33
+          },
+          "severity": "Information",
+          "code": "NestedFunctionInParameters",
+          "source": "bsl-language-server",
+          "message": "Уберите инициализацию параметров метода \"Вставить\" вложенными методами"
+        },
+        {
+          "range": {
+            "startLine": 163,
+            "startCharacter": 33,
+            "endLine": 163,
+            "endCharacter": 41
+          },
+          "severity": "Information",
+          "code": "NestedFunctionInParameters",
+          "source": "bsl-language-server",
+          "message": "Уберите инициализацию параметров метода \"Получить\" вложенными методами"
+        },
+        {
+          "range": {
+            "startLine": 181,
+            "startCharacter": 21,
+            "endLine": 181,
+            "endCharacter": 29
+          },
+          "severity": "Information",
+          "code": "NestedFunctionInParameters",
+          "source": "bsl-language-server",
+          "message": "Уберите инициализацию параметров метода \"Вставить\" вложенными методами"
+        },
+        {
+          "range": {
+            "startLine": 619,
+            "startCharacter": 44,
+            "endLine": 619,
+            "endCharacter": 51
+          },
+          "severity": "Information",
+          "code": "DuplicateStringLiteral",
+          "source": "bsl-language-server",
+          "message": "Необходимо избавиться от многократного использования строкового литерала \"Аванс\""
+        },
+        {
+          "range": {
+            "startLine": 14,
+            "startCharacter": 10,
+            "endLine": 14,
+            "endCharacter": 32
+          },
+          "severity": "Warning",
+          "code": "CognitiveComplexity",
+          "source": "bsl-language-server",
+          "message": "Уменьшите когнитивную сложность \"ПодготовитьКПроведению\" с 18 до 15"
+        },
+        {
+          "range": {
+            "startLine": 196,
+            "startCharacter": 10,
+            "endLine": 196,
+            "endCharacter": 27
+          },
+          "severity": "Warning",
+          "code": "CognitiveComplexity",
+          "source": "bsl-language-server",
+          "message": "Уменьшите когнитивную сложность \"ПодготовитьТовары\" с 18 до 15"
+        },
+        {
+          "range": {
+            "startLine": 468,
+            "startCharacter": 10,
+            "endLine": 468,
+            "endCharacter": 26
+          },
+          "severity": "Warning",
+          "code": "CognitiveComplexity",
+          "source": "bsl-language-server",
+          "message": "Уменьшите когнитивную сложность \"НачальныеОстатки\" с 24 до 15"
+        },
+        {
+          "range": {
+            "startLine": 569,
+            "startCharacter": 10,
+            "endLine": 569,
+            "endCharacter": 16
+          },
+          "severity": "Warning",
+          "code": "CognitiveComplexity",
+          "source": "bsl-language-server",
+          "message": "Уменьшите когнитивную сложность \"Деньги\" с 73 до 15"
+        },
+        {
+          "range": {
+            "startLine": 569,
+            "startCharacter": 10,
+            "endLine": 569,
+            "endCharacter": 16
+          },
+          "severity": "Warning",
+          "code": "CyclomaticComplexity",
+          "source": "bsl-language-server",
+          "message": "Уменьшите цикломатическую сложность \"Деньги\" с 44 до 20"
+        },
+        {
+          "range": {
+            "startLine": 682,
+            "startCharacter": 9,
+            "endLine": 684,
+            "endCharacter": 82
+          },
+          "severity": "Information",
+          "code": "IfConditionComplexity",
+          "source": "bsl-language-server",
+          "message": "Выделите условие оператора Если в отдельный метод или переменную"
+        },
+        {
+          "range": {
+            "startLine": 430,
+            "startCharacter": 25,
+            "endLine": 430,
+            "endCharacter": 89
+          },
+          "severity": "Information",
+          "code": "NumberOfValuesInStructureConstructor",
+          "source": "bsl-language-server",
+          "message": "Уменьшите количество значений свойств, передаваемых в конструктор структуры"
+        },
+        {
+          "range": {
+            "startLine": 358,
+            "startCharacter": 12,
+            "endLine": 358,
+            "endCharacter": 15
+          },
+          "severity": "Hint",
+          "code": "IncorrectLineBreak",
+          "source": "bsl-language-server",
+          "message": "Проверьте правильность переноса операндов, операторов и параметров"
+        },
+        {
+          "range": {
+            "startLine": 458,
+            "startCharacter": 12,
+            "endLine": 458,
+            "endCharacter": 15
+          },
+          "severity": "Hint",
+          "code": "IncorrectLineBreak",
+          "source": "bsl-language-server",
+          "message": "Проверьте правильность переноса операндов, операторов и параметров"
+        },
+        {
+          "range": {
+            "startLine": 1,
+            "startCharacter": 10,
+            "endLine": 1,
+            "endCharacter": 18
+          },
+          "severity": "Warning",
+          "code": "MissingParameterDescription",
+          "source": "bsl-language-server",
+          "message": "Необходимо добавить описание всех параметров метода"
+        },
+        {
+          "range": {
+            "startLine": 14,
+            "startCharacter": 10,
+            "endLine": 14,
+            "endCharacter": 32
+          },
+          "severity": "Warning",
+          "code": "MissingParameterDescription",
+          "source": "bsl-language-server",
+          "message": "Необходимо добавить описание всех параметров метода"
+        },
+        {
+          "range": {
+            "startLine": 355,
+            "startCharacter": 0,
+            "endLine": 355,
+            "endCharacter": 126
+          },
+          "severity": "Information",
+          "code": "LineLength",
+          "source": "bsl-language-server",
+          "message": "Длина строки 126 превышает максимально допустимую 120"
+        },
+        {
+          "range": {
+            "startLine": 531,
+            "startCharacter": 0,
+            "endLine": 531,
+            "endCharacter": 131
+          },
+          "severity": "Information",
+          "code": "LineLength",
+          "source": "bsl-language-server",
+          "message": "Длина строки 131 превышает максимально допустимую 120"
+        },
+        {
+          "range": {
+            "startLine": 658,
+            "startCharacter": 0,
+            "endLine": 658,
+            "endCharacter": 127
+          },
+          "severity": "Information",
+          "code": "LineLength",
+          "source": "bsl-language-server",
+          "message": "Длина строки 127 превышает максимально допустимую 120"
+        },
+        {
+          "range": {
+            "startLine": 662,
+            "startCharacter": 0,
+            "endLine": 662,
+            "endCharacter": 127
+          },
+          "severity": "Information",
+          "code": "LineLength",
+          "source": "bsl-language-server",
+          "message": "Длина строки 127 превышает максимально допустимую 120"
+        },
+        {
+          "range": {
+            "startLine": 667,
+            "startCharacter": 0,
+            "endLine": 667,
+            "endCharacter": 135
+          },
+          "severity": "Information",
+          "code": "LineLength",
+          "source": "bsl-language-server",
+          "message": "Длина строки 135 превышает максимально допустимую 120"
+        },
+        {
+          "range": {
+            "startLine": 126,
+            "startCharacter": 17,
+            "endLine": 126,
+            "endCharacter": 22
+          },
+          "severity": "Warning",
+          "code": "AssignAliasFieldsInQuery",
+          "source": "bsl-language-server",
+          "message": "Полю \"Склад\" не назначен псевдоним или пропущено ключевое слово КАК"
+        },
+        {
+          "range": {
+            "startLine": 126,
+            "startCharacter": 24,
+            "endLine": 126,
+            "endCharacter": 36
+          },
+          "severity": "Warning",
+          "code": "AssignAliasFieldsInQuery",
+          "source": "bsl-language-server",
+          "message": "Полю \"Номенклатура\" не назначен псевдоним или пропущено ключевое слово КАК"
+        },
+        {
+          "range": {
+            "startLine": 126,
+            "startCharacter": 38,
+            "endLine": 126,
+            "endCharacter": 55
+          },
+          "severity": "Warning",
+          "code": "AssignAliasFieldsInQuery",
+          "source": "bsl-language-server",
+          "message": "Полю \"КоличествоОстаток\" не назначен псевдоним или пропущено ключевое слово КАК"
+        },
+        {
+          "range": {
+            "startLine": 126,
+            "startCharacter": 57,
+            "endLine": 126,
+            "endCharacter": 73
+          },
+          "severity": "Warning",
+          "code": "AssignAliasFieldsInQuery",
+          "source": "bsl-language-server",
+          "message": "Полю \"СтоимостьОстаток\" не назначен псевдоним или пропущено ключевое слово КАК"
+        },
+        {
+          "range": {
+            "startLine": 134,
+            "startCharacter": 28,
+            "endLine": 134,
+            "endCharacter": 33
+          },
+          "severity": "Warning",
+          "code": "AssignAliasFieldsInQuery",
+          "source": "bsl-language-server",
+          "message": "Полю \"Склад\" не назначен псевдоним или пропущено ключевое слово КАК"
+        },
+        {
+          "range": {
+            "startLine": 134,
+            "startCharacter": 35,
+            "endLine": 134,
+            "endCharacter": 47
+          },
+          "severity": "Warning",
+          "code": "AssignAliasFieldsInQuery",
+          "source": "bsl-language-server",
+          "message": "Полю \"Номенклатура\" не назначен псевдоним или пропущено ключевое слово КАК"
+        },
+        {
+          "range": {
+            "startLine": 134,
+            "startCharacter": 49,
+            "endLine": 134,
+            "endCharacter": 54
+          },
+          "severity": "Warning",
+          "code": "AssignAliasFieldsInQuery",
+          "source": "bsl-language-server",
+          "message": "Полю \"Заказ\" не назначен псевдоним или пропущено ключевое слово КАК"
+        },
+        {
+          "range": {
+            "startLine": 134,
+            "startCharacter": 56,
+            "endLine": 134,
+            "endCharacter": 68
+          },
+          "severity": "Warning",
+          "code": "AssignAliasFieldsInQuery",
+          "source": "bsl-language-server",
+          "message": "Полю \"СтрокаЗаказа\" не назначен псевдоним или пропущено ключевое слово КАК"
+        },
+        {
+          "range": {
+            "startLine": 134,
+            "startCharacter": 70,
+            "endLine": 134,
+            "endCharacter": 87
+          },
+          "severity": "Warning",
+          "code": "AssignAliasFieldsInQuery",
+          "source": "bsl-language-server",
+          "message": "Полю \"КоличествоОстаток\" не назначен псевдоним или пропущено ключевое слово КАК"
+        },
+        {
+          "range": {
+            "startLine": 142,
+            "startCharacter": 28,
+            "endLine": 142,
+            "endCharacter": 38
+          },
+          "severity": "Warning",
+          "code": "AssignAliasFieldsInQuery",
+          "source": "bsl-language-server",
+          "message": "Полю \"Контрагент\" не назначен псевдоним или пропущено ключевое слово КАК"
+        },
+        {
+          "range": {
+            "startLine": 142,
+            "startCharacter": 40,
+            "endLine": 142,
+            "endCharacter": 47
+          },
+          "severity": "Warning",
+          "code": "AssignAliasFieldsInQuery",
+          "source": "bsl-language-server",
+          "message": "Полю \"Договор\" не назначен псевдоним или пропущено ключевое слово КАК"
+        },
+        {
+          "range": {
+            "startLine": 142,
+            "startCharacter": 49,
+            "endLine": 142,
+            "endCharacter": 66
+          },
+          "severity": "Warning",
+          "code": "AssignAliasFieldsInQuery",
+          "source": "bsl-language-server",
+          "message": "Полю \"ОснованиеРасчетов\" не назначен псевдоним или пропущено ключевое слово КАК"
+        },
+        {
+          "range": {
+            "startLine": 142,
+            "startCharacter": 68,
+            "endLine": 142,
+            "endCharacter": 79
+          },
+          "severity": "Warning",
+          "code": "AssignAliasFieldsInQuery",
+          "source": "bsl-language-server",
+          "message": "Полю \"ВидРасчетов\" не назначен псевдоним или пропущено ключевое слово КАК"
+        },
+        {
+          "range": {
+            "startLine": 142,
+            "startCharacter": 81,
+            "endLine": 142,
+            "endCharacter": 93
+          },
+          "severity": "Warning",
+          "code": "AssignAliasFieldsInQuery",
+          "source": "bsl-language-server",
+          "message": "Полю \"СуммаОстаток\" не назначен псевдоним или пропущено ключевое слово КАК"
+        },
+        {
+          "range": {
+            "startLine": 411,
+            "startCharacter": 17,
+            "endLine": 411,
+            "endCharacter": 33
+          },
+          "severity": "Warning",
+          "code": "AssignAliasFieldsInQuery",
+          "source": "bsl-language-server",
+          "message": "Полю \"СтрокаРеализации\" не назначен псевдоним или пропущено ключевое слово КАК"
+        },
+        {
+          "range": {
+            "startLine": 469,
+            "startCharacter": 44,
+            "endLine": 469,
+            "endCharacter": 52
+          },
+          "severity": "Warning",
+          "code": "AssignAliasFieldsInQuery",
+          "source": "bsl-language-server",
+          "message": "Полю \"Документ\" не назначен псевдоним или пропущено ключевое слово КАК"
+        },
+        {
+          "range": {
+            "startLine": 750,
+            "startCharacter": 37,
+            "endLine": 750,
+            "endCharacter": 49
+          },
+          "severity": "Warning",
+          "code": "AssignAliasFieldsInQuery",
+          "source": "bsl-language-server",
+          "message": "Полю \"Номенклатура\" не назначен псевдоним или пропущено ключевое слово КАК"
+        },
+        {
+          "range": {
+            "startLine": 549,
+            "startCharacter": 26,
+            "endLine": 549,
+            "endCharacter": 90
+          },
+          "severity": "Hint",
+          "code": "Typo",
+          "source": "bsl-language-server",
+          "message": "Возможная опечатка в \"обнулиться\""
+        },
+        {
+          "range": {
+            "startLine": 752,
+            "startCharacter": 35,
+            "endLine": 752,
+            "endCharacter": 38
+          },
+          "severity": "Warning",
+          "code": "LogicalOrInTheWhereSectionOfQuery",
+          "source": "bsl-language-server",
+          "message": "Не следует использовать логическое \"ИЛИ\" в секции \"ГДЕ\" запроса"
+        }
+      ]
+    },
+    {
+      "file": "src/CommonModules/НалоговыйУчетТорговли/Ext/Module.bsl",
+      "diagnosticsCount": 26,
+      "diagnostics": [
+        {
+          "range": {
+            "startLine": 207,
+            "startCharacter": 4,
+            "endLine": 207,
+            "endCharacter": 13
+          },
+          "severity": "Warning",
+          "code": "IfElseIfEndsWithElse",
+          "source": "bsl-language-server",
+          "message": "Синтаксическая конструкция вида \"Если...Тогда...ИначеЕсли...\" должна содержать ветвь \"Иначе\"."
+        },
+        {
+          "range": {
+            "startLine": 279,
+            "startCharacter": 4,
+            "endLine": 279,
+            "endCharacter": 13
+          },
+          "severity": "Warning",
+          "code": "IfElseIfEndsWithElse",
+          "source": "bsl-language-server",
+          "message": "Синтаксическая конструкция вида \"Если...Тогда...ИначеЕсли...\" должна содержать ветвь \"Иначе\"."
+        },
+        {
+          "range": {
+            "startLine": 12,
+            "startCharacter": 18,
+            "endLine": 13,
+            "endCharacter": 57
+          },
+          "severity": "Information",
+          "code": "NumberOfParams",
+          "source": "bsl-language-server",
+          "message": "Уменьшите количество параметров c 8 до допустимого 7"
+        },
+        {
+          "range": {
+            "startLine": 83,
+            "startCharacter": 10,
+            "endLine": 83,
+            "endCharacter": 23
+          },
+          "severity": "Warning",
+          "code": "CognitiveComplexity",
+          "source": "bsl-language-server",
+          "message": "Уменьшите когнитивную сложность \"ЗачестьАвансы\" с 20 до 15"
+        },
+        {
+          "range": {
+            "startLine": 198,
+            "startCharacter": 10,
+            "endLine": 198,
+            "endCharacter": 21
+          },
+          "severity": "Warning",
+          "code": "CognitiveComplexity",
+          "source": "bsl-language-server",
+          "message": "Уменьшите когнитивную сложность \"СчетФактура\" с 24 до 15"
+        },
+        {
+          "range": {
+            "startLine": 214,
+            "startCharacter": 27,
+            "endLine": 214,
+            "endCharacter": 63
+          },
+          "severity": "Warning",
+          "code": "QueryParseError",
+          "source": "bsl-language-server",
+          "message": "Текст запроса должен быть корректным и открываться конструктором запросов"
+        },
+        {
+          "range": {
+            "startLine": 214,
+            "startCharacter": 71,
+            "endLine": 214,
+            "endCharacter": 72
+          },
+          "severity": "Hint",
+          "code": "IncorrectLineBreak",
+          "source": "bsl-language-server",
+          "message": "Проверьте правильность переноса операндов, операторов и параметров"
+        },
+        {
+          "range": {
+            "startLine": 284,
+            "startCharacter": 10,
+            "endLine": 284,
+            "endCharacter": 26
+          },
+          "severity": "Warning",
+          "code": "MissingParameterDescription",
+          "source": "bsl-language-server",
+          "message": "Необходимо добавить описание всех параметров метода"
+        },
+        {
+          "range": {
+            "startLine": 73,
+            "startCharacter": 0,
+            "endLine": 73,
+            "endCharacter": 129
+          },
+          "severity": "Information",
+          "code": "LineLength",
+          "source": "bsl-language-server",
+          "message": "Длина строки 129 превышает максимально допустимую 120"
+        },
+        {
+          "range": {
+            "startLine": 77,
+            "startCharacter": 0,
+            "endLine": 77,
+            "endCharacter": 125
+          },
+          "severity": "Information",
+          "code": "LineLength",
+          "source": "bsl-language-server",
+          "message": "Длина строки 125 превышает максимально допустимую 120"
+        },
+        {
+          "range": {
+            "startLine": 113,
+            "startCharacter": 0,
+            "endLine": 113,
+            "endCharacter": 136
+          },
+          "severity": "Information",
+          "code": "LineLength",
+          "source": "bsl-language-server",
+          "message": "Длина строки 136 превышает максимально допустимую 120"
+        },
+        {
+          "range": {
+            "startLine": 120,
+            "startCharacter": 0,
+            "endLine": 120,
+            "endCharacter": 121
+          },
+          "severity": "Information",
+          "code": "LineLength",
+          "source": "bsl-language-server",
+          "message": "Длина строки 121 превышает максимально допустимую 120"
+        },
+        {
+          "range": {
+            "startLine": 126,
+            "startCharacter": 0,
+            "endLine": 126,
+            "endCharacter": 133
+          },
+          "severity": "Information",
+          "code": "LineLength",
+          "source": "bsl-language-server",
+          "message": "Длина строки 133 превышает максимально допустимую 120"
+        },
+        {
+          "range": {
+            "startLine": 273,
+            "startCharacter": 0,
+            "endLine": 273,
+            "endCharacter": 130
+          },
+          "severity": "Information",
+          "code": "LineLength",
+          "source": "bsl-language-server",
+          "message": "Длина строки 130 превышает максимально допустимую 120"
+        },
+        {
+          "range": {
+            "startLine": 93,
+            "startCharacter": 24,
+            "endLine": 93,
+            "endCharacter": 43
+          },
+          "severity": "Warning",
+          "code": "QueryNestedFieldsByDot",
+          "source": "bsl-language-server",
+          "message": "Обнаружено разыменование ссылочного поля"
+        },
+        {
+          "range": {
+            "startLine": 1,
+            "startCharacter": 35,
+            "endLine": 1,
+            "endCharacter": 41
+          },
+          "severity": "Warning",
+          "code": "AssignAliasFieldsInQuery",
+          "source": "bsl-language-server",
+          "message": "Полю \"Ставка\" не назначен псевдоним или пропущено ключевое слово КАК"
+        },
+        {
+          "range": {
+            "startLine": 20,
+            "startCharacter": 44,
+            "endLine": 20,
+            "endCharacter": 55
+          },
+          "severity": "Warning",
+          "code": "AssignAliasFieldsInQuery",
+          "source": "bsl-language-server",
+          "message": "Полю \"Регистратор\" не назначен псевдоним или пропущено ключевое слово КАК"
+        },
+        {
+          "range": {
+            "startLine": 86,
+            "startCharacter": 17,
+            "endLine": 86,
+            "endCharacter": 31
+          },
+          "severity": "Warning",
+          "code": "AssignAliasFieldsInQuery",
+          "source": "bsl-language-server",
+          "message": "Полю \"Остатки.Платеж\" не назначен псевдоним или пропущено ключевое слово КАК"
+        },
+        {
+          "range": {
+            "startLine": 86,
+            "startCharacter": 33,
+            "endLine": 86,
+            "endCharacter": 58
+          },
+          "severity": "Warning",
+          "code": "AssignAliasFieldsInQuery",
+          "source": "bsl-language-server",
+          "message": "Полю \"Остатки.ОснованиеРасчетов\" не назначен псевдоним или пропущено ключевое слово КАК"
+        },
+        {
+          "range": {
+            "startLine": 158,
+            "startCharacter": 44,
+            "endLine": 158,
+            "endCharacter": 50
+          },
+          "severity": "Warning",
+          "code": "AssignAliasFieldsInQuery",
+          "source": "bsl-language-server",
+          "message": "Полю \"Ссылка\" не назначен псевдоним или пропущено ключевое слово КАК"
+        },
+        {
+          "range": {
+            "startLine": 169,
+            "startCharacter": 44,
+            "endLine": 169,
+            "endCharacter": 50
+          },
+          "severity": "Warning",
+          "code": "AssignAliasFieldsInQuery",
+          "source": "bsl-language-server",
+          "message": "Полю \"Ссылка\" не назначен псевдоним или пропущено ключевое слово КАК"
+        },
+        {
+          "range": {
+            "startLine": 180,
+            "startCharacter": 45,
+            "endLine": 180,
+            "endCharacter": 53
+          },
+          "severity": "Warning",
+          "code": "AssignAliasFieldsInQuery",
+          "source": "bsl-language-server",
+          "message": "Полю \"СФ.Номер\" не назначен псевдоним или пропущено ключевое слово КАК"
+        },
+        {
+          "range": {
+            "startLine": 180,
+            "startCharacter": 55,
+            "endLine": 180,
+            "endCharacter": 62
+          },
+          "severity": "Warning",
+          "code": "AssignAliasFieldsInQuery",
+          "source": "bsl-language-server",
+          "message": "Полю \"СФ.Дата\" не назначен псевдоним или пропущено ключевое слово КАК"
+        },
+        {
+          "range": {
+            "startLine": 239,
+            "startCharacter": 41,
+            "endLine": 239,
+            "endCharacter": 47
+          },
+          "severity": "Warning",
+          "code": "AssignAliasFieldsInQuery",
+          "source": "bsl-language-server",
+          "message": "Полю \"Ссылка\" не назначен псевдоним или пропущено ключевое слово КАК"
+        },
+        {
+          "range": {
+            "startLine": 88,
+            "startCharacter": 12,
+            "endLine": 89,
+            "endCharacter": 84
+          },
+          "severity": "Warning",
+          "code": "JoinWithVirtualTable",
+          "source": "bsl-language-server",
+          "message": "Не следует использовать соединения с виртуальными таблицами"
+        },
+        {
+          "range": {
+            "startLine": 334,
+            "startCharacter": 72,
+            "endLine": 334,
+            "endCharacter": 75
+          },
+          "severity": "Warning",
+          "code": "LogicalOrInTheWhereSectionOfQuery",
+          "source": "bsl-language-server",
+          "message": "Не следует использовать логическое \"ИЛИ\" в секции \"ГДЕ\" запроса"
+        }
+      ]
+    }
+  ]
+}

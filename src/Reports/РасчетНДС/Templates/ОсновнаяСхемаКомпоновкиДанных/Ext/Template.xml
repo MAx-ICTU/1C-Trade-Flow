@@ -40,7 +40,7 @@
 ВЫБОР КОГДА Н.ВидСобытия В ("КнигаПокупокВходной", "КнигаПокупокВозврат", "КнигаПокупокЗачетАванса", "КнигаПокупокВозвратАванса") ТОГДА Н.НДСОборот ИНАЧЕ 0 КОНЕЦ КАК Вычет,
 ВЫБОР КОГДА Н.ВидСобытия В ("НачислениеПродажи", "НачислениеАванса") ТОГДА Н.НДСОборот ИНАЧЕ -Н.НДСОборот КОНЕЦ КАК КУплате
 ИЗ РегистрНакопления.НДС.Обороты(&amp;НачалоПериода, &amp;КонецПериода, ,
-ВидСобытия В ("НачислениеПродажи", "НачислениеАванса", "КнигаПокупокВходной", "КнигаПокупокВозврат", "КнигаПокупокЗачетАванса", "КнигаПокупокВозвратАванса")) КАК Н</query>
+Организация=&amp;Организация И ВидСобытия В ("НачислениеПродажи", "НачислениеАванса", "КнигаПокупокВходной", "КнигаПокупокВозврат", "КнигаПокупокЗачетАванса", "КнигаПокупокВозвратАванса")) КАК Н</query>
 	</dataSet>
 	<totalField>
 		<dataPath>База</dataPath>
@@ -80,6 +80,22 @@
 		<value xsi:type="xs:dateTime">2026-12-31T23:59:59</value>
 		<useRestriction>false</useRestriction>
 	</parameter>
+	<parameter>
+		<name>Организация</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Организация</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type xmlns:d5p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d5p1:CatalogRef.Организации</v8:Type>
+		</valueType>
+		<value xsi:nil="true"/>
+		<useRestriction>false</useRestriction>
+		<denyIncompleteValues>true</denyIncompleteValues>
+		<use>Always</use>
+	</parameter>
 	<settingsVariant>
 		<dcsset:name>Основной</dcsset:name>
 		<dcsset:presentation xsi:type="v8:LocalStringType">
@@ -112,24 +128,22 @@
 					<dcsset:field>КУплате</dcsset:field>
 				</dcsset:item>
 			</dcsset:selection>
-			<dcsset:filter>
-				<dcsset:item xsi:type="dcsset:FilterItemComparison">
-					<dcsset:use>false</dcsset:use>
-					<dcsset:left xsi:type="dcscor:Field">Организация</dcsset:left>
-					<dcsset:comparisonType>Equal</dcsset:comparisonType>
-					<dcsset:userSettingID>22a7f023-da9d-4d4d-939e-041074a832b4</dcsset:userSettingID>
-				</dcsset:item>
-			</dcsset:filter>
 			<dcsset:dataParameters>
 				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
 					<dcscor:parameter>НачалоПериода</dcscor:parameter>
 					<dcscor:value xsi:type="xs:dateTime">2026-01-01T00:00:00</dcscor:value>
-					<dcsset:userSettingID>3d233c12-3c12-43af-bcd8-f294e01dfb26</dcsset:userSettingID>
+					<dcsset:userSettingID>7fa63042-8c5f-49fa-accf-8bab7021d744</dcsset:userSettingID>
 				</dcscor:item>
 				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
 					<dcscor:parameter>КонецПериода</dcscor:parameter>
 					<dcscor:value xsi:type="xs:dateTime">2026-12-31T23:59:59</dcscor:value>
-					<dcsset:userSettingID>54244f50-50a1-468c-a676-d03251614beb</dcsset:userSettingID>
+					<dcsset:userSettingID>ee438439-d090-4169-a28e-5be0cd367956</dcsset:userSettingID>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>Организация</dcscor:parameter>
+					<dcscor:value xsi:nil="true"/>
+					<dcsset:userSettingID>b1518ab7-8400-439f-8887-961789a03f3a</dcsset:userSettingID>
 				</dcscor:item>
 			</dcsset:dataParameters>
 			<dcsset:item xsi:type="dcsset:StructureItemGroup">

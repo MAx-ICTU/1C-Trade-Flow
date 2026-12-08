@@ -57,6 +57,7 @@
     "AccountingRegister.Хозрасчетный"
   ],
   "basedOn": [],
+  "numerator": "",
   "postInPrivilegedMode": true,
   "unpostInPrivilegedMode": true
 }

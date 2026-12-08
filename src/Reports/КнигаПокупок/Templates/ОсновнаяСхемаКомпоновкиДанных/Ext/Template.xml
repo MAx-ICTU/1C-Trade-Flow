@@ -21,6 +21,12 @@
 		<field xsi:type="DataSetFieldField">
 			<dataPath>КодВидаОперации</dataPath>
 			<field>КодВидаОперации</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>2. Код вида операции</v8:content>
+				</v8:item>
+			</title>
 		</field>
 		<field xsi:type="DataSetFieldField">
 			<dataPath>СчетФактура</dataPath>
@@ -29,10 +35,22 @@
 		<field xsi:type="DataSetFieldField">
 			<dataPath>НомерСФ</dataPath>
 			<field>НомерСФ</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>3. Номер счёта-фактуры</v8:content>
+				</v8:item>
+			</title>
 		</field>
 		<field xsi:type="DataSetFieldField">
 			<dataPath>ДатаСФ</dataPath>
 			<field>ДатаСФ</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>3. Дата счёта-фактуры</v8:content>
+				</v8:item>
+			</title>
 		</field>
 		<field xsi:type="DataSetFieldField">
 			<dataPath>Контрагент</dataPath>
@@ -57,6 +75,12 @@
 		<field xsi:type="DataSetFieldField">
 			<dataPath>ОтгрузочныйСФ</dataPath>
 			<field>ОтгрузочныйСФ</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>7а. Счёт-фактура при отгрузке в счёт аванса</v8:content>
+				</v8:item>
+			</title>
 		</field>
 		<field xsi:type="DataSetFieldField">
 			<dataPath>Ставка</dataPath>
@@ -69,10 +93,22 @@
 		<field xsi:type="DataSetFieldField">
 			<dataPath>СуммаНДС</dataPath>
 			<field>СуммаНДС</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>16. НДС, принимаемый к вычету</v8:content>
+				</v8:item>
+			</title>
 		</field>
 		<field xsi:type="DataSetFieldField">
 			<dataPath>СтоимостьСНДС</dataPath>
 			<field>СтоимостьСНДС</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>15. Стоимость покупок с НДС</v8:content>
+				</v8:item>
+			</title>
 		</field>
 		<field xsi:type="DataSetFieldField">
 			<dataPath>Валюта</dataPath>
@@ -81,10 +117,22 @@
 		<field xsi:type="DataSetFieldField">
 			<dataPath>ИсправлениеСФ</dataPath>
 			<field>ИсправлениеСФ</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>4. Исправление счёта-фактуры</v8:content>
+				</v8:item>
+			</title>
 		</field>
 		<field xsi:type="DataSetFieldField">
 			<dataPath>ИсправлениеКорректировки</dataPath>
 			<field>ИсправлениеКорректировки</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>6. Исправление корректировочного счёта-фактуры</v8:content>
+				</v8:item>
+			</title>
 		</field>
 		<field xsi:type="DataSetFieldField">
 			<dataPath>Посредник</dataPath>
@@ -118,6 +166,36 @@
 			<dataPath>ВидСобытия</dataPath>
 			<field>ВидСобытия</field>
 		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>НомерКорректировочногоСФ</dataPath>
+			<field>НомерКорректировочногоСФ</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>5. Номер корректировочного счёта-фактуры</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДатаКорректировочногоСФ</dataPath>
+			<field>ДатаКорректировочногоСФ</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>5. Дата корректировочного счёта-фактуры</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДатаПринятияНаУчет</dataPath>
+			<field>ДатаПринятияНаУчет</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>8. Дата принятия на учёт</v8:content>
+				</v8:item>
+			</title>
+		</field>
 		<dataSource>ИсточникДанных1</dataSource>
 		<query>ВЫБРАТЬ С.Ссылка КАК СчетФактура, ВЫБОР КОГДА С.НомерВходящегоДокумента &lt;&gt; "" ТОГДА С.НомерВходящегоДокумента ИНАЧЕ С.Номер КОНЕЦ КАК НомерСФ, ВЫБОР КОГДА С.ДатаВходящегоДокумента &lt;&gt; ДАТАВРЕМЯ(1,1,1) ТОГДА С.ДатаВходящегоДокумента ИНАЧЕ С.Дата КОНЕЦ КАК ДатаСФ,
 С.Контрагент КАК Контрагент, С.Контрагент.ИНН КАК ИННКонтрагента, С.Контрагент.КПП КАК КППКонтрагента,
@@ -142,12 +220,23 @@
 С.Основание КАК ОснованиеСФ, С.Договор КАК Договор
 
 ИЗ Документ.СчетФактураКорректировочный КАК С ГДЕ С.Проведен;
-ВЫБРАТЬ СФВ.Ссылка КАК ОтгрузочныйСФ, СФВ.Основание КАК Реализация
+ВЫБРАТЬ СФВ.Ссылка КАК ОтгрузочныйСФ, СФВ.Номер КАК НомерСФ, СФВ.Дата КАК ДатаСФ, СФВ.Основание КАК Реализация
 ПОМЕСТИТЬ ВТОтгрузочныеСФ ИЗ Документ.СчетФактураВыданный КАК СФВ
 ГДЕ СФВ.Проведен И СФВ.Дата &lt;= &amp;КонецПериода
 ИНДЕКСИРОВАТЬ ПО Реализация;
+ВЫБРАТЬ Р.Ссылка КАК Возврат, Р.Основание КАК Реализация
+ПОМЕСТИТЬ ВТВозвраты ИЗ Документ.ВозвратПокупателя КАК Р ГДЕ Р.Проведен
+ИНДЕКСИРОВАТЬ ПО Возврат;
 ВЫБРАТЬ Н.Организация, Н.Период, Н.НомерСтроки КАК НомерПозиции,
-Н.ВидСобытия, ВЫБОР КОГДА Н.ВидСобытия="КнигаПокупокВходной" ТОГДА "01" КОГДА Н.ВидСобытия="КнигаПокупокВозврат" ТОГДА "18" ИНАЧЕ "22" КОНЕЦ КАК КодВидаОперации, Н.СчетФактура, С.НомерСФ, С.ДатаСФ,
+Н.ВидСобытия, ВЫБОР КОГДА Н.ВидСобытия="КнигаПокупокВходной" ТОГДА "01" КОГДА Н.ВидСобытия="КнигаПокупокВозврат" ТОГДА "18" ИНАЧЕ "22" КОНЕЦ КАК КодВидаОперации, Н.СчетФактура,
+ВЫБОР КОГДА Н.ВидСобытия="КнигаПокупокВозврат" ТОГДА ОС.НомерСФ ИНАЧЕ С.НомерСФ КОНЕЦ КАК НомерСФ,
+ВЫБОР КОГДА Н.ВидСобытия="КнигаПокупокВозврат" ТОГДА ОС.ДатаСФ ИНАЧЕ С.ДатаСФ КОНЕЦ КАК ДатаСФ,
+ВЫБОР КОГДА Н.ВидСобытия="КнигаПокупокВозврат" ТОГДА С.НомерСФ ИНАЧЕ "" КОНЕЦ КАК НомерКорректировочногоСФ,
+ВЫБОР КОГДА Н.ВидСобытия="КнигаПокупокВозврат" ТОГДА С.ДатаСФ ИНАЧЕ NULL КОНЕЦ КАК ДатаКорректировочногоСФ,
+ВЫБОР КОГДА Н.ВидСобытия="КнигаПокупокВходной"
+ТОГДА ВЫРАЗИТЬ(Н.Основание КАК Документ.ПоступлениеТоваров).Дата
+КОГДА Н.ВидСобытия="КнигаПокупокВозврат"
+ТОГДА ВЫРАЗИТЬ(Н.Основание КАК Документ.ВозвратПокупателя).Дата ИНАЧЕ NULL КОНЕЦ КАК ДатаПринятияНаУчет,
 ВЫБОР КОГДА Н.ВидСобытия="КнигаПокупокВходной" ТОГДА С.Контрагент ИНАЧЕ Н.Организация КОНЕЦ КАК Контрагент, ВЫБОР КОГДА Н.ВидСобытия="КнигаПокупокВходной" ТОГДА С.ИННКонтрагента ИНАЧЕ Н.Организация.ИНН КОНЕЦ КАК ИННКонтрагента, ВЫБОР КОГДА Н.ВидСобытия="КнигаПокупокВходной" ТОГДА С.КППКонтрагента ИНАЧЕ Н.Организация.КПП КОНЕЦ КАК КППКонтрагента,
 С.Договор, Н.Основание, О.ОтгрузочныйСФ, Н.Ставка,
 Н.База КАК СтоимостьБезНДС, Н.НДС КАК СуммаНДС, Н.База+Н.НДС КАК СтоимостьСНДС,
@@ -159,6 +248,8 @@
 ИЗ РегистрНакопления.НДС КАК Н
 ЛЕВОЕ СОЕДИНЕНИЕ ВТСФ КАК С ПО Н.СчетФактура=С.СчетФактура
 ЛЕВОЕ СОЕДИНЕНИЕ ВТОтгрузочныеСФ КАК О ПО Н.Основание=О.Реализация
+ЛЕВОЕ СОЕДИНЕНИЕ ВТВозвраты КАК ВР ПО Н.Основание=ВР.Возврат
+ЛЕВОЕ СОЕДИНЕНИЕ ВТОтгрузочныеСФ КАК ОС ПО ВР.Реализация=ОС.Реализация
 ГДЕ Н.Организация=&amp;Организация И Н.Активность И Н.Период МЕЖДУ &amp;НачалоПериода И &amp;КонецПериода
 И Н.ВидСобытия В ("КнигаПокупокВходной", "КнигаПокупокВозврат", "КнигаПокупокЗачетАванса", "КнигаПокупокВозвратАванса")</query>
 	</dataSet>
@@ -258,23 +349,38 @@
 				<dcsset:item xsi:type="dcsset:SelectedItemField">
 					<dcsset:field>ОтгрузочныйСФ</dcsset:field>
 				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>НомерКорректировочногоСФ</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ДатаКорректировочногоСФ</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ИсправлениеСФ</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ИсправлениеКорректировки</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ДатаПринятияНаУчет</dcsset:field>
+				</dcsset:item>
 			</dcsset:selection>
 			<dcsset:dataParameters>
 				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
 					<dcscor:parameter>НачалоПериода</dcscor:parameter>
 					<dcscor:value xsi:type="xs:dateTime">2026-01-01T00:00:00</dcscor:value>
-					<dcsset:userSettingID>d55c430f-87aa-406a-943d-254553331892</dcsset:userSettingID>
+					<dcsset:userSettingID>b31d5200-858b-4694-882b-5c60faf7371a</dcsset:userSettingID>
 				</dcscor:item>
 				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
 					<dcscor:parameter>КонецПериода</dcscor:parameter>
 					<dcscor:value xsi:type="xs:dateTime">2026-12-31T23:59:59</dcscor:value>
-					<dcsset:userSettingID>cd78476c-6210-4ca5-9699-028721144334</dcsset:userSettingID>
+					<dcsset:userSettingID>1028218a-93fc-4b28-ba8c-45cf7f2a1606</dcsset:userSettingID>
 				</dcscor:item>
 				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
 					<dcscor:use>false</dcscor:use>
 					<dcscor:parameter>Организация</dcscor:parameter>
 					<dcscor:value xsi:nil="true"/>
-					<dcsset:userSettingID>567c8076-5372-4744-84fb-465a71f906bd</dcsset:userSettingID>
+					<dcsset:userSettingID>bf4a5141-9259-490e-8473-b3fd0fdb48af</dcsset:userSettingID>
 				</dcscor:item>
 			</dcsset:dataParameters>
 			<dcsset:order>

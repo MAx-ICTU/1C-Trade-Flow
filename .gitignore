@@ -10,6 +10,7 @@
 *.cf
 *.cfe
 *.epf
+*.credentials.json
 *.erf
 *.log
 __pycache__/

@@ -1,0 +1,3222 @@
+{
+  "file": "tests/epf/ПроверкиТорговогоКонтура/Ext/ObjectModule.bsl",
+  "diagnosticsCount": 268,
+  "diagnostics": [
+    {
+      "range": {
+        "startLine": 8,
+        "startCharacter": 0,
+        "endLine": 8,
+        "endCharacter": 168
+      },
+      "severity": "Information",
+      "code": "LineLength",
+      "source": "bsl-language-server",
+      "message": "Длина строки 168 превышает максимально допустимую 120"
+    },
+    {
+      "range": {
+        "startLine": 731,
+        "startCharacter": 27,
+        "endLine": 731,
+        "endCharacter": 30
+      },
+      "severity": "Warning",
+      "code": "LogicalOrInTheWhereSectionOfQuery",
+      "source": "bsl-language-server",
+      "message": "Не следует использовать логическое \"ИЛИ\" в секции \"ГДЕ\" запроса"
+    },
+    {
+      "range": {
+        "startLine": 1019,
+        "startCharacter": 24,
+        "endLine": 1020,
+        "endCharacter": 50
+      },
+      "severity": "Information",
+      "code": "NumberOfValuesInStructureConstructor",
+      "source": "bsl-language-server",
+      "message": "Уменьшите количество значений свойств, передаваемых в конструктор структуры"
+    },
+    {
+      "range": {
+        "startLine": 1030,
+        "startCharacter": 15,
+        "endLine": 1031,
+        "endCharacter": 52
+      },
+      "severity": "Information",
+      "code": "NumberOfValuesInStructureConstructor",
+      "source": "bsl-language-server",
+      "message": "Уменьшите количество значений свойств, передаваемых в конструктор структуры"
+    },
+    {
+      "range": {
+        "startLine": 60,
+        "startCharacter": 57,
+        "endLine": 60,
+        "endCharacter": 60
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"100\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 65,
+        "startCharacter": 51,
+        "endLine": 65,
+        "endCharacter": 52
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"2\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 65,
+        "startCharacter": 57,
+        "endLine": 65,
+        "endCharacter": 60
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"200\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 95,
+        "startCharacter": 37,
+        "endLine": 95,
+        "endCharacter": 39
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"60\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 202,
+        "startCharacter": 18,
+        "endLine": 202,
+        "endCharacter": 19
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"7\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 205,
+        "startCharacter": 21,
+        "endLine": 205,
+        "endCharacter": 22
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"8\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 243,
+        "startCharacter": 58,
+        "endLine": 243,
+        "endCharacter": 59
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"2\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 243,
+        "startCharacter": 61,
+        "endLine": 243,
+        "endCharacter": 64
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"100\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 253,
+        "startCharacter": 47,
+        "endLine": 253,
+        "endCharacter": 48
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"2\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 253,
+        "startCharacter": 53,
+        "endLine": 253,
+        "endCharacter": 56
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"200\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 266,
+        "startCharacter": 37,
+        "endLine": 266,
+        "endCharacter": 38
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"2\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 267,
+        "startCharacter": 36,
+        "endLine": 267,
+        "endCharacter": 39
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"200\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 292,
+        "startCharacter": 32,
+        "endLine": 292,
+        "endCharacter": 36
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"1.01\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 292,
+        "startCharacter": 61,
+        "endLine": 292,
+        "endCharacter": 66
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"1.005\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 294,
+        "startCharacter": 37,
+        "endLine": 294,
+        "endCharacter": 38
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"3\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 294,
+        "startCharacter": 40,
+        "endLine": 294,
+        "endCharacter": 48
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"100.1250\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 294,
+        "startCharacter": 50,
+        "endLine": 294,
+        "endCharacter": 52
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"10\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 294,
+        "startCharacter": 54,
+        "endLine": 294,
+        "endCharacter": 56
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"22\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 295,
+        "startCharacter": 31,
+        "endLine": 295,
+        "endCharacter": 37
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"270.34\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 296,
+        "startCharacter": 30,
+        "endLine": 296,
+        "endCharacter": 35
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"59.47\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 297,
+        "startCharacter": 32,
+        "endLine": 297,
+        "endCharacter": 38
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"329.81\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 298,
+        "startCharacter": 40,
+        "endLine": 298,
+        "endCharacter": 43
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"200\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 298,
+        "startCharacter": 45,
+        "endLine": 298,
+        "endCharacter": 48
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"100\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 298,
+        "startCharacter": 50,
+        "endLine": 298,
+        "endCharacter": 52
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"22\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 300,
+        "startCharacter": 37,
+        "endLine": 300,
+        "endCharacter": 38
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"5\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 300,
+        "startCharacter": 40,
+        "endLine": 300,
+        "endCharacter": 43
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"200\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 300,
+        "startCharacter": 48,
+        "endLine": 300,
+        "endCharacter": 50
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"22\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 301,
+        "startCharacter": 22,
+        "endLine": 301,
+        "endCharacter": 26
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"1000\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 302,
+        "startCharacter": 21,
+        "endLine": 302,
+        "endCharacter": 24
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"220\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 303,
+        "startCharacter": 24,
+        "endLine": 303,
+        "endCharacter": 27
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"132\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 303,
+        "startCharacter": 55,
+        "endLine": 303,
+        "endCharacter": 58
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"732\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 303,
+        "startCharacter": 60,
+        "endLine": 303,
+        "endCharacter": 62
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"22\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 304,
+        "startCharacter": 27,
+        "endLine": 304,
+        "endCharacter": 31
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"0.33\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 304,
+        "startCharacter": 66,
+        "endLine": 304,
+        "endCharacter": 67
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"3\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 305,
+        "startCharacter": 27,
+        "endLine": 305,
+        "endCharacter": 31
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"0.67\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 305,
+        "startCharacter": 63,
+        "endLine": 305,
+        "endCharacter": 64
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"2\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 305,
+        "startCharacter": 66,
+        "endLine": 305,
+        "endCharacter": 67
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"2\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 305,
+        "startCharacter": 69,
+        "endLine": 305,
+        "endCharacter": 73
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"0.67\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 306,
+        "startCharacter": 29,
+        "endLine": 306,
+        "endCharacter": 33
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"0.33\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 306,
+        "startCharacter": 67,
+        "endLine": 306,
+        "endCharacter": 68
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"3\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 307,
+        "startCharacter": 28,
+        "endLine": 307,
+        "endCharacter": 32
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"0.34\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 307,
+        "startCharacter": 66,
+        "endLine": 307,
+        "endCharacter": 67
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"3\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 307,
+        "startCharacter": 72,
+        "endLine": 307,
+        "endCharacter": 73
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"2\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 307,
+        "startCharacter": 75,
+        "endLine": 307,
+        "endCharacter": 79
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"0.66\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 308,
+        "startCharacter": 24,
+        "endLine": 308,
+        "endCharacter": 26
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"40\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 308,
+        "startCharacter": 59,
+        "endLine": 308,
+        "endCharacter": 63
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"1000\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 308,
+        "startCharacter": 65,
+        "endLine": 308,
+        "endCharacter": 68
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"600\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 309,
+        "startCharacter": 60,
+        "endLine": 309,
+        "endCharacter": 63
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"600\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 310,
+        "startCharacter": 21,
+        "endLine": 310,
+        "endCharacter": 23
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"80\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 310,
+        "startCharacter": 64,
+        "endLine": 310,
+        "endCharacter": 67
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"320\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 310,
+        "startCharacter": 69,
+        "endLine": 310,
+        "endCharacter": 71
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"25\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 311,
+        "startCharacter": 71,
+        "endLine": 311,
+        "endCharacter": 74
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"600\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 311,
+        "startCharacter": 76,
+        "endLine": 311,
+        "endCharacter": 78
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"25\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 311,
+        "startCharacter": 80,
+        "endLine": 311,
+        "endCharacter": 83
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"250\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 312,
+        "startCharacter": 71,
+        "endLine": 312,
+        "endCharacter": 73
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"25\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 312,
+        "startCharacter": 75,
+        "endLine": 312,
+        "endCharacter": 78
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"250\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 317,
+        "startCharacter": 45,
+        "endLine": 317,
+        "endCharacter": 51
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"1.0001\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 317,
+        "startCharacter": 53,
+        "endLine": 317,
+        "endCharacter": 56
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"100\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 317,
+        "startCharacter": 61,
+        "endLine": 317,
+        "endCharacter": 63
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"22\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 319,
+        "startCharacter": 48,
+        "endLine": 319,
+        "endCharacter": 55
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"0.00001\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 319,
+        "startCharacter": 60,
+        "endLine": 319,
+        "endCharacter": 62
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"22\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 321,
+        "startCharacter": 48,
+        "endLine": 321,
+        "endCharacter": 51
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"100\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 321,
+        "startCharacter": 53,
+        "endLine": 321,
+        "endCharacter": 56
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"101\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 321,
+        "startCharacter": 58,
+        "endLine": 321,
+        "endCharacter": 60
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"22\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 323,
+        "startCharacter": 42,
+        "endLine": 323,
+        "endCharacter": 45
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"100\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 325,
+        "startCharacter": 46,
+        "endLine": 325,
+        "endCharacter": 47
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"2\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 325,
+        "startCharacter": 52,
+        "endLine": 325,
+        "endCharacter": 55
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"100\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 327,
+        "startCharacter": 45,
+        "endLine": 327,
+        "endCharacter": 46
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"2\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 327,
+        "startCharacter": 51,
+        "endLine": 327,
+        "endCharacter": 54
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"100\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 338,
+        "startCharacter": 27,
+        "endLine": 338,
+        "endCharacter": 29
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"16\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 339,
+        "startCharacter": 28,
+        "endLine": 339,
+        "endCharacter": 32
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"1920\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 341,
+        "startCharacter": 22,
+        "endLine": 341,
+        "endCharacter": 25
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"244\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 343,
+        "startCharacter": 25,
+        "endLine": 343,
+        "endCharacter": 28
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"800\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 344,
+        "startCharacter": 22,
+        "endLine": 344,
+        "endCharacter": 25
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"480\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 345,
+        "startCharacter": 24,
+        "endLine": 345,
+        "endCharacter": 27
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"320\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 346,
+        "startCharacter": 21,
+        "endLine": 346,
+        "endCharacter": 24
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"176\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 352,
+        "startCharacter": 46,
+        "endLine": 352,
+        "endCharacter": 48
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"10\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 352,
+        "startCharacter": 50,
+        "endLine": 352,
+        "endCharacter": 53
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"100\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 356,
+        "startCharacter": 24,
+        "endLine": 356,
+        "endCharacter": 26
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"10\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 358,
+        "startCharacter": 26,
+        "endLine": 358,
+        "endCharacter": 30
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"3600\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 360,
+        "startCharacter": 29,
+        "endLine": 360,
+        "endCharacter": 32
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"220\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 361,
+        "startCharacter": 43,
+        "endLine": 361,
+        "endCharacter": 44
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"2\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 361,
+        "startCharacter": 46,
+        "endLine": 361,
+        "endCharacter": 48
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"10\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 361,
+        "startCharacter": 50,
+        "endLine": 361,
+        "endCharacter": 53
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"140\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 363,
+        "startCharacter": 55,
+        "endLine": 363,
+        "endCharacter": 56
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"2\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 364,
+        "startCharacter": 26,
+        "endLine": 364,
+        "endCharacter": 30
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"3600\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 366,
+        "startCharacter": 30,
+        "endLine": 366,
+        "endCharacter": 33
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"308\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 367,
+        "startCharacter": 21,
+        "endLine": 367,
+        "endCharacter": 23
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"20\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 368,
+        "startCharacter": 22,
+        "endLine": 368,
+        "endCharacter": 26
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"2400\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 369,
+        "startCharacter": 43,
+        "endLine": 369,
+        "endCharacter": 44
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"3\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 369,
+        "startCharacter": 46,
+        "endLine": 369,
+        "endCharacter": 47
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"8\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 369,
+        "startCharacter": 49,
+        "endLine": 369,
+        "endCharacter": 52
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"200\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 371,
+        "startCharacter": 25,
+        "endLine": 371,
+        "endCharacter": 26
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"8\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 372,
+        "startCharacter": 48,
+        "endLine": 372,
+        "endCharacter": 49
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"4\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 372,
+        "startCharacter": 51,
+        "endLine": 372,
+        "endCharacter": 52
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"5\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 372,
+        "startCharacter": 54,
+        "endLine": 372,
+        "endCharacter": 57
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"200\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 374,
+        "startCharacter": 23,
+        "endLine": 374,
+        "endCharacter": 25
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"15\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 375,
+        "startCharacter": 22,
+        "endLine": 375,
+        "endCharacter": 26
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"1800\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 376,
+        "startCharacter": 25,
+        "endLine": 376,
+        "endCharacter": 26
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"3\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 378,
+        "startCharacter": 25,
+        "endLine": 378,
+        "endCharacter": 29
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"1000\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 379,
+        "startCharacter": 21,
+        "endLine": 379,
+        "endCharacter": 24
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"220\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 380,
+        "startCharacter": 22,
+        "endLine": 380,
+        "endCharacter": 25
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"600\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 382,
+        "startCharacter": 28,
+        "endLine": 382,
+        "endCharacter": 32
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"1000\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 383,
+        "startCharacter": 27,
+        "endLine": 383,
+        "endCharacter": 30
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"220\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 384,
+        "startCharacter": 29,
+        "endLine": 384,
+        "endCharacter": 33
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"1220\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 385,
+        "startCharacter": 33,
+        "endLine": 385,
+        "endCharacter": 37
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"1000\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 388,
+        "startCharacter": 59,
+        "endLine": 388,
+        "endCharacter": 60
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"4\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 389,
+        "startCharacter": 38,
+        "endLine": 389,
+        "endCharacter": 42
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"3600\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 391,
+        "startCharacter": 27,
+        "endLine": 391,
+        "endCharacter": 30
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"220\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 392,
+        "startCharacter": 45,
+        "endLine": 392,
+        "endCharacter": 46
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"5\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 392,
+        "startCharacter": 48,
+        "endLine": 392,
+        "endCharacter": 51
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"732\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 394,
+        "startCharacter": 25,
+        "endLine": 394,
+        "endCharacter": 28
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"488\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 395,
+        "startCharacter": 56,
+        "endLine": 395,
+        "endCharacter": 57
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"6\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 395,
+        "startCharacter": 62,
+        "endLine": 395,
+        "endCharacter": 65
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"200\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 397,
+        "startCharacter": 23,
+        "endLine": 397,
+        "endCharacter": 25
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"16\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 398,
+        "startCharacter": 22,
+        "endLine": 398,
+        "endCharacter": 26
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"1920\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 399,
+        "startCharacter": 32,
+        "endLine": 399,
+        "endCharacter": 33
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"3\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 400,
+        "startCharacter": 22,
+        "endLine": 400,
+        "endCharacter": 25
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"244\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 401,
+        "startCharacter": 68,
+        "endLine": 401,
+        "endCharacter": 69
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"6\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 402,
+        "startCharacter": 40,
+        "endLine": 402,
+        "endCharacter": 44
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"3600\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 404,
+        "startCharacter": 29,
+        "endLine": 404,
+        "endCharacter": 31
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"44\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 405,
+        "startCharacter": 42,
+        "endLine": 405,
+        "endCharacter": 43
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"7\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 405,
+        "startCharacter": 45,
+        "endLine": 405,
+        "endCharacter": 46
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"3\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 405,
+        "startCharacter": 48,
+        "endLine": 405,
+        "endCharacter": 51
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"200\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 408,
+        "startCharacter": 48,
+        "endLine": 408,
+        "endCharacter": 49
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"8\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 408,
+        "startCharacter": 51,
+        "endLine": 408,
+        "endCharacter": 52
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"2\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 411,
+        "startCharacter": 28,
+        "endLine": 411,
+        "endCharacter": 30
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"14\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 412,
+        "startCharacter": 29,
+        "endLine": 412,
+        "endCharacter": 33
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"1680\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 414,
+        "startCharacter": 33,
+        "endLine": 414,
+        "endCharacter": 34
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"2\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 415,
+        "startCharacter": 34,
+        "endLine": 415,
+        "endCharacter": 37
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"240\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 421,
+        "startCharacter": 50,
+        "endLine": 421,
+        "endCharacter": 51
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"3\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 421,
+        "startCharacter": 53,
+        "endLine": 421,
+        "endCharacter": 59
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"0.3333\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 423,
+        "startCharacter": 43,
+        "endLine": 423,
+        "endCharacter": 44
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"2\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 423,
+        "startCharacter": 46,
+        "endLine": 423,
+        "endCharacter": 47
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"3\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 425,
+        "startCharacter": 46,
+        "endLine": 425,
+        "endCharacter": 47
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"3\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 427,
+        "startCharacter": 49,
+        "endLine": 427,
+        "endCharacter": 50
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"4\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 427,
+        "startCharacter": 52,
+        "endLine": 427,
+        "endCharacter": 53
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"2\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 436,
+        "startCharacter": 50,
+        "endLine": 436,
+        "endCharacter": 51
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"3\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 436,
+        "startCharacter": 53,
+        "endLine": 436,
+        "endCharacter": 59
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"0.3333\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 438,
+        "startCharacter": 43,
+        "endLine": 438,
+        "endCharacter": 44
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"2\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 438,
+        "startCharacter": 46,
+        "endLine": 438,
+        "endCharacter": 47
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"3\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 438,
+        "startCharacter": 49,
+        "endLine": 438,
+        "endCharacter": 55
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"0.3333\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 440,
+        "startCharacter": 47,
+        "endLine": 440,
+        "endCharacter": 48
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"3\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 440,
+        "startCharacter": 50,
+        "endLine": 440,
+        "endCharacter": 51
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"3\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 440,
+        "startCharacter": 53,
+        "endLine": 440,
+        "endCharacter": 59
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"0.3333\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 443,
+        "startCharacter": 52,
+        "endLine": 443,
+        "endCharacter": 53
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"3\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 443,
+        "startCharacter": 74,
+        "endLine": 443,
+        "endCharacter": 80
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"0.3333\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 447,
+        "startCharacter": 34,
+        "endLine": 447,
+        "endCharacter": 38
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"0.34\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 448,
+        "startCharacter": 33,
+        "endLine": 448,
+        "endCharacter": 37
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"0.08\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 480,
+        "startCharacter": 53,
+        "endLine": 480,
+        "endCharacter": 54
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"3\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 480,
+        "startCharacter": 56,
+        "endLine": 480,
+        "endCharacter": 62
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"0.3333\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 503,
+        "startCharacter": 23,
+        "endLine": 503,
+        "endCharacter": 24
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"3\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 506,
+        "startCharacter": 25,
+        "endLine": 506,
+        "endCharacter": 28
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"171\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 508,
+        "startCharacter": 28,
+        "endLine": 508,
+        "endCharacter": 31
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"150\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 509,
+        "startCharacter": 31,
+        "endLine": 509,
+        "endCharacter": 33
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"80\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 510,
+        "startCharacter": 45,
+        "endLine": 510,
+        "endCharacter": 46
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"2\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 510,
+        "startCharacter": 48,
+        "endLine": 510,
+        "endCharacter": 50
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"60\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 512,
+        "startCharacter": 36,
+        "endLine": 512,
+        "endCharacter": 38
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"90\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 513,
+        "startCharacter": 46,
+        "endLine": 513,
+        "endCharacter": 47
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"3\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 513,
+        "startCharacter": 49,
+        "endLine": 513,
+        "endCharacter": 51
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"30\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 518,
+        "startCharacter": 39,
+        "endLine": 518,
+        "endCharacter": 41
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"50\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 524,
+        "startCharacter": 50,
+        "endLine": 524,
+        "endCharacter": 52
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"10\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 524,
+        "startCharacter": 54,
+        "endLine": 524,
+        "endCharacter": 57
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"100\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 526,
+        "startCharacter": 45,
+        "endLine": 526,
+        "endCharacter": 46
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"2\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 526,
+        "startCharacter": 48,
+        "endLine": 526,
+        "endCharacter": 52
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"1220\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 529,
+        "startCharacter": 33,
+        "endLine": 529,
+        "endCharacter": 36
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"220\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 531,
+        "startCharacter": 53,
+        "endLine": 531,
+        "endCharacter": 54
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"3\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 533,
+        "startCharacter": 30,
+        "endLine": 533,
+        "endCharacter": 33
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"220\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 534,
+        "startCharacter": 43,
+        "endLine": 534,
+        "endCharacter": 44
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"4\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 534,
+        "startCharacter": 46,
+        "endLine": 534,
+        "endCharacter": 47
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"4\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 534,
+        "startCharacter": 49,
+        "endLine": 534,
+        "endCharacter": 52
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"250\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 536,
+        "startCharacter": 46,
+        "endLine": 536,
+        "endCharacter": 47
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"5\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 536,
+        "startCharacter": 49,
+        "endLine": 536,
+        "endCharacter": 50
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"2\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 536,
+        "startCharacter": 52,
+        "endLine": 536,
+        "endCharacter": 55
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"250\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 539,
+        "startCharacter": 32,
+        "endLine": 539,
+        "endCharacter": 35
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"110\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 540,
+        "startCharacter": 49,
+        "endLine": 540,
+        "endCharacter": 50
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"6\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 540,
+        "startCharacter": 52,
+        "endLine": 540,
+        "endCharacter": 53
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"2\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 540,
+        "startCharacter": 55,
+        "endLine": 540,
+        "endCharacter": 58
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"250\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 543,
+        "startCharacter": 33,
+        "endLine": 543,
+        "endCharacter": 36
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"110\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 549,
+        "startCharacter": 48,
+        "endLine": 549,
+        "endCharacter": 51
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"244\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 551,
+        "startCharacter": 53,
+        "endLine": 551,
+        "endCharacter": 54
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"2\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 553,
+        "startCharacter": 44,
+        "endLine": 553,
+        "endCharacter": 45
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"3\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 553,
+        "startCharacter": 47,
+        "endLine": 553,
+        "endCharacter": 50
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"244\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 556,
+        "startCharacter": 34,
+        "endLine": 556,
+        "endCharacter": 36
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"44\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 559,
+        "startCharacter": 42,
+        "endLine": 559,
+        "endCharacter": 43
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"4\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 559,
+        "startCharacter": 45,
+        "endLine": 559,
+        "endCharacter": 48
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"100\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 569,
+        "startCharacter": 53,
+        "endLine": 569,
+        "endCharacter": 56
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"100\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 571,
+        "startCharacter": 43,
+        "endLine": 571,
+        "endCharacter": 44
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"2\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 571,
+        "startCharacter": 49,
+        "endLine": 571,
+        "endCharacter": 52
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"200\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 573,
+        "startCharacter": 47,
+        "endLine": 573,
+        "endCharacter": 48
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"3\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 573,
+        "startCharacter": 53,
+        "endLine": 573,
+        "endCharacter": 56
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"200\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 575,
+        "startCharacter": 47,
+        "endLine": 575,
+        "endCharacter": 49
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"30\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 579,
+        "startCharacter": 27,
+        "endLine": 579,
+        "endCharacter": 29
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"25\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 580,
+        "startCharacter": 31,
+        "endLine": 580,
+        "endCharacter": 32
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"8\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 581,
+        "startCharacter": 32,
+        "endLine": 581,
+        "endCharacter": 34
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"17\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 584,
+        "startCharacter": 30,
+        "endLine": 584,
+        "endCharacter": 32
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"25\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 598,
+        "startCharacter": 70,
+        "endLine": 598,
+        "endCharacter": 74
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"1220\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 599,
+        "startCharacter": 68,
+        "endLine": 599,
+        "endCharacter": 71
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"220\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 601,
+        "startCharacter": 70,
+        "endLine": 601,
+        "endCharacter": 73
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"244\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 602,
+        "startCharacter": 68,
+        "endLine": 602,
+        "endCharacter": 70
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"44\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 604,
+        "startCharacter": 78,
+        "endLine": 604,
+        "endCharacter": 82
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"1220\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 605,
+        "startCharacter": 77,
+        "endLine": 605,
+        "endCharacter": 80
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"976\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 647,
+        "startCharacter": 73,
+        "endLine": 647,
+        "endCharacter": 77
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"1920\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 650,
+        "startCharacter": 71,
+        "endLine": 650,
+        "endCharacter": 74
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"280\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 676,
+        "startCharacter": 60,
+        "endLine": 676,
+        "endCharacter": 63
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"160\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 688,
+        "startCharacter": 83,
+        "endLine": 688,
+        "endCharacter": 86
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"160\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 747,
+        "startCharacter": 54,
+        "endLine": 747,
+        "endCharacter": 56
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"20\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 747,
+        "startCharacter": 58,
+        "endLine": 747,
+        "endCharacter": 61
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"100\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 750,
+        "startCharacter": 54,
+        "endLine": 750,
+        "endCharacter": 55
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"2\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 750,
+        "startCharacter": 57,
+        "endLine": 750,
+        "endCharacter": 59
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"21\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 750,
+        "startCharacter": 61,
+        "endLine": 750,
+        "endCharacter": 64
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"200\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 752,
+        "startCharacter": 52,
+        "endLine": 752,
+        "endCharacter": 53
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"2\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 752,
+        "startCharacter": 55,
+        "endLine": 752,
+        "endCharacter": 57
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"19\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 752,
+        "startCharacter": 59,
+        "endLine": 752,
+        "endCharacter": 62
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"200\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 754,
+        "startCharacter": 52,
+        "endLine": 754,
+        "endCharacter": 53
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"3\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 754,
+        "startCharacter": 58,
+        "endLine": 754,
+        "endCharacter": 61
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"200\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 756,
+        "startCharacter": 56,
+        "endLine": 756,
+        "endCharacter": 57
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"4\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 756,
+        "startCharacter": 59,
+        "endLine": 756,
+        "endCharacter": 60
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"2\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 756,
+        "startCharacter": 62,
+        "endLine": 756,
+        "endCharacter": 65
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"200\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 758,
+        "startCharacter": 51,
+        "endLine": 758,
+        "endCharacter": 52
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"2\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 758,
+        "startCharacter": 54,
+        "endLine": 758,
+        "endCharacter": 56
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"20\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 758,
+        "startCharacter": 58,
+        "endLine": 758,
+        "endCharacter": 61
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"200\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 760,
+        "startCharacter": 57,
+        "endLine": 760,
+        "endCharacter": 58
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"3\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 763,
+        "startCharacter": 54,
+        "endLine": 763,
+        "endCharacter": 55
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"2\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 763,
+        "startCharacter": 60,
+        "endLine": 763,
+        "endCharacter": 63
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"200\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 767,
+        "startCharacter": 51,
+        "endLine": 767,
+        "endCharacter": 52
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"2\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 767,
+        "startCharacter": 57,
+        "endLine": 767,
+        "endCharacter": 60
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"200\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 771,
+        "startCharacter": 54,
+        "endLine": 771,
+        "endCharacter": 55
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"2\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 771,
+        "startCharacter": 60,
+        "endLine": 771,
+        "endCharacter": 63
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"200\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 774,
+        "startCharacter": 57,
+        "endLine": 774,
+        "endCharacter": 58
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"2\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 774,
+        "startCharacter": 63,
+        "endLine": 774,
+        "endCharacter": 66
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"100\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 777,
+        "startCharacter": 52,
+        "endLine": 777,
+        "endCharacter": 53
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"2\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 780,
+        "startCharacter": 52,
+        "endLine": 780,
+        "endCharacter": 53
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"2\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 780,
+        "startCharacter": 55,
+        "endLine": 780,
+        "endCharacter": 62
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"1000000\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 785,
+        "startCharacter": 62,
+        "endLine": 785,
+        "endCharacter": 63
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"2\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 787,
+        "startCharacter": 61,
+        "endLine": 787,
+        "endCharacter": 62
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"3\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 787,
+        "startCharacter": 67,
+        "endLine": 787,
+        "endCharacter": 70
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"100\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 789,
+        "startCharacter": 68,
+        "endLine": 789,
+        "endCharacter": 69
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"4\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 792,
+        "startCharacter": 51,
+        "endLine": 792,
+        "endCharacter": 52
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"2\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 792,
+        "startCharacter": 54,
+        "endLine": 792,
+        "endCharacter": 55
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"8\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 792,
+        "startCharacter": 57,
+        "endLine": 792,
+        "endCharacter": 60
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"200\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 794,
+        "startCharacter": 58,
+        "endLine": 794,
+        "endCharacter": 59
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"3\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 794,
+        "startCharacter": 61,
+        "endLine": 794,
+        "endCharacter": 62
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"5\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 794,
+        "startCharacter": 64,
+        "endLine": 794,
+        "endCharacter": 67
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"200\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 797,
+        "startCharacter": 60,
+        "endLine": 797,
+        "endCharacter": 61
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"4\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 797,
+        "startCharacter": 63,
+        "endLine": 797,
+        "endCharacter": 64
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"6\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 797,
+        "startCharacter": 66,
+        "endLine": 797,
+        "endCharacter": 69
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"200\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 799,
+        "startCharacter": 60,
+        "endLine": 799,
+        "endCharacter": 61
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"4\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 799,
+        "startCharacter": 66,
+        "endLine": 799,
+        "endCharacter": 69
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"200\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 1019,
+        "startCharacter": 15,
+        "endLine": 1019,
+        "endCharacter": 23
+      },
+      "severity": "Information",
+      "code": "NestedFunctionInParameters",
+      "source": "bsl-language-server",
+      "message": "Уберите инициализацию параметров метода \"Добавить\" вложенными методами"
+    },
+    {
+      "range": {
+        "startLine": 0,
+        "startCharacter": 6,
+        "endLine": 0,
+        "endCharacter": 16
+      },
+      "severity": "Information",
+      "code": "MissingVariablesDescription",
+      "source": "bsl-language-server",
+      "message": "Добавьте описание переменной"
+    },
+    {
+      "range": {
+        "startLine": 113,
+        "startCharacter": 36,
+        "endLine": 113,
+        "endCharacter": 64
+      },
+      "severity": "Warning",
+      "code": "NestedTernaryOperator",
+      "source": "bsl-language-server",
+      "message": "Не рекомендуется использовать вложенный тернарный оператор"
+    },
+    {
+      "range": {
+        "startLine": 607,
+        "startCharacter": 12,
+        "endLine": 607,
+        "endCharacter": 21
+      },
+      "severity": "Warning",
+      "code": "IfElseIfEndsWithElse",
+      "source": "bsl-language-server",
+      "message": "Синтаксическая конструкция вида \"Если...Тогда...ИначеЕсли...\" должна содержать ветвь \"Иначе\"."
+    },
+    {
+      "range": {
+        "startLine": 631,
+        "startCharacter": 16,
+        "endLine": 631,
+        "endCharacter": 25
+      },
+      "severity": "Warning",
+      "code": "IfElseIfEndsWithElse",
+      "source": "bsl-language-server",
+      "message": "Синтаксическая конструкция вида \"Если...Тогда...ИначеЕсли...\" должна содержать ветвь \"Иначе\"."
+    },
+    {
+      "range": {
+        "startLine": 652,
+        "startCharacter": 12,
+        "endLine": 652,
+        "endCharacter": 21
+      },
+      "severity": "Warning",
+      "code": "IfElseIfEndsWithElse",
+      "source": "bsl-language-server",
+      "message": "Синтаксическая конструкция вида \"Если...Тогда...ИначеЕсли...\" должна содержать ветвь \"Иначе\"."
+    },
+    {
+      "range": {
+        "startLine": 750,
+        "startCharacter": 32,
+        "endLine": 750,
+        "endCharacter": 49
+      },
+      "severity": "Information",
+      "code": "DuplicateStringLiteral",
+      "source": "bsl-language-server",
+      "message": "Необходимо избавиться от многократного использования строкового литерала \"ЗаказПокупателя\""
+    },
+    {
+      "range": {
+        "startLine": 766,
+        "startCharacter": 27,
+        "endLine": 766,
+        "endCharacter": 44
+      },
+      "severity": "Information",
+      "code": "DuplicateStringLiteral",
+      "source": "bsl-language-server",
+      "message": "Необходимо избавиться от многократного использования строкового литерала \"ЗависимаяОтмена\""
+    },
+    {
+      "range": {
+        "startLine": 747,
+        "startCharacter": 26,
+        "endLine": 747,
+        "endCharacter": 46
+      },
+      "severity": "Information",
+      "code": "DuplicateStringLiteral",
+      "source": "bsl-language-server",
+      "message": "Необходимо избавиться от многократного использования строкового литерала \"ПоступлениеТоваров\""
+    },
+    {
+      "range": {
+        "startLine": 741,
+        "startCharacter": 10,
+        "endLine": 741,
+        "endCharacter": 24
+      },
+      "severity": "Warning",
+      "code": "MissingParameterDescription",
+      "source": "bsl-language-server",
+      "message": "Необходимо добавить описание всех параметров метода"
+    },
+    {
+      "range": {
+        "startLine": 614,
+        "startCharacter": 69,
+        "endLine": 614,
+        "endCharacter": 94
+      },
+      "severity": "Hint",
+      "code": "Typo",
+      "source": "bsl-language-server",
+      "message": "Возможная опечатка в \"сальдонаконец\""
+    },
+    {
+      "range": {
+        "startLine": 237,
+        "startCharacter": 10,
+        "endLine": 237,
+        "endCharacter": 29
+      },
+      "severity": "Hint",
+      "code": "Typo",
+      "source": "bsl-language-server",
+      "message": "Возможная опечатка в \"Атомарности\""
+    },
+    {
+      "range": {
+        "startLine": 44,
+        "startCharacter": 10,
+        "endLine": 44,
+        "endCharacter": 94
+      },
+      "severity": "Hint",
+      "code": "Typo",
+      "source": "bsl-language-server",
+      "message": "Возможная опечатка в \"Перепроведение\""
+    },
+    {
+      "range": {
+        "startLine": 836,
+        "startCharacter": 29,
+        "endLine": 836,
+        "endCharacter": 55
+      },
+      "severity": "Hint",
+      "code": "Typo",
+      "source": "bsl-language-server",
+      "message": "Возможная опечатка в \"Перепроведение\""
+    },
+    {
+      "range": {
+        "startLine": 309,
+        "startCharacter": 102,
+        "endLine": 309,
+        "endCharacter": 116
+      },
+      "severity": "Hint",
+      "code": "Typo",
+      "source": "bsl-language-server",
+      "message": "Возможная опечатка в \"Неопределено\""
+    }
+  ]
+}

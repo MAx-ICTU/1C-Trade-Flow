@@ -1,0 +1,24 @@
+{
+  "freshRun": {
+    "infrastructure": "Race COM arguments nested by PowerShell5.1; wrapper fixed, repeat pending",
+    "directory": "build/tests/acceptance-06-a",
+    "complete": false,
+    "suiteChecks": 173,
+    "suiteFailed": 0
+  },
+  "publication": "GitHub target API404; connector lacks repository/Release creation",
+  "roleProbe": "Confirmed permissions failure in BeforeWrite for saved draft; narrow privileged preparation fix in progress",
+  "scenario03Demo": {
+    "cost": 1920,
+    "failed": 0,
+    "debt": 244,
+    "quantity": 16,
+    "profit": 320,
+    "passed": 9
+  },
+  "date": "2026-12-06",
+  "platform": "8.3.27.2342",
+  "metadata": "63 core objects including a shared seller-invoice numerator; 13 predefined characteristic types, 28 accounts, existing UUID retained",
+  "nativeBuild": "PASS",
+  "project": "TradeFlow"
+}

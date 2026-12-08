@@ -51,6 +51,7 @@
   "basedOn": [
     "Document.РеализацияТоваров"
   ],
+  "numerator": "DocumentNumerator.СчетаФактурыПродаж",
   "postInPrivilegedMode": true,
   "unpostInPrivilegedMode": true
 }

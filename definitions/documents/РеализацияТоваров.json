@@ -51,6 +51,7 @@
   "basedOn": [
     "Document.ЗаказПокупателя"
   ],
+  "numerator": "",
   "postInPrivilegedMode": true,
   "unpostInPrivilegedMode": true
 }

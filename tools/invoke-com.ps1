@@ -3,12 +3,14 @@
     [string]$ProcessorPath,
     [string]$Method = 'ВыполнитьТесты',
     [string]$ArgumentsJson = '[]',
+    [string]$ArgumentsFile,
     [string]$UserName,
     [string]$OutputFile,
     [int]$TimeoutSeconds = 180,
     [switch]$Worker
 )
 $ErrorActionPreference='Stop'
+if($ArgumentsFile){$ArgumentsJson=Get-Content -LiteralPath $ArgumentsFile -Raw -Encoding utf8}
 if(-not $Worker -and [Environment]::Is64BitProcess) {
     $workerPowerShell=Join-Path $env:WINDIR 'SysWOW64\WindowsPowerShell\v1.0\powershell.exe'
     $workDir=Join-Path ([IO.Path]::GetTempPath()) ('trade-com-'+[guid]::NewGuid().ToString('N'))
@@ -29,10 +31,11 @@ exit $LASTEXITCODE
     try {
         $stdout=Join-Path $workDir 'stdout.txt';$stderr=Join-Path $workDir 'stderr.txt'
         $process=Start-Process -FilePath $workerPowerShell -ArgumentList @('-NoProfile','-NonInteractive','-ExecutionPolicy','Bypass','-File',('"'+$bootstrap+'"'),'-Script',('"'+$PSCommandPath+'"'),'-ParametersFile',('"'+$paramsFile+'"')) -WindowStyle Hidden -PassThru -RedirectStandardOutput $stdout -RedirectStandardError $stderr
+        [void]$process.Handle
         if(-not $process.WaitForExit($TimeoutSeconds*1000)){Stop-Process -Id $process.Id;throw 'COM operation timed out; result is not accepted.'}
-        $process.Refresh()
+        $workerExitCode=$process.ExitCode
         if(Test-Path -LiteralPath $stdout){Get-Content -LiteralPath $stdout -Encoding utf8}
-        if($process.ExitCode -ne 0){if(Test-Path -LiteralPath $stderr){Get-Content -LiteralPath $stderr -Encoding utf8 | Write-Error -ErrorAction Continue};exit $process.ExitCode}
+        if($null -eq $workerExitCode -or $workerExitCode -ne 0){if(Test-Path -LiteralPath $stderr){Write-Error (Get-Content -LiteralPath $stderr -Raw -Encoding utf8) -ErrorAction Continue};exit 1}
         exit 0
     } finally {
         # This directory was created above with a unique, fixed name in the system temp directory.
@@ -49,7 +52,10 @@ try {
     if($UserName){$connection+='Usr="'+$UserName.Replace('"','""')+'";'}
     if($env:TRADE_FLOW_PASSWORD){$connection+='Pwd="'+$env:TRADE_FLOW_PASSWORD.Replace('"','""')+'";'}
     $processorFull=if($ProcessorPath){(Resolve-Path -LiteralPath $ProcessorPath).Path}else{''}
-    $values=@(ConvertFrom-Json -InputObject $ArgumentsJson)
+    # Windows PowerShell 5.1 emits a JSON array as one pipeline object. Wrapping
+    # the conversion in @() nests it and silently turns two COM arguments into one.
+    [string[]]$values=ConvertFrom-Json -InputObject $ArgumentsJson
+    if($null -eq $values){$values=@()}
     $result=[TradeFlowComRunner]::Run($connection,$processorFull,$Method,[string[]]$values)
     if($OutputFile){[IO.File]::WriteAllText([IO.Path]::GetFullPath($OutputFile),$result,(New-Object Text.UTF8Encoding($false)))}
     Write-Output $result

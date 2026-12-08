@@ -62,16 +62,31 @@ docrights={'ОператорПродаж':['ЗаказПокупателя','О�
            'Бухгалтер':[o['name'] for o in objects if o['type']=='Document'],'Просмотр':[]}
 baseconfig='Configuration: ThinClient, ThickClient, ExternalConnection, Output, SaveUserData, MainWindowModeNormal'
 readable=['Catalog','Document','InformationRegister','AccumulationRegister','AccountingRegister','ChartOfAccounts','ChartOfCharacteristicTypes','Report','DataProcessor']
+operational_catalogs={'Организации','Склады','ЕдиницыИзмерения','Номенклатура','Контрагенты','Договоры'}
+operational_registers={'ТоварыНаСкладах','Резервы','ИсполнениеЗаказов'}
+internal_registers={'СтавкиНалогов','ЖурналОпераций','ЗависимостиДокументов','ЗакрытыеПериоды','ДемоКлючи'}
+def visible_to(role,kind,name):
+    if role not in ['ОператорПродаж','Кладовщик']:return True
+    if kind=='Catalog':return name in operational_catalogs
+    if kind=='Document':return name in docrights[role]
+    if kind=='InformationRegister':return name in internal_registers
+    if kind=='AccumulationRegister':
+        return name in operational_registers or (role=='ОператорПродаж' and name in {'Продажи','Возвраты','Расчеты','РаспределениеОплат'})
+    if kind=='Report':return name in ({'ОстаткиТоваров','РезервыИЗаказы','АнализПродаж','Взаиморасчеты'} if role=='ОператорПродаж' else {'ОстаткиТоваров','РезервыИЗаказы'})
+    return kind=='DataProcessor'
+catalog_writes={'ОператорПродаж':{'Номенклатура','Контрагенты','Договоры'},'Кладовщик':{'Номенклатура','Склады','ЕдиницыИзмерения'}}
 for role in ['ПолныеПрава','ОператорПродаж','Кладовщик','Бухгалтер','Просмотр']:
     rights=[baseconfig if role!='ПолныеПрава' else baseconfig+', Administration, DataAdministration, ActiveUsers, EventLog, InteractiveOpenExtDataProcessors']
     for obj in objects:
         kind,name=obj['type'],obj['name']
         if kind not in readable:continue
+        if not visible_to(role,kind,name):continue
         edit=role=='ПолныеПрава' and kind not in ['Report','DataProcessor']
         if kind=='Document' and name in docrights.get(role,[]):edit=True
-        if kind=='Catalog' and role in ['Бухгалтер','ОператорПродаж','Кладовщик']:edit=True
+        if kind=='Catalog' and (role=='Бухгалтер' or name in catalog_writes.get(role,set())):edit=True
         if kind=='InformationRegister' and name=='СтавкиНалогов' and role=='Бухгалтер':edit=True
         rights.append(kind+'.'+name+(': @edit' if edit else ': @view'))
-    rights+=['Subsystem.'+n+': @view' for n in subsystems]
+    allowed_subsystems={'ОператорПродаж':{'Продажи','Склад','Настройки'},'Кладовщик':{'Склад','Настройки'}}
+    rights+=['Subsystem.'+n+': @view' for n in subsystems if role not in allowed_subsystems or n in allowed_subsystems[role]]
     write('roles',role,dict(name=role,setForAttributesByDefault=True,objects=rights))
 print(f'Prepared {len(forms)} forms, {len(subsystems)} subsystems, 5 roles')

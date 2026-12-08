@@ -44,9 +44,12 @@ for name, values in {
     'ВидыНачальныхОстатков': ['Товары', 'ДолгПокупателя', 'ДолгПоставщику', 'Деньги', 'Баланс']}.items():
     add('Enum', name, values=values)
 
-add('ChartOfCharacteristicTypes', 'ВидыСубконто', valueType='CatalogRef.Номенклатура + CatalogRef.Склады + CatalogRef.Контрагенты + CatalogRef.Договоры + ' + ref,
+add('ChartOfCharacteristicTypes', 'ВидыСубконто', valueType='CatalogRef.Номенклатура + CatalogRef.Склады + CatalogRef.Контрагенты + CatalogRef.Договоры + CatalogRef.БанковскиеСчета + String(30) + ' + anydoc,
     predefined=['Номенклатура: CatalogRef.Номенклатура', 'Склады: CatalogRef.Склады', 'Контрагенты: CatalogRef.Контрагенты',
-                'Договоры: CatalogRef.Договоры', 'ДокументыРасчетов: ' + ref])
+                'Договоры: CatalogRef.Договоры', 'ДокументыРасчетов: ' + anydoc,
+                'БанковскиеСчета: CatalogRef.БанковскиеСчета', 'ДокументыПоступления: DocumentRef.ПоступлениеТоваров',
+                'ДокументыВозврата: DocumentRef.ВозвратПокупателя', 'СчетаФактуры: ' + anydoc,
+                'НалоговыеСобытия: String(30)', 'Бюджеты: String(30)', 'ВидыПродаж: String(30)', 'ВидыРезультата: String(30)'])
 accounts = [('000','Вспомогательный','ActivePassive'),('41.01','Товары','Active'),('19.03','ВходнойНДС','Active'),
             ('19.09','НДСВозвратов','Active'),('51','РасчетныйСчет','Active'),('60.01','РасчетыСПоставщиками','ActivePassive'),
             ('60.02','АвансыПоставщикам','Active'),('62.01','РасчетыСПокупателями','ActivePassive'),('62.02','АвансыПокупателей','Passive'),
@@ -59,7 +62,28 @@ for code, name, kind in accounts:
     item = dict(name=name, code=code, description=name, accountType=kind)
     if code == '41.01': item.update(flags=['Количественный'], subconto=['Номенклатура', 'Склады'])
     elif code.startswith(('60.', '62.')) or code == '76.АВ': item['subconto'] = ['Контрагенты', 'Договоры', 'ДокументыРасчетов']
+    elif code == '51': item['subconto'] = ['БанковскиеСчета']
+    elif code == '19.03': item['subconto'] = ['Контрагенты', 'ДокументыПоступления', 'СчетаФактуры | Turnover']
+    elif code == '19.09': item['subconto'] = ['Контрагенты', 'ДокументыВозврата', 'СчетаФактуры | Turnover']
+    elif code == '68.02': item['subconto'] = ['НалоговыеСобытия']
+    elif code.startswith('68.04.'): item['subconto'] = ['Бюджеты']
+    elif code.startswith('90.'): item['subconto'] = ['ВидыПродаж']
+    elif code == '99': item['subconto'] = ['ВидыРезультата']
     predefined.append(item)
+bycode = {item['code']: item for item in predefined}
+grouped = set()
+parents = []
+for code, name, children in [
+    ('19','НДСПоприобретеннымЦенностям',['19.03','19.09']),
+    ('41','ТоварыСводно',['41.01']),('60','ПоставщикиСводно',['60.01','60.02']),
+    ('62','ПокупателиСводно',['62.01','62.02']),('76','ПрочиеРасчеты',['76.АВ']),
+    ('90','ПродажиСводно',['90.01','90.02','90.03','90.09'])]:
+    parents.append(dict(name=name,code=code,description=name,accountType='ActivePassive',childItems=[bycode[c] for c in children]))
+    grouped.update(children)
+bycode['68.04']['childItems']=[bycode['68.04.1'],bycode['68.04.2']]
+parents.append(dict(name='НалогиСводно',code='68',description='Налоги и сборы',accountType='ActivePassive',childItems=[bycode['68.02'],bycode['68.04']]))
+grouped.update(['68.02','68.04','68.04.1','68.04.2'])
+predefined=[item for item in predefined if item['code'] not in grouped]+parents
 add('ChartOfAccounts', 'Хозрасчетный', codeLength=8, descriptionLength=100, extDimensionTypes='ChartOfCharacteristicTypes.ВидыСубконто',
     maxExtDimensionCount=3, accountingFlags=['Количественный'], predefined=predefined)
 add('AccountingRegister', 'Хозрасчетный', chartOfAccounts='ChartOfAccounts.Хозрасчетный', correspondence=True,
@@ -109,6 +133,8 @@ goodscols = ['ИдентификаторСтроки: String(36)', 'Номенк
              'СуммаБезНДС: Number(18,2)', 'НДС: Number(18,2)', 'СуммаСНДС: Number(18,2)', 'Себестоимость: Number(18,2)',
              'СтрокаОснования: String(36)']
 records = ['AccumulationRegister.' + n for n in registers] + ['AccountingRegister.Хозрасчетный']
+seller_invoices = {'СчетФактураВыданный','СчетФактураАвансовый','СчетФактураКорректировочный'}
+add('DocumentNumerator','СчетаФактурыПродаж',numberType='String',numberLength=11,numberPeriodicity='Year',checkUnique=True)
 for name in docnames:
     sections = {}
     if name not in ['ПоступлениеДенег', 'СписаниеДенег', 'ЗакрытиеПериода']:
@@ -123,6 +149,7 @@ for name in docnames:
              'СчетФактураПолученный':['Document.ПоступлениеТоваров'], 'СчетФактураАвансовый':['Document.ПоступлениеДенег'],
              'СчетФактураКорректировочный':['Document.ВозвратПокупателя'], 'ПоступлениеДенег':['Document.РеализацияТоваров']}
     add('Document', name, attributes=common, tabularSections=sections, registerRecords=records, basedOn=based.get(name, []),
+        numerator='DocumentNumerator.СчетаФактурыПродаж' if name in seller_invoices else '',
         postInPrivilegedMode=True, unpostInPrivilegedMode=True)
 
 for name in ['ТорговыеРасчеты','ТорговыеОперации','ЗащитаЗаписи','БухгалтерскийУчет','НалоговыйУчетТорговли','ПечатьТорговыхДокументов','ЗаполнениеДемо']:

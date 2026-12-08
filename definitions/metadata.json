@@ -141,13 +141,21 @@
   {
     "type": "ChartOfCharacteristicTypes",
     "name": "ВидыСубконто",
-    "valueType": "CatalogRef.Номенклатура + CatalogRef.Склады + CatalogRef.Контрагенты + CatalogRef.Договоры + DefinedType.УчетныйДокумент",
+    "valueType": "CatalogRef.Номенклатура + CatalogRef.Склады + CatalogRef.Контрагенты + CatalogRef.Договоры + CatalogRef.БанковскиеСчета + String(30) + DocumentRef.ВводНачальныхОстатков + DocumentRef.ПоступлениеТоваров + DocumentRef.ЗаказПокупателя + DocumentRef.ОтменаРезерва + DocumentRef.ПеремещениеТоваров + DocumentRef.РеализацияТоваров + DocumentRef.ВозвратПокупателя + DocumentRef.ПоступлениеДенег + DocumentRef.СписаниеДенег + DocumentRef.СчетФактураПолученный + DocumentRef.СчетФактураВыданный + DocumentRef.СчетФактураАвансовый + DocumentRef.СчетФактураКорректировочный + DocumentRef.ЗакрытиеПериода",
     "predefined": [
       "Номенклатура: CatalogRef.Номенклатура",
       "Склады: CatalogRef.Склады",
       "Контрагенты: CatalogRef.Контрагенты",
       "Договоры: CatalogRef.Договоры",
-      "ДокументыРасчетов: DefinedType.УчетныйДокумент"
+      "ДокументыРасчетов: DocumentRef.ВводНачальныхОстатков + DocumentRef.ПоступлениеТоваров + DocumentRef.ЗаказПокупателя + DocumentRef.ОтменаРезерва + DocumentRef.ПеремещениеТоваров + DocumentRef.РеализацияТоваров + DocumentRef.ВозвратПокупателя + DocumentRef.ПоступлениеДенег + DocumentRef.СписаниеДенег + DocumentRef.СчетФактураПолученный + DocumentRef.СчетФактураВыданный + DocumentRef.СчетФактураАвансовый + DocumentRef.СчетФактураКорректировочный + DocumentRef.ЗакрытиеПериода",
+      "БанковскиеСчета: CatalogRef.БанковскиеСчета",
+      "ДокументыПоступления: DocumentRef.ПоступлениеТоваров",
+      "ДокументыВозврата: DocumentRef.ВозвратПокупателя",
+      "СчетаФактуры: DocumentRef.ВводНачальныхОстатков + DocumentRef.ПоступлениеТоваров + DocumentRef.ЗаказПокупателя + DocumentRef.ОтменаРезерва + DocumentRef.ПеремещениеТоваров + DocumentRef.РеализацияТоваров + DocumentRef.ВозвратПокупателя + DocumentRef.ПоступлениеДенег + DocumentRef.СписаниеДенег + DocumentRef.СчетФактураПолученный + DocumentRef.СчетФактураВыданный + DocumentRef.СчетФактураАвансовый + DocumentRef.СчетФактураКорректировочный + DocumentRef.ЗакрытиеПериода",
+      "НалоговыеСобытия: String(30)",
+      "Бюджеты: String(30)",
+      "ВидыПродаж: String(30)",
+      "ВидыРезультата: String(30)"
     ]
   },
   {
@@ -168,144 +176,22 @@
         "accountType": "ActivePassive"
       },
       {
-        "name": "Товары",
-        "code": "41.01",
-        "description": "Товары",
-        "accountType": "Active",
-        "flags": [
-          "Количественный"
-        ],
-        "subconto": [
-          "Номенклатура",
-          "Склады"
-        ]
-      },
-      {
-        "name": "ВходнойНДС",
-        "code": "19.03",
-        "description": "ВходнойНДС",
-        "accountType": "Active"
-      },
-      {
-        "name": "НДСВозвратов",
-        "code": "19.09",
-        "description": "НДСВозвратов",
-        "accountType": "Active"
-      },
-      {
         "name": "РасчетныйСчет",
         "code": "51",
         "description": "РасчетныйСчет",
-        "accountType": "Active"
-      },
-      {
-        "name": "РасчетыСПоставщиками",
-        "code": "60.01",
-        "description": "РасчетыСПоставщиками",
-        "accountType": "ActivePassive",
-        "subconto": [
-          "Контрагенты",
-          "Договоры",
-          "ДокументыРасчетов"
-        ]
-      },
-      {
-        "name": "АвансыПоставщикам",
-        "code": "60.02",
-        "description": "АвансыПоставщикам",
         "accountType": "Active",
         "subconto": [
-          "Контрагенты",
-          "Договоры",
-          "ДокументыРасчетов"
+          "БанковскиеСчета"
         ]
-      },
-      {
-        "name": "РасчетыСПокупателями",
-        "code": "62.01",
-        "description": "РасчетыСПокупателями",
-        "accountType": "ActivePassive",
-        "subconto": [
-          "Контрагенты",
-          "Договоры",
-          "ДокументыРасчетов"
-        ]
-      },
-      {
-        "name": "АвансыПокупателей",
-        "code": "62.02",
-        "description": "АвансыПокупателей",
-        "accountType": "Passive",
-        "subconto": [
-          "Контрагенты",
-          "Договоры",
-          "ДокументыРасчетов"
-        ]
-      },
-      {
-        "name": "РасчетыПоНДС",
-        "code": "68.02",
-        "description": "РасчетыПоНДС",
-        "accountType": "ActivePassive"
-      },
-      {
-        "name": "НалогНаПрибыль",
-        "code": "68.04",
-        "description": "НалогНаПрибыль",
-        "accountType": "ActivePassive"
-      },
-      {
-        "name": "НалогФедеральный",
-        "code": "68.04.1",
-        "description": "НалогФедеральный",
-        "accountType": "ActivePassive"
-      },
-      {
-        "name": "НалогРегиональный",
-        "code": "68.04.2",
-        "description": "НалогРегиональный",
-        "accountType": "ActivePassive"
-      },
-      {
-        "name": "НДСАвансов",
-        "code": "76.АВ",
-        "description": "НДСАвансов",
-        "accountType": "Active",
-        "subconto": [
-          "Контрагенты",
-          "Договоры",
-          "ДокументыРасчетов"
-        ]
-      },
-      {
-        "name": "Выручка",
-        "code": "90.01",
-        "description": "Выручка",
-        "accountType": "Passive"
-      },
-      {
-        "name": "Себестоимость",
-        "code": "90.02",
-        "description": "Себестоимость",
-        "accountType": "Active"
-      },
-      {
-        "name": "НДСПродаж",
-        "code": "90.03",
-        "description": "НДСПродаж",
-        "accountType": "Active"
-      },
-      {
-        "name": "РезультатПродаж",
-        "code": "90.09",
-        "description": "РезультатПродаж",
-        "accountType": "ActivePassive"
       },
       {
         "name": "ПрибылиИУбытки",
         "code": "99",
         "description": "ПрибылиИУбытки",
-        "accountType": "ActivePassive"
+        "accountType": "ActivePassive",
+        "subconto": [
+          "ВидыРезультата"
+        ]
       },
       {
         "name": "УставныйКапитал",
@@ -318,6 +204,223 @@
         "code": "84",
         "description": "НераспределеннаяПрибыль",
         "accountType": "ActivePassive"
+      },
+      {
+        "name": "НДСПоприобретеннымЦенностям",
+        "code": "19",
+        "description": "НДСПоприобретеннымЦенностям",
+        "accountType": "ActivePassive",
+        "childItems": [
+          {
+            "name": "ВходнойНДС",
+            "code": "19.03",
+            "description": "ВходнойНДС",
+            "accountType": "Active",
+            "subconto": [
+              "Контрагенты",
+              "ДокументыПоступления",
+              "СчетаФактуры | Turnover"
+            ]
+          },
+          {
+            "name": "НДСВозвратов",
+            "code": "19.09",
+            "description": "НДСВозвратов",
+            "accountType": "Active",
+            "subconto": [
+              "Контрагенты",
+              "ДокументыВозврата",
+              "СчетаФактуры | Turnover"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "ТоварыСводно",
+        "code": "41",
+        "description": "ТоварыСводно",
+        "accountType": "ActivePassive",
+        "childItems": [
+          {
+            "name": "Товары",
+            "code": "41.01",
+            "description": "Товары",
+            "accountType": "Active",
+            "flags": [
+              "Количественный"
+            ],
+            "subconto": [
+              "Номенклатура",
+              "Склады"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "ПоставщикиСводно",
+        "code": "60",
+        "description": "ПоставщикиСводно",
+        "accountType": "ActivePassive",
+        "childItems": [
+          {
+            "name": "РасчетыСПоставщиками",
+            "code": "60.01",
+            "description": "РасчетыСПоставщиками",
+            "accountType": "ActivePassive",
+            "subconto": [
+              "Контрагенты",
+              "Договоры",
+              "ДокументыРасчетов"
+            ]
+          },
+          {
+            "name": "АвансыПоставщикам",
+            "code": "60.02",
+            "description": "АвансыПоставщикам",
+            "accountType": "Active",
+            "subconto": [
+              "Контрагенты",
+              "Договоры",
+              "ДокументыРасчетов"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "ПокупателиСводно",
+        "code": "62",
+        "description": "ПокупателиСводно",
+        "accountType": "ActivePassive",
+        "childItems": [
+          {
+            "name": "РасчетыСПокупателями",
+            "code": "62.01",
+            "description": "РасчетыСПокупателями",
+            "accountType": "ActivePassive",
+            "subconto": [
+              "Контрагенты",
+              "Договоры",
+              "ДокументыРасчетов"
+            ]
+          },
+          {
+            "name": "АвансыПокупателей",
+            "code": "62.02",
+            "description": "АвансыПокупателей",
+            "accountType": "Passive",
+            "subconto": [
+              "Контрагенты",
+              "Договоры",
+              "ДокументыРасчетов"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "ПрочиеРасчеты",
+        "code": "76",
+        "description": "ПрочиеРасчеты",
+        "accountType": "ActivePassive",
+        "childItems": [
+          {
+            "name": "НДСАвансов",
+            "code": "76.АВ",
+            "description": "НДСАвансов",
+            "accountType": "Active",
+            "subconto": [
+              "Контрагенты",
+              "Договоры",
+              "ДокументыРасчетов"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "ПродажиСводно",
+        "code": "90",
+        "description": "ПродажиСводно",
+        "accountType": "ActivePassive",
+        "childItems": [
+          {
+            "name": "Выручка",
+            "code": "90.01",
+            "description": "Выручка",
+            "accountType": "Passive",
+            "subconto": [
+              "ВидыПродаж"
+            ]
+          },
+          {
+            "name": "Себестоимость",
+            "code": "90.02",
+            "description": "Себестоимость",
+            "accountType": "Active",
+            "subconto": [
+              "ВидыПродаж"
+            ]
+          },
+          {
+            "name": "НДСПродаж",
+            "code": "90.03",
+            "description": "НДСПродаж",
+            "accountType": "Active",
+            "subconto": [
+              "ВидыПродаж"
+            ]
+          },
+          {
+            "name": "РезультатПродаж",
+            "code": "90.09",
+            "description": "РезультатПродаж",
+            "accountType": "ActivePassive",
+            "subconto": [
+              "ВидыПродаж"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "НалогиСводно",
+        "code": "68",
+        "description": "Налоги и сборы",
+        "accountType": "ActivePassive",
+        "childItems": [
+          {
+            "name": "РасчетыПоНДС",
+            "code": "68.02",
+            "description": "РасчетыПоНДС",
+            "accountType": "ActivePassive",
+            "subconto": [
+              "НалоговыеСобытия"
+            ]
+          },
+          {
+            "name": "НалогНаПрибыль",
+            "code": "68.04",
+            "description": "НалогНаПрибыль",
+            "accountType": "ActivePassive",
+            "childItems": [
+              {
+                "name": "НалогФедеральный",
+                "code": "68.04.1",
+                "description": "НалогФедеральный",
+                "accountType": "ActivePassive",
+                "subconto": [
+                  "Бюджеты"
+                ]
+              },
+              {
+                "name": "НалогРегиональный",
+                "code": "68.04.2",
+                "description": "НалогРегиональный",
+                "accountType": "ActivePassive",
+                "subconto": [
+                  "Бюджеты"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ]
   },
@@ -564,6 +667,14 @@
     "periodicity": "Nonperiodical"
   },
   {
+    "type": "DocumentNumerator",
+    "name": "СчетаФактурыПродаж",
+    "numberType": "String",
+    "numberLength": 11,
+    "numberPeriodicity": "Year",
+    "checkUnique": true
+  },
+  {
     "type": "Document",
     "name": "ВводНачальныхОстатков",
     "attributes": [
@@ -622,6 +733,7 @@
       "AccountingRegister.Хозрасчетный"
     ],
     "basedOn": [],
+    "numerator": "",
     "postInPrivilegedMode": true,
     "unpostInPrivilegedMode": true
   },
@@ -676,6 +788,7 @@
       "AccountingRegister.Хозрасчетный"
     ],
     "basedOn": [],
+    "numerator": "",
     "postInPrivilegedMode": true,
     "unpostInPrivilegedMode": true
   },
@@ -730,6 +843,7 @@
       "AccountingRegister.Хозрасчетный"
     ],
     "basedOn": [],
+    "numerator": "",
     "postInPrivilegedMode": true,
     "unpostInPrivilegedMode": true
   },
@@ -786,6 +900,7 @@
     "basedOn": [
       "Document.ЗаказПокупателя"
     ],
+    "numerator": "",
     "postInPrivilegedMode": true,
     "unpostInPrivilegedMode": true
   },
@@ -840,6 +955,7 @@
       "AccountingRegister.Хозрасчетный"
     ],
     "basedOn": [],
+    "numerator": "",
     "postInPrivilegedMode": true,
     "unpostInPrivilegedMode": true
   },
@@ -896,6 +1012,7 @@
     "basedOn": [
       "Document.ЗаказПокупателя"
     ],
+    "numerator": "",
     "postInPrivilegedMode": true,
     "unpostInPrivilegedMode": true
   },
@@ -952,6 +1069,7 @@
     "basedOn": [
       "Document.РеализацияТоваров"
     ],
+    "numerator": "",
     "postInPrivilegedMode": true,
     "unpostInPrivilegedMode": true
   },
@@ -1002,6 +1120,7 @@
     "basedOn": [
       "Document.РеализацияТоваров"
     ],
+    "numerator": "",
     "postInPrivilegedMode": true,
     "unpostInPrivilegedMode": true
   },
@@ -1050,6 +1169,7 @@
       "AccountingRegister.Хозрасчетный"
     ],
     "basedOn": [],
+    "numerator": "",
     "postInPrivilegedMode": true,
     "unpostInPrivilegedMode": true
   },
@@ -1106,6 +1226,7 @@
     "basedOn": [
       "Document.ПоступлениеТоваров"
     ],
+    "numerator": "",
     "postInPrivilegedMode": true,
     "unpostInPrivilegedMode": true
   },
@@ -1162,6 +1283,7 @@
     "basedOn": [
       "Document.РеализацияТоваров"
     ],
+    "numerator": "DocumentNumerator.СчетаФактурыПродаж",
     "postInPrivilegedMode": true,
     "unpostInPrivilegedMode": true
   },
@@ -1218,6 +1340,7 @@
     "basedOn": [
       "Document.ПоступлениеДенег"
     ],
+    "numerator": "DocumentNumerator.СчетаФактурыПродаж",
     "postInPrivilegedMode": true,
     "unpostInPrivilegedMode": true
   },
@@ -1274,6 +1397,7 @@
     "basedOn": [
       "Document.ВозвратПокупателя"
     ],
+    "numerator": "DocumentNumerator.СчетаФактурыПродаж",
     "postInPrivilegedMode": true,
     "unpostInPrivilegedMode": true
   },
@@ -1314,6 +1438,7 @@
       "AccountingRegister.Хозрасчетный"
     ],
     "basedOn": [],
+    "numerator": "",
     "postInPrivilegedMode": true,
     "unpostInPrivilegedMode": true
   },

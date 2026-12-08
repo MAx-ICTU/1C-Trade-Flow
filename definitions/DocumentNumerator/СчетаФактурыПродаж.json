@@ -1,0 +1,8 @@
+{
+  "type": "DocumentNumerator",
+  "name": "СчетаФактурыПродаж",
+  "numberType": "String",
+  "numberLength": 11,
+  "numberPeriodicity": "Year",
+  "checkUnique": true
+}

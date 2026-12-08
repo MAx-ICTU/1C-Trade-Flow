@@ -1,12 +1,20 @@
 {
   "type": "ChartOfCharacteristicTypes",
   "name": "ВидыСубконто",
-  "valueType": "CatalogRef.Номенклатура + CatalogRef.Склады + CatalogRef.Контрагенты + CatalogRef.Договоры + DefinedType.УчетныйДокумент",
+  "valueType": "CatalogRef.Номенклатура + CatalogRef.Склады + CatalogRef.Контрагенты + CatalogRef.Договоры + CatalogRef.БанковскиеСчета + String(30) + DocumentRef.ВводНачальныхОстатков + DocumentRef.ПоступлениеТоваров + DocumentRef.ЗаказПокупателя + DocumentRef.ОтменаРезерва + DocumentRef.ПеремещениеТоваров + DocumentRef.РеализацияТоваров + DocumentRef.ВозвратПокупателя + DocumentRef.ПоступлениеДенег + DocumentRef.СписаниеДенег + DocumentRef.СчетФактураПолученный + DocumentRef.СчетФактураВыданный + DocumentRef.СчетФактураАвансовый + DocumentRef.СчетФактураКорректировочный + DocumentRef.ЗакрытиеПериода",
   "predefined": [
     "Номенклатура: CatalogRef.Номенклатура",
     "Склады: CatalogRef.Склады",
     "Контрагенты: CatalogRef.Контрагенты",
     "Договоры: CatalogRef.Договоры",
-    "ДокументыРасчетов: DefinedType.УчетныйДокумент"
+    "ДокументыРасчетов: DocumentRef.ВводНачальныхОстатков + DocumentRef.ПоступлениеТоваров + DocumentRef.ЗаказПокупателя + DocumentRef.ОтменаРезерва + DocumentRef.ПеремещениеТоваров + DocumentRef.РеализацияТоваров + DocumentRef.ВозвратПокупателя + DocumentRef.ПоступлениеДенег + DocumentRef.СписаниеДенег + DocumentRef.СчетФактураПолученный + DocumentRef.СчетФактураВыданный + DocumentRef.СчетФактураАвансовый + DocumentRef.СчетФактураКорректировочный + DocumentRef.ЗакрытиеПериода",
+    "БанковскиеСчета: CatalogRef.БанковскиеСчета",
+    "ДокументыПоступления: DocumentRef.ПоступлениеТоваров",
+    "ДокументыВозврата: DocumentRef.ВозвратПокупателя",
+    "СчетаФактуры: DocumentRef.ВводНачальныхОстатков + DocumentRef.ПоступлениеТоваров + DocumentRef.ЗаказПокупателя + DocumentRef.ОтменаРезерва + DocumentRef.ПеремещениеТоваров + DocumentRef.РеализацияТоваров + DocumentRef.ВозвратПокупателя + DocumentRef.ПоступлениеДенег + DocumentRef.СписаниеДенег + DocumentRef.СчетФактураПолученный + DocumentRef.СчетФактураВыданный + DocumentRef.СчетФактураАвансовый + DocumentRef.СчетФактураКорректировочный + DocumentRef.ЗакрытиеПериода",
+    "НалоговыеСобытия: String(30)",
+    "Бюджеты: String(30)",
+    "ВидыПродаж: String(30)",
+    "ВидыРезультата: String(30)"
   ]
 }

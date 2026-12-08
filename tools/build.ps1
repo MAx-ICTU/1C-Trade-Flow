@@ -1,4 +1,4 @@
-﻿param([string]$V8Path=$env:TRADE_FLOW_V8,[string]$InfoBasePath,[switch]$UpdateExisting,[string]$SourceDirectory)
+﻿param([string]$V8Path=$env:TRADE_FLOW_V8,[string]$InfoBasePath,[switch]$UpdateExisting,[string]$SourceDirectory,[string]$LogDirectory)
 $ErrorActionPreference='Stop'
 $projectRoot=Split-Path $PSScriptRoot -Parent
 if(-not $V8Path){throw 'Pass -V8Path or set TRADE_FLOW_V8; platform auto-selection is intentionally disabled.'}
@@ -9,7 +9,7 @@ $baseFull=[IO.Path]::GetFullPath($InfoBasePath)
 if(-not $SourceDirectory){$SourceDirectory=Join-Path $projectRoot 'src'}
 $sourceFull=(Resolve-Path -LiteralPath $SourceDirectory).Path
 $vendor=Join-Path $PSScriptRoot 'vendor\cc-1c-skills'
-$logs=Join-Path $projectRoot 'build\logs'
+$logs=if($LogDirectory){[IO.Path]::GetFullPath($LogDirectory)}else{Join-Path $projectRoot 'build\logs'}
 New-Item -ItemType Directory -Path $logs -Force | Out-Null
 function Invoke-PlatformSkill([string]$Skill,[object[]]$Parameters,[string]$LogName) {
     & powershell.exe -NoProfile -ExecutionPolicy Bypass -File (Join-Path $vendor ($Skill+'\scripts\'+$Skill+'.ps1')) @Parameters *> (Join-Path $logs $LogName)

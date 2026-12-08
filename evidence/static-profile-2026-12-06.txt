@@ -1,0 +1,208 @@
+=== Validation: Configuration.ТорговыйКонтур ===
+
+[WARN]  5. Type 'Role' is out of canonical order (after type at position 40)
+[WARN]  5. Type 'Subsystem' is out of canonical order (after type at position 6)
+
+=== Result: 0 errors, 2 warnings (12 checks) ===
+
+=== Validation OK: Catalog.БанковскиеСчета (16 checks) ===
+=== Validation OK: Catalog.Договоры (16 checks) ===
+=== Validation OK: Catalog.ЕдиницыИзмерения (15 checks) ===
+=== Validation OK: Catalog.Контрагенты (15 checks) ===
+=== Validation OK: Catalog.Номенклатура (16 checks) ===
+=== Validation OK: Catalog.Организации (15 checks) ===
+=== Validation OK: Catalog.Склады (16 checks) ===
+=== Validation OK: Document.ВводНачальныхОстатков (18 checks) ===
+=== Validation OK: Document.ВозвратПокупателя (18 checks) ===
+=== Validation OK: Document.ЗаказПокупателя (18 checks) ===
+=== Validation OK: Document.ЗакрытиеПериода (18 checks) ===
+=== Validation OK: Document.ОтменаРезерва (18 checks) ===
+=== Validation OK: Document.ПеремещениеТоваров (18 checks) ===
+=== Validation OK: Document.ПоступлениеДенег (18 checks) ===
+=== Validation OK: Document.ПоступлениеТоваров (18 checks) ===
+=== Validation OK: Document.РеализацияТоваров (18 checks) ===
+=== Validation OK: Document.СписаниеДенег (18 checks) ===
+=== Validation OK: Document.СчетФактураАвансовый (18 checks) ===
+=== Validation OK: Document.СчетФактураВыданный (18 checks) ===
+=== Validation OK: Document.СчетФактураКорректировочный (18 checks) ===
+=== Validation OK: Document.СчетФактураПолученный (18 checks) ===
+=== Validation OK: Enum.ВидыНалоговыхСобытий (12 checks) ===
+=== Validation OK: Enum.ВидыНачальныхОстатков (12 checks) ===
+=== Validation OK: Enum.ВидыОперацийДенег (12 checks) ===
+=== Validation OK: Enum.ВидыСчетовФактур (12 checks) ===
+=== Validation OK: DefinedType.УчетныйДокумент (9 checks) ===
+=== Validation OK: CommonModule.БухгалтерскийУчет (7 checks) ===
+=== Validation OK: CommonModule.ЗаполнениеДемо (7 checks) ===
+=== Validation OK: CommonModule.ЗащитаЗаписи (7 checks) ===
+=== Validation OK: CommonModule.НалоговыйУчетТорговли (7 checks) ===
+=== Validation OK: CommonModule.ПечатьТорговыхДокументов (7 checks) ===
+=== Validation OK: CommonModule.ТорговыеОперации (7 checks) ===
+=== Validation OK: CommonModule.ТорговыеРасчеты (7 checks) ===
+=== Validation OK: DataProcessor.РабочееМесто (14 checks) ===
+=== Validation OK: Report.АнализПродаж (11 checks) ===
+=== Validation OK: Report.Взаиморасчеты (11 checks) ===
+=== Validation OK: Report.КарточкаСчета (11 checks) ===
+=== Validation OK: Report.КнигаПокупок (11 checks) ===
+=== Validation OK: Report.КнигаПродаж (11 checks) ===
+=== Validation OK: Report.НалогНаПрибыль (11 checks) ===
+=== Validation OK: Report.ОборотноСальдоваяВедомость (11 checks) ===
+=== Validation OK: Report.ОстаткиТоваров (11 checks) ===
+=== Validation OK: Report.РасчетНДС (11 checks) ===
+=== Validation OK: Report.РезервыИЗаказы (11 checks) ===
+=== Validation: InformationRegister.ДемоКлючи ===
+
+[WARN]  23. Composite type contains 'DefinedType.УчетныйДокумент' — Designer allows a defined type or a characteristic only as the sole type; the platform loads it
+
+=== Result: 0 errors, 1 warnings (15 checks) ===
+
+=== Validation OK: InformationRegister.ЖурналОпераций (15 checks) ===
+=== Validation OK: InformationRegister.ЗависимостиДокументов (14 checks) ===
+=== Validation OK: InformationRegister.ЗакрытыеПериоды (14 checks) ===
+=== Validation OK: InformationRegister.СтавкиНалогов (13 checks) ===
+=== Validation OK: AccumulationRegister.Возвраты (14 checks) ===
+=== Validation OK: AccumulationRegister.ДенежныеСредства (14 checks) ===
+=== Validation OK: AccumulationRegister.ИсполнениеЗаказов (14 checks) ===
+=== Validation OK: AccumulationRegister.НалоговыйУчет (15 checks) ===
+=== Validation OK: AccumulationRegister.НДС (15 checks) ===
+=== Validation OK: AccumulationRegister.Продажи (14 checks) ===
+=== Validation OK: AccumulationRegister.РаспределениеОплат (15 checks) ===
+=== Validation OK: AccumulationRegister.Расчеты (15 checks) ===
+=== Validation OK: AccumulationRegister.Резервы (14 checks) ===
+=== Validation OK: AccumulationRegister.ТоварыНаСкладах (14 checks) ===
+=== Validation OK: AccountingRegister.Хозрасчетный (14 checks) ===
+=== Validation OK: ChartOfAccounts.Хозрасчетный (15 checks) ===
+=== Validation OK: ChartOfCharacteristicTypes.ВидыСубконто (16 checks) ===
+=== Validation OK: Form.ФормаЭлемента (25 checks) ===
+=== Validation OK: Form.ФормаЭлемента (25 checks) ===
+=== Validation OK: Form.ФормаЭлемента (25 checks) ===
+=== Validation OK: Form.ФормаЭлемента (25 checks) ===
+=== Validation OK: Form.ФормаЭлемента (25 checks) ===
+=== Validation OK: Form.ФормаЭлемента (25 checks) ===
+=== Validation OK: Form.ФормаЭлемента (25 checks) ===
+=== Validation OK: Form.РабочийСтол (27 checks) ===
+=== Validation OK: Form.ФормаДокумента (25 checks) ===
+=== Validation OK: Form.ФормаДокумента (26 checks) ===
+=== Validation OK: Form.ФормаДокумента (26 checks) ===
+=== Validation OK: Form.ФормаДокумента (25 checks) ===
+=== Validation OK: Form.ФормаДокумента (25 checks) ===
+=== Validation OK: Form.ФормаДокумента (25 checks) ===
+=== Validation OK: Form.ФормаДокумента (25 checks) ===
+=== Validation OK: Form.ФормаДокумента (25 checks) ===
+=== Validation OK: Form.ФормаДокумента (26 checks) ===
+=== Validation OK: Form.ФормаДокумента (25 checks) ===
+=== Validation OK: Form.ФормаДокумента (26 checks) ===
+=== Validation OK: Form.ФормаДокумента (26 checks) ===
+=== Validation OK: Form.ФормаДокумента (26 checks) ===
+=== Validation OK: Form.ФормаДокумента (26 checks) ===
+=== Validation: Role.Бухгалтер ===
+
+[WARN]  Format version 2.17 differs from the dump (2.20) — the platform loads it, but the dump is no longer uniform (typical after merging branches dumped by different platforms)
+
+
+=== Result: 0 errors, 1 warnings (9 checks) ===
+
+=== Validation: Role.Кладовщик ===
+
+[WARN]  Format version 2.17 differs from the dump (2.20) — the platform loads it, but the dump is no longer uniform (typical after merging branches dumped by different platforms)
+
+
+=== Result: 0 errors, 1 warnings (9 checks) ===
+
+=== Validation: Role.ОператорПродаж ===
+
+[WARN]  Format version 2.17 differs from the dump (2.20) — the platform loads it, but the dump is no longer uniform (typical after merging branches dumped by different platforms)
+
+
+=== Result: 0 errors, 1 warnings (9 checks) ===
+
+=== Validation: Role.ПолныеПрава ===
+
+[WARN]  Format version 2.17 differs from the dump (2.20) — the platform loads it, but the dump is no longer uniform (typical after merging branches dumped by different platforms)
+
+
+=== Result: 0 errors, 1 warnings (9 checks) ===
+
+=== Validation: Role.Просмотр ===
+
+[WARN]  Format version 2.17 differs from the dump (2.20) — the platform loads it, but the dump is no longer uniform (typical after merging branches dumped by different platforms)
+
+
+=== Result: 0 errors, 1 warnings (9 checks) ===
+
+=== Validation: Subsystem.Настройки ===
+
+[WARN]  14. Format version 2.17 differs from the dump (2.20) — the platform loads it, but the dump is no longer uniform (typical after merging branches dumped by different platforms)
+
+=== Result: 0 errors, 1 warnings (13 checks) ===
+
+=== Validation: Subsystem.Продажи ===
+
+[WARN]  14. Format version 2.17 differs from the dump (2.20) — the platform loads it, but the dump is no longer uniform (typical after merging branches dumped by different platforms)
+
+=== Result: 0 errors, 1 warnings (13 checks) ===
+
+=== Validation: Subsystem.РегламентированныйУчет ===
+
+[WARN]  14. Format version 2.17 differs from the dump (2.20) — the platform loads it, but the dump is no longer uniform (typical after merging branches dumped by different platforms)
+
+=== Result: 0 errors, 1 warnings (13 checks) ===
+
+=== Validation: Subsystem.Склад ===
+
+[WARN]  14. Format version 2.17 differs from the dump (2.20) — the platform loads it, but the dump is no longer uniform (typical after merging branches dumped by different platforms)
+
+=== Result: 0 errors, 1 warnings (13 checks) ===
+
+=== Validation: Subsystem.Финансы ===
+
+[WARN]  14. Format version 2.17 differs from the dump (2.20) — the platform loads it, but the dump is no longer uniform (typical after merging branches dumped by different platforms)
+
+=== Result: 0 errors, 1 warnings (13 checks) ===
+
+=== Validation: CommandInterface (Настройки) ===
+
+[WARN]  14. Format version 2.17 differs from the dump (2.20) — the platform loads it, but the dump is no longer uniform (typical after merging branches dumped by different platforms)
+
+=== Result: 0 errors, 1 warnings (13 checks) ===
+
+=== Validation: CommandInterface (Продажи) ===
+
+[WARN]  14. Format version 2.17 differs from the dump (2.20) — the platform loads it, but the dump is no longer uniform (typical after merging branches dumped by different platforms)
+
+=== Result: 0 errors, 1 warnings (13 checks) ===
+
+=== Validation: CommandInterface (РегламентированныйУчет) ===
+
+[WARN]  14. Format version 2.17 differs from the dump (2.20) — the platform loads it, but the dump is no longer uniform (typical after merging branches dumped by different platforms)
+
+=== Result: 0 errors, 1 warnings (13 checks) ===
+
+=== Validation: CommandInterface (Склад) ===
+
+[WARN]  14. Format version 2.17 differs from the dump (2.20) — the platform loads it, but the dump is no longer uniform (typical after merging branches dumped by different platforms)
+
+=== Result: 0 errors, 1 warnings (13 checks) ===
+
+=== Validation: CommandInterface (Финансы) ===
+
+[WARN]  14. Format version 2.17 differs from the dump (2.20) — the platform loads it, but the dump is no longer uniform (typical after merging branches dumped by different platforms)
+
+=== Result: 0 errors, 1 warnings (13 checks) ===
+
+=== Validation OK: Template.xml (11 checks; XSD not checked: no schemas (/v8-xsd-fetch)) ===
+=== Validation OK: Template.xml (11 checks; XSD not checked: no schemas (/v8-xsd-fetch)) ===
+=== Validation OK: Template.xml (12 checks; XSD not checked: no schemas (/v8-xsd-fetch)) ===
+=== Validation OK: Template.xml (11 checks; XSD not checked: no schemas (/v8-xsd-fetch)) ===
+=== Validation OK: Template.xml (12 checks; XSD not checked: no schemas (/v8-xsd-fetch)) ===
+=== Validation OK: Template.xml (12 checks; XSD not checked: no schemas (/v8-xsd-fetch)) ===
+=== Validation OK: Template.xml (11 checks; XSD not checked: no schemas (/v8-xsd-fetch)) ===
+=== Validation OK: Template.xml (11 checks; XSD not checked: no schemas (/v8-xsd-fetch)) ===
+=== Validation OK: Template.xml (11 checks; XSD not checked: no schemas (/v8-xsd-fetch)) ===
+=== Validation OK: Template.xml (11 checks; XSD not checked: no schemas (/v8-xsd-fetch)) ===
+=== Validation OK: Template.АктСверки (6 checks) ===
+=== Validation OK: Template.Возврат (6 checks) ===
+=== Validation OK: Template.КорректировочныйСчетФактура (6 checks) ===
+=== Validation OK: Template.Накладная (6 checks) ===
+=== Validation OK: Template.СчетНаОплату (6 checks) ===
+=== Validation OK: Template.СчетФактура (6 checks) ===
+Profile structural validation passed. Runtime tests are separate.

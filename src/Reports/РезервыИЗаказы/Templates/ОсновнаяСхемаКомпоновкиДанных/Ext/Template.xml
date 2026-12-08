@@ -53,10 +53,10 @@
 		<dataSource>ИсточникДанных1</dataSource>
 		<query>ВЫБРАТЬ Исполн.Заказ, Исполн.СтрокаЗаказа, СУММА(Исполн.КоличествоЗаказаноОборот) КАК Заказано,
 СУММА(Исполн.КоличествоОтгруженоОборот) КАК Отгружено, СУММА(Исполн.КоличествоОтмененоОборот) КАК Отменено
-ПОМЕСТИТЬ ВТИсполнение ИЗ РегистрНакопления.ИсполнениеЗаказов.Обороты(, &amp;Момент, , ) КАК Исполн
+ПОМЕСТИТЬ ВТИсполнение ИЗ РегистрНакопления.ИсполнениеЗаказов.Обороты(, &amp;Момент, , Заказ.Организация=&amp;Организация) КАК Исполн
 СГРУППИРОВАТЬ ПО Исполн.Заказ, Исполн.СтрокаЗаказа ИНДЕКСИРОВАТЬ ПО Заказ, СтрокаЗаказа;
 ВЫБРАТЬ Р.Заказ, Р.СтрокаЗаказа, СУММА(Р.КоличествоОстаток) КАК Резерв
-ПОМЕСТИТЬ ВТРезервы ИЗ РегистрНакопления.Резервы.Остатки(&amp;Момент, ) КАК Р
+ПОМЕСТИТЬ ВТРезервы ИЗ РегистрНакопления.Резервы.Остатки(&amp;Момент, Организация=&amp;Организация) КАК Р
 СГРУППИРОВАТЬ ПО Р.Заказ, Р.СтрокаЗаказа ИНДЕКСИРОВАТЬ ПО Заказ, СтрокаЗаказа;
 ВЫБРАТЬ З.Ссылка.Организация КАК Организация, З.Ссылка КАК Заказ, З.Ссылка.Контрагент КАК Контрагент,
 З.Ссылка.Склад КАК Склад, З.Номенклатура, З.ИдентификаторСтроки КАК СтрокаЗаказа,
@@ -67,9 +67,9 @@
 КОГДА ЕСТЬNULL(Р.Резерв, 0) = 0 ТОГДА "Отменён"
 КОГДА ЕСТЬNULL(Исполн.Отгружено, 0) &gt; 0 ТОГДА "Частично отгружен" ИНАЧЕ "Зарезервирован" КОНЕЦ КАК Состояние
 ИЗ Документ.ЗаказПокупателя.Товары КАК З
-ЛЕВОЕ СОЕДИНЕНИЕ ВТИсполнение КАК И ПО З.Ссылка=Исполн.Заказ И З.ИдентификаторСтроки=Исполн.СтрокаЗаказа
+ЛЕВОЕ СОЕДИНЕНИЕ ВТИсполнение КАК Исполн ПО З.Ссылка=Исполн.Заказ И З.ИдентификаторСтроки=Исполн.СтрокаЗаказа
 ЛЕВОЕ СОЕДИНЕНИЕ ВТРезервы КАК Р ПО З.Ссылка=Р.Заказ И З.ИдентификаторСтроки=Р.СтрокаЗаказа
-ГДЕ З.Ссылка.Проведен И З.Ссылка.Дата &lt;= &amp;Момент</query>
+ГДЕ З.Ссылка.Организация=&amp;Организация И З.Ссылка.Проведен И З.Ссылка.Дата &lt;= &amp;Момент</query>
 	</dataSet>
 	<totalField>
 		<dataPath>Заказано</dataPath>
@@ -97,6 +97,22 @@
 		</valueType>
 		<value xsi:type="xs:dateTime">2026-12-31T23:59:59</value>
 		<useRestriction>false</useRestriction>
+	</parameter>
+	<parameter>
+		<name>Организация</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Организация</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type xmlns:d5p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d5p1:CatalogRef.Организации</v8:Type>
+		</valueType>
+		<value xsi:nil="true"/>
+		<useRestriction>false</useRestriction>
+		<denyIncompleteValues>true</denyIncompleteValues>
+		<use>Always</use>
 	</parameter>
 	<settingsVariant>
 		<dcsset:name>Основной</dcsset:name>
@@ -142,19 +158,17 @@
 					<dcsset:field>Состояние</dcsset:field>
 				</dcsset:item>
 			</dcsset:selection>
-			<dcsset:filter>
-				<dcsset:item xsi:type="dcsset:FilterItemComparison">
-					<dcsset:use>false</dcsset:use>
-					<dcsset:left xsi:type="dcscor:Field">Организация</dcsset:left>
-					<dcsset:comparisonType>Equal</dcsset:comparisonType>
-					<dcsset:userSettingID>d9312e06-a66b-44f3-b018-eb1bcc4641ed</dcsset:userSettingID>
-				</dcsset:item>
-			</dcsset:filter>
 			<dcsset:dataParameters>
 				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
 					<dcscor:parameter>Момент</dcscor:parameter>
 					<dcscor:value xsi:type="xs:dateTime">2026-12-31T23:59:59</dcscor:value>
-					<dcsset:userSettingID>8eb4b82b-413d-4699-923f-72b7f13dcdd6</dcsset:userSettingID>
+					<dcsset:userSettingID>55c731f0-3f1a-4cb1-873f-75106bea6f81</dcsset:userSettingID>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>Организация</dcscor:parameter>
+					<dcscor:value xsi:nil="true"/>
+					<dcsset:userSettingID>6730be5e-dd5a-41a7-ba27-0c95f55cb2eb</dcsset:userSettingID>
 				</dcscor:item>
 			</dcsset:dataParameters>
 			<dcsset:item xsi:type="dcsset:StructureItemGroup">

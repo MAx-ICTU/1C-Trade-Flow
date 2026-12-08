@@ -51,6 +51,7 @@
   "basedOn": [
     "Document.РеализацияТоваров"
   ],
+  "numerator": "",
   "postInPrivilegedMode": true,
   "unpostInPrivilegedMode": true
 }

@@ -40,39 +40,11 @@
             <value>true</value>
         </right>
         <right>
-            <name>Insert</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>Update</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>Delete</name>
-            <value>true</value>
-        </right>
-        <right>
             <name>View</name>
             <value>true</value>
         </right>
         <right>
-            <name>Edit</name>
-            <value>true</value>
-        </right>
-        <right>
             <name>InputByString</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>InteractiveInsert</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>InteractiveSetDeletionMark</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>InteractiveClearDeletionMark</name>
             <value>true</value>
         </right>
     </object>
@@ -83,39 +55,11 @@
             <value>true</value>
         </right>
         <right>
-            <name>Insert</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>Update</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>Delete</name>
-            <value>true</value>
-        </right>
-        <right>
             <name>View</name>
             <value>true</value>
         </right>
         <right>
-            <name>Edit</name>
-            <value>true</value>
-        </right>
-        <right>
             <name>InputByString</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>InteractiveInsert</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>InteractiveSetDeletionMark</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>InteractiveClearDeletionMark</name>
             <value>true</value>
         </right>
     </object>
@@ -126,39 +70,11 @@
             <value>true</value>
         </right>
         <right>
-            <name>Insert</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>Update</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>Delete</name>
-            <value>true</value>
-        </right>
-        <right>
             <name>View</name>
             <value>true</value>
         </right>
         <right>
-            <name>Edit</name>
-            <value>true</value>
-        </right>
-        <right>
             <name>InputByString</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>InteractiveInsert</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>InteractiveSetDeletionMark</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>InteractiveClearDeletionMark</name>
             <value>true</value>
         </right>
     </object>
@@ -292,90 +208,6 @@
         </right>
     </object>
     <object>
-        <name>Catalog.БанковскиеСчета</name>
-        <right>
-            <name>Read</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>Insert</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>Update</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>Delete</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>View</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>Edit</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>InputByString</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>InteractiveInsert</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>InteractiveSetDeletionMark</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>InteractiveClearDeletionMark</name>
-            <value>true</value>
-        </right>
-    </object>
-    <object>
-        <name>ChartOfCharacteristicTypes.ВидыСубконто</name>
-        <right>
-            <name>Read</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>View</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>InputByString</name>
-            <value>true</value>
-        </right>
-    </object>
-    <object>
-        <name>ChartOfAccounts.Хозрасчетный</name>
-        <right>
-            <name>Read</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>View</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>InputByString</name>
-            <value>true</value>
-        </right>
-    </object>
-    <object>
-        <name>AccountingRegister.Хозрасчетный</name>
-        <right>
-            <name>Read</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>View</name>
-            <value>true</value>
-        </right>
-    </object>
-    <object>
         <name>AccumulationRegister.ТоварыНаСкладах</name>
         <right>
             <name>Read</name>
@@ -432,39 +264,6 @@
     </object>
     <object>
         <name>AccumulationRegister.Расчеты</name>
-        <right>
-            <name>Read</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>View</name>
-            <value>true</value>
-        </right>
-    </object>
-    <object>
-        <name>AccumulationRegister.ДенежныеСредства</name>
-        <right>
-            <name>Read</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>View</name>
-            <value>true</value>
-        </right>
-    </object>
-    <object>
-        <name>AccumulationRegister.НДС</name>
-        <right>
-            <name>Read</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>View</name>
-            <value>true</value>
-        </right>
-    </object>
-    <object>
-        <name>AccumulationRegister.НалоговыйУчет</name>
         <right>
             <name>Read</name>
             <value>true</value>
@@ -537,36 +336,6 @@
         </right>
         <right>
             <name>View</name>
-            <value>true</value>
-        </right>
-    </object>
-    <object>
-        <name>Document.ВводНачальныхОстатков</name>
-        <right>
-            <name>Read</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>View</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>InputByString</name>
-            <value>true</value>
-        </right>
-    </object>
-    <object>
-        <name>Document.ПоступлениеТоваров</name>
-        <right>
-            <name>Read</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>View</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>InputByString</name>
             <value>true</value>
         </right>
     </object>
@@ -705,21 +474,6 @@
         </right>
     </object>
     <object>
-        <name>Document.ПеремещениеТоваров</name>
-        <right>
-            <name>Read</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>View</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>InputByString</name>
-            <value>true</value>
-        </right>
-    </object>
-    <object>
         <name>Document.РеализацияТоваров</name>
         <right>
             <name>Read</name>
@@ -854,111 +608,6 @@
         </right>
     </object>
     <object>
-        <name>Document.ПоступлениеДенег</name>
-        <right>
-            <name>Read</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>View</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>InputByString</name>
-            <value>true</value>
-        </right>
-    </object>
-    <object>
-        <name>Document.СписаниеДенег</name>
-        <right>
-            <name>Read</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>View</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>InputByString</name>
-            <value>true</value>
-        </right>
-    </object>
-    <object>
-        <name>Document.СчетФактураПолученный</name>
-        <right>
-            <name>Read</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>View</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>InputByString</name>
-            <value>true</value>
-        </right>
-    </object>
-    <object>
-        <name>Document.СчетФактураВыданный</name>
-        <right>
-            <name>Read</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>View</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>InputByString</name>
-            <value>true</value>
-        </right>
-    </object>
-    <object>
-        <name>Document.СчетФактураАвансовый</name>
-        <right>
-            <name>Read</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>View</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>InputByString</name>
-            <value>true</value>
-        </right>
-    </object>
-    <object>
-        <name>Document.СчетФактураКорректировочный</name>
-        <right>
-            <name>Read</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>View</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>InputByString</name>
-            <value>true</value>
-        </right>
-    </object>
-    <object>
-        <name>Document.ЗакрытиеПериода</name>
-        <right>
-            <name>Read</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>View</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>InputByString</name>
-            <value>true</value>
-        </right>
-    </object>
-    <object>
         <name>Report.ОстаткиТоваров</name>
         <right>
             <name>Use</name>
@@ -1003,72 +652,6 @@
         </right>
     </object>
     <object>
-        <name>Report.ОборотноСальдоваяВедомость</name>
-        <right>
-            <name>Use</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>View</name>
-            <value>true</value>
-        </right>
-    </object>
-    <object>
-        <name>Report.КарточкаСчета</name>
-        <right>
-            <name>Use</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>View</name>
-            <value>true</value>
-        </right>
-    </object>
-    <object>
-        <name>Report.КнигаПокупок</name>
-        <right>
-            <name>Use</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>View</name>
-            <value>true</value>
-        </right>
-    </object>
-    <object>
-        <name>Report.КнигаПродаж</name>
-        <right>
-            <name>Use</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>View</name>
-            <value>true</value>
-        </right>
-    </object>
-    <object>
-        <name>Report.РасчетНДС</name>
-        <right>
-            <name>Use</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>View</name>
-            <value>true</value>
-        </right>
-    </object>
-    <object>
-        <name>Report.НалогНаПрибыль</name>
-        <right>
-            <name>Use</name>
-            <value>true</value>
-        </right>
-        <right>
-            <name>View</name>
-            <value>true</value>
-        </right>
-    </object>
-    <object>
         <name>DataProcessor.РабочееМесто</name>
         <right>
             <name>Use</name>
@@ -1088,20 +671,6 @@
     </object>
     <object>
         <name>Subsystem.Склад</name>
-        <right>
-            <name>View</name>
-            <value>true</value>
-        </right>
-    </object>
-    <object>
-        <name>Subsystem.Финансы</name>
-        <right>
-            <name>View</name>
-            <value>true</value>
-        </right>
-    </object>
-    <object>
-        <name>Subsystem.РегламентированныйУчет</name>
         <right>
             <name>View</name>
             <value>true</value>
