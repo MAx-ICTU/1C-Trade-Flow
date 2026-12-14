@@ -102,7 +102,7 @@ for path in documents:
 
 requirements = (ROOT / 'docs/requirements.md').read_text(encoding='utf-8-sig')
 required = set(re.findall(r'\| (R\d\d) \|', requirements))
-spec = '\n'.join(p.read_text(encoding='utf-8-sig') for p in (ROOT / 'openspec/changes/implement-trade-flow/specs').glob('*/spec.md'))
+spec = '\n'.join(p.read_text(encoding='utf-8-sig') for p in (ROOT / 'openspec/specs').glob('*/spec.md'))
 if required != set(re.findall(r'R\d\d', spec)) or len(required) != 25:
     fail(ROOT / 'docs/requirements.md', 'requirement-to-capability coverage changed')
 

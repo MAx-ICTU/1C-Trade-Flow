@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-14",
+  "status": "PASS",
+  "completedTasks": 99,
+  "archivedChange": "openspec/changes/archive/implement-trade-flow",
+  "currentCapabilitySpecs": 5,
+  "coveredRequirements": 25,
+  "missingRequirements": [],
+  "applicationAndTestsChangedSinceRelease": false,
+  "changedTestedFilesSinceRelease": [
+    "tools/static-check.py"
+  ],
+  "explanation": "Only static coverage lookup now reads accepted openspec/specs after archival; immutable release tag/source archive/manifest and all six assets remain unchanged. Current source integrity and links validated successfully. Full platform run is not repeated or falsely attributed to this documentation-only closure."
+}

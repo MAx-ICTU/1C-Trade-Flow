@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-14",
+  "status": "PASS",
+  "repository": "https://github.com/MAx-ICTU/1C-Trade-Flow",
+  "visibility": "PUBLIC",
+  "release": "https://github.com/MAx-ICTU/1C-Trade-Flow/releases/tag/v0.1.0",
+  "tag": "v0.1.0",
+  "sourceCommit": "85e876e32597b6440c16b92f982a083003f0b023",
+  "releasePublishedAt": "2026-12-14T14:43:19Z",
+  "anonymousApiVerified": true,
+  "downloadedAssets": [
+    {
+      "name": "manifest.json",
+      "sha256": "1b5134dd2adb86651fd049c15cda17e10681ec6cdafc18c9e82ceb6196b95b7f",
+      "bytes": 1933,
+      "url": "https://github.com/MAx-ICTU/1C-Trade-Flow/releases/download/v0.1.0/manifest.json",
+      "anonymousHttpStatus": 200,
+      "downloadedMatchesLocal": true,
+      "githubDigestMatches": true
+    },
+    {
+      "name": "SHA256SUMS",
+      "sha256": "b6829faa3025e3271af25dbb226e809e08d74eaf73f25ef3e68ad57dc517cd2c",
+      "bytes": 18397,
+      "url": "https://github.com/MAx-ICTU/1C-Trade-Flow/releases/download/v0.1.0/SHA256SUMS",
+      "anonymousHttpStatus": 200,
+      "downloadedMatchesLocal": true,
+      "githubDigestMatches": true
+    },
+    {
+      "name": "TradeFlow-demo.dt",
+      "sha256": "f61ec22d8d91c962cafae5e2c26d29f894087901c08de2e467d9effee0e4bcff",
+      "bytes": 420859,
+      "url": "https://github.com/MAx-ICTU/1C-Trade-Flow/releases/download/v0.1.0/TradeFlow-demo.dt",
+      "anonymousHttpStatus": 200,
+      "downloadedMatchesLocal": true,
+      "githubDigestMatches": true
+    },
+    {
+      "name": "TradeFlow-source.zip",
+      "sha256": "004f408f6a0e484171f95b9f6606591e195e4655f3efa7cfb1ecccc5eb59cf3a",
+      "bytes": 37272626,
+      "url": "https://github.com/MAx-ICTU/1C-Trade-Flow/releases/download/v0.1.0/TradeFlow-source.zip",
+      "anonymousHttpStatus": 200,
+      "downloadedMatchesLocal": true,
+      "githubDigestMatches": true
+    },
+    {
+      "name": "TradeFlow-validation.zip",
+      "sha256": "876bdda9606251310d1a63f710b11a6da718ba6f626b2e2930ece9ab83cec943",
+      "bytes": 14103560,
+      "url": "https://github.com/MAx-ICTU/1C-Trade-Flow/releases/download/v0.1.0/TradeFlow-validation.zip",
+      "anonymousHttpStatus": 200,
+      "downloadedMatchesLocal": true,
+      "githubDigestMatches": true
+    },
+    {
+      "name": "TradeFlow.cf",
+      "sha256": "d9b988b46c385760746c15f8673acb6bcd1f3c11243d46202f422c445c24c001",
+      "bytes": 452199,
+      "url": "https://github.com/MAx-ICTU/1C-Trade-Flow/releases/download/v0.1.0/TradeFlow.cf",
+      "anonymousHttpStatus": 200,
+      "downloadedMatchesLocal": true,
+      "githubDigestMatches": true
+    }
+  ],
+  "verifiedReconstructedSha256Files": 174,
+  "archiveCRC": "PASS",
+  "notes": "Artifacts preserved byte-for-byte from completed local delivery; publication receipt is maintained on main separately from immutable v0.1.0 tag."
+}
