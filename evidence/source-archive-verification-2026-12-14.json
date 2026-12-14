@@ -1,0 +1,14 @@
+{
+  "scope": "clean extraction of committed Git archive; real platform full acceptance without original project directory",
+  "sourceCommit": "5df7c78",
+  "archiveSha256": "68a1ff51587493605cf24b1b181bb5e6fe6e14419eb8c5a501684b35ac1ea9b8",
+  "comparedSourceFiles": 405,
+  "normalization": "UTF-8 BOM and CRLF/LF only; no business or test content changes",
+  "differentSourceFiles": [],
+  "complete": true,
+  "assertions": 583,
+  "failedAssertions": 0,
+  "failedStages": 0,
+  "stableSourceFingerprint": true,
+  "platformVersion": "8.3.27.2342"
+}

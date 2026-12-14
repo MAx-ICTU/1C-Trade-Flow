@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-14",
+  "command": "tools/validate-static.ps1",
+  "status": "PASS",
+  "exitCode": 0,
+  "errors": 0,
+  "scope": "configuration, metadata, managed forms, roles, subsystems, command interfaces, SKD and MXL structural profiles",
+  "limitations": [
+    "Non-blocking profile warnings remain for canonical metadata order, the defined-type composite and command-interface format 2.17 versus dump 2.20; the actual ordinary 8.3.27 platform load and native CheckConfig passed.",
+    "SKD profile reports XSD not checked because standalone schemas are absent. Actual native platform compilation, report execution and final PDF inspection passed; XSD validation is not claimed."
+  ],
+  "runtimeVerification": "See runtime-summary-2026-12-14-b.json: 583/583, and source-archive-summary-2026-12-14.json: independent archive build 583/583."
+}

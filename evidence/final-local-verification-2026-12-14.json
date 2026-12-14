@@ -1,0 +1,12 @@
+{
+  "scope": "final local delivery before source packaging",
+  "date": "2026-12-14",
+  "unchangedTestedSourceFiles": 405,
+  "sourceDifferences": [],
+  "localMarkdownBrokenLinks": [],
+  "postUiDemo": 10,
+  "postUiReports": 138,
+  "nativeRoundtrip": 189,
+  "status": "PASS",
+  "publication": "PENDING_USER_GITHUB_LOGIN"
+}
