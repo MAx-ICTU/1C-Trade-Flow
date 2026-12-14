@@ -1,0 +1,40 @@
+{
+  "checked": "2026-12-08",
+  "files": [
+    {
+      "file": "nk2-consolidated-20260401.html",
+      "sha256": "1DBAE2B095F78368C839F140DB1587681FD6C49B9595DC2C381C4C2BE8F3CA05",
+      "bytes": 12853299
+    },
+    {
+      "file": "nk2-consolidated-20261130.html",
+      "sha256": "AD7A8040C55D5255C8E239151F0734F80B408C434F69F2604E589451E92DBE9D",
+      "bytes": 13079047
+    },
+    {
+      "file": "nk2-redactions-20261208.json",
+      "sha256": "DD6327111D07BAA9B8D23B585F40617C796593E32F48D7AA0BEF0C8F031EDEFC",
+      "bytes": 54441
+    },
+    {
+      "file": "pp1137-consolidated-20260401.html",
+      "sha256": "98554B9BAF1CDA1F03B85A9A50071BF41EFFC656F4A14C0B87B84C2AE5CBE97D",
+      "bytes": 1024790
+    },
+    {
+      "file": "pp1137-redactions-20261208.json",
+      "sha256": "FF69A9E6C0CE5B7866C5D940677E98EDEFBCDDF67431B31D45D38541D0C19520",
+      "bytes": 6637
+    },
+    {
+      "file": "law402-consolidated-20261208.html",
+      "sha256": "FBE7CE2B5754CFB0211E39216B758A62D12BDC1BBCF5835D03179AC9FF2B03D8",
+      "bytes": 211381
+    },
+    {
+      "file": "nk1-consolidated-20261206.html",
+      "sha256": "406E789A5E43816313F50527F97E7786F19FECE3D092136FE0A82409031A7ECB",
+      "bytes": 3669757
+    }
+  ]
+}

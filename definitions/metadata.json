@@ -462,6 +462,7 @@
       "Количество: Number(18,3)",
       "Стоимость: Number(18,2)"
     ],
+    "attributes": [],
     "registerType": "Balance"
   },
   {
@@ -477,6 +478,7 @@
     "resources": [
       "Количество: Number(18,3)"
     ],
+    "attributes": [],
     "registerType": "Balance"
   },
   {
@@ -492,6 +494,7 @@
       "КоличествоОтгружено: Number(18,3)",
       "КоличествоОтменено: Number(18,3)"
     ],
+    "attributes": [],
     "registerType": "Turnovers"
   },
   {
@@ -513,6 +516,7 @@
       "НДС: Number(18,2)",
       "Себестоимость: Number(18,2)"
     ],
+    "attributes": [],
     "registerType": "Turnovers"
   },
   {
@@ -528,6 +532,7 @@
       "СуммаБезНДС: Number(18,2)",
       "НДС: Number(18,2)"
     ],
+    "attributes": [],
     "registerType": "Turnovers"
   },
   {
@@ -543,6 +548,7 @@
     "resources": [
       "Сумма: Number(18,2)"
     ],
+    "attributes": [],
     "registerType": "Balance"
   },
   {
@@ -555,6 +561,7 @@
     "resources": [
       "Сумма: Number(18,2)"
     ],
+    "attributes": [],
     "registerType": "Balance"
   },
   {
@@ -572,6 +579,11 @@
       "База: Number(18,2)",
       "НДС: Number(18,2)"
     ],
+    "attributes": [
+      "НалоговыйПериод: Date",
+      "ДополнительныйЛист: Boolean",
+      "НомерДополнительногоЛиста: Number(6,0)"
+    ],
     "registerType": "Turnovers"
   },
   {
@@ -587,6 +599,7 @@
       "Расход: Number(18,2)",
       "Налог: Number(18,2)"
     ],
+    "attributes": [],
     "registerType": "Turnovers"
   },
   {
@@ -604,6 +617,7 @@
       "СуммаАванса: Number(18,2)",
       "НДСАванса: Number(18,2)"
     ],
+    "attributes": [],
     "registerType": "Balance"
   },
   {
@@ -1364,7 +1378,9 @@
       "НомерВходящегоДокумента: String(40)",
       "ДатаВходящегоДокумента: Date",
       "МесяцЗакрытия: Date",
-      "Комментарий: String(300)"
+      "Комментарий: String(300)",
+      "НомерДокументаСогласования: String(40)",
+      "ДатаДокументаСогласования: Date"
     ],
     "tabularSections": {
       "Товары": [

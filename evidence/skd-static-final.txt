@@ -1,0 +1,10 @@
+АнализПродаж: === Validation OK: Template.xml (11 checks; XSD not checked: no schemas (/v8-xsd-fetch)) ===
+Взаиморасчеты: === Validation OK: Template.xml (11 checks; XSD not checked: no schemas (/v8-xsd-fetch)) ===
+КарточкаСчета: === Validation OK: Template.xml (12 checks; XSD not checked: no schemas (/v8-xsd-fetch)) ===
+КнигаПокупок: === Validation OK: Template.xml (11 checks; XSD not checked: no schemas (/v8-xsd-fetch)) ===
+КнигаПродаж: === Validation OK: Template.xml (12 checks; XSD not checked: no schemas (/v8-xsd-fetch)) ===
+НалогНаПрибыль: === Validation OK: Template.xml (12 checks; XSD not checked: no schemas (/v8-xsd-fetch)) ===
+ОборотноСальдоваяВедомость: === Validation OK: Template.xml (11 checks; XSD not checked: no schemas (/v8-xsd-fetch)) ===
+ОстаткиТоваров: === Validation OK: Template.xml (11 checks; XSD not checked: no schemas (/v8-xsd-fetch)) ===
+РасчетНДС: === Validation OK: Template.xml (11 checks; XSD not checked: no schemas (/v8-xsd-fetch)) ===
+РезервыИЗаказы: === Validation OK: Template.xml (11 checks; XSD not checked: no schemas (/v8-xsd-fetch)) ===

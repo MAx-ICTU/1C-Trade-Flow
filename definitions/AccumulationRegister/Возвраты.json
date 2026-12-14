@@ -11,5 +11,6 @@
     "СуммаБезНДС: Number(18,2)",
     "НДС: Number(18,2)"
   ],
+  "attributes": [],
   "registerType": "Turnovers"
 }

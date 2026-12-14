@@ -57,6 +57,23 @@
 		<field xsi:type="DataSetFieldField">
 			<dataPath>Рентабельность</dataPath>
 			<field>Рентабельность</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Рентабельность, %</v8:content>
+				</v8:item>
+			</title>
+			<appearance>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>Формат</dcscor:parameter>
+					<dcscor:value xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ЧДЦ=2</v8:content>
+						</v8:item>
+					</dcscor:value>
+				</dcscor:item>
+			</appearance>
 		</field>
 		<dataSource>ИсточникДанных1</dataSource>
 		<query>ВЫБРАТЬ П.Организация, П.Склад, П.Номенклатура, П.Контрагент, П.Договор, П.Заказ, П.Реализация,
@@ -182,20 +199,31 @@
 				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
 					<dcscor:parameter>НачалоПериода</dcscor:parameter>
 					<dcscor:value xsi:type="xs:dateTime">2026-01-01T00:00:00</dcscor:value>
-					<dcsset:userSettingID>ef6935bc-5738-4a7e-be8e-86ef6606a0e4</dcsset:userSettingID>
+					<dcsset:userSettingID>a067434a-4bf3-4076-a091-6f7e027d8551</dcsset:userSettingID>
 				</dcscor:item>
 				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
 					<dcscor:parameter>КонецПериода</dcscor:parameter>
 					<dcscor:value xsi:type="xs:dateTime">2026-12-31T23:59:59</dcscor:value>
-					<dcsset:userSettingID>81221f1f-6e39-4b1c-b3d4-c5e4c7ba57a1</dcsset:userSettingID>
+					<dcsset:userSettingID>75183242-5643-473c-a99f-52da32daf629</dcsset:userSettingID>
 				</dcscor:item>
 				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
 					<dcscor:use>false</dcscor:use>
 					<dcscor:parameter>Организация</dcscor:parameter>
 					<dcscor:value xsi:nil="true"/>
-					<dcsset:userSettingID>9c866a55-b47a-4111-9c91-ec6f9926fcba</dcsset:userSettingID>
+					<dcsset:userSettingID>67bfe832-6acd-4a54-92ab-5cbabb2de662</dcsset:userSettingID>
 				</dcscor:item>
 			</dcsset:dataParameters>
+			<dcsset:outputParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>Заголовок</dcscor:parameter>
+					<dcscor:value xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Анализ продаж</v8:content>
+						</v8:item>
+					</dcscor:value>
+				</dcscor:item>
+			</dcsset:outputParameters>
 			<dcsset:item xsi:type="dcsset:StructureItemGroup">
 				<dcsset:groupItems>
 					<dcsset:item xsi:type="dcsset:GroupItemField">

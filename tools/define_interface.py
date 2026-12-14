@@ -31,6 +31,7 @@ for obj in objects:
         if name in money:basic += [field('БанковскийСчет'),field('ВидОперации'),field('Сумма')]
         if name=='ЗакрытиеПериода':basic += [field('МесяцЗакрытия')]
         if name in invoices:basic += [field('НомерВходящегоДокумента'),field('ДатаВходящегоДокумента'),dict(check='УсловияВычетаВыполнены',path='Объект.УсловияВычетаВыполнены')]
+        if name=='СчетФактураКорректировочный':basic += [field('НомерДокументаСогласования'),field('ДатаДокументаСогласования')]
         elements=[dict(group='horizontalIfPossible',name='ГруппаШапка',children=basic)]
         for section,columns in obj.get('tabularSections',{}).items():
             if name in invoices and section=='Товары':continue

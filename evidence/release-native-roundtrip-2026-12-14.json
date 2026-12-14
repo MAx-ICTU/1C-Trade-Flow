@@ -1,0 +1,952 @@
+{
+  "checks": [
+    {
+      "path": "Configuration.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "AccountingRegisters/Хозрасчетный.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "AccumulationRegisters/Возвраты.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "AccumulationRegisters/ДенежныеСредства.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "AccumulationRegisters/ИсполнениеЗаказов.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "AccumulationRegisters/НалоговыйУчет.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "AccumulationRegisters/НДС.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "AccumulationRegisters/Продажи.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "AccumulationRegisters/РаспределениеОплат.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "AccumulationRegisters/Расчеты.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "AccumulationRegisters/Резервы.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "AccumulationRegisters/ТоварыНаСкладах.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Catalogs/БанковскиеСчета.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Catalogs/Договоры.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Catalogs/ЕдиницыИзмерения.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Catalogs/Контрагенты.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Catalogs/Номенклатура.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Catalogs/Организации.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Catalogs/Склады.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Catalogs/БанковскиеСчета/Forms/ФормаЭлемента.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Catalogs/Договоры/Forms/ФормаЭлемента.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Catalogs/ЕдиницыИзмерения/Forms/ФормаЭлемента.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Catalogs/Контрагенты/Forms/ФормаЭлемента.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Catalogs/Номенклатура/Forms/ФормаЭлемента.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Catalogs/Организации/Forms/ФормаЭлемента.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Catalogs/Склады/Forms/ФормаЭлемента.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "ChartsOfAccounts/Хозрасчетный.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "ChartsOfCharacteristicTypes/ВидыСубконто.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "CommonModules/БухгалтерскийУчет.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "CommonModules/ЗаполнениеДемо.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "CommonModules/ЗащитаЗаписи.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "CommonModules/НалоговыйУчетТорговли.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "CommonModules/ПечатьТорговыхДокументов.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "CommonModules/ТорговыеОперации.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "CommonModules/ТорговыеРасчеты.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "CommonTemplates/АктСверки.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "CommonTemplates/Возврат.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "CommonTemplates/КорректировочныйСчетФактура.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "CommonTemplates/Накладная.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "CommonTemplates/СчетНаОплату.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "CommonTemplates/СчетФактура.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "DataProcessors/РабочееМесто.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "DataProcessors/РабочееМесто/Forms/РабочийСтол.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "DefinedTypes/УчетныйДокумент.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "DocumentNumerators/СчетаФактурыПродаж.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Documents/ВводНачальныхОстатков.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Documents/ВозвратПокупателя.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Documents/ЗаказПокупателя.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Documents/ЗакрытиеПериода.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Documents/ОтменаРезерва.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Documents/ПеремещениеТоваров.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Documents/ПоступлениеДенег.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Documents/ПоступлениеТоваров.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Documents/РеализацияТоваров.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Documents/СписаниеДенег.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Documents/СчетФактураАвансовый.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Documents/СчетФактураВыданный.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Documents/СчетФактураКорректировочный.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Documents/СчетФактураПолученный.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Documents/ВводНачальныхОстатков/Forms/ФормаДокумента.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Documents/ВозвратПокупателя/Forms/ФормаДокумента.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Documents/ЗаказПокупателя/Forms/ФормаДокумента.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Documents/ЗакрытиеПериода/Forms/ФормаДокумента.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Documents/ОтменаРезерва/Forms/ФормаДокумента.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Documents/ПеремещениеТоваров/Forms/ФормаДокумента.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Documents/ПоступлениеДенег/Forms/ФормаДокумента.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Documents/ПоступлениеТоваров/Forms/ФормаДокумента.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Documents/РеализацияТоваров/Forms/ФормаДокумента.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Documents/СписаниеДенег/Forms/ФормаДокумента.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Documents/СчетФактураАвансовый/Forms/ФормаДокумента.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Documents/СчетФактураВыданный/Forms/ФормаДокумента.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Documents/СчетФактураКорректировочный/Forms/ФормаДокумента.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Documents/СчетФактураПолученный/Forms/ФормаДокумента.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Enums/ВидыНалоговыхСобытий.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Enums/ВидыНачальныхОстатков.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Enums/ВидыОперацийДенег.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Enums/ВидыСчетовФактур.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "InformationRegisters/ДемоКлючи.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "InformationRegisters/ЖурналОпераций.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "InformationRegisters/ЗависимостиДокументов.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "InformationRegisters/ЗакрытыеПериоды.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "InformationRegisters/СтавкиНалогов.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Languages/Русский.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Reports/АнализПродаж.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Reports/Взаиморасчеты.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Reports/КарточкаСчета.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Reports/КнигаПокупок.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Reports/КнигаПродаж.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Reports/НалогНаПрибыль.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Reports/ОборотноСальдоваяВедомость.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Reports/ОстаткиТоваров.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Reports/РасчетНДС.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Reports/РезервыИЗаказы.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Reports/АнализПродаж/Templates/ОсновнаяСхемаКомпоновкиДанных.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Reports/Взаиморасчеты/Templates/ОсновнаяСхемаКомпоновкиДанных.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Reports/КарточкаСчета/Templates/ОсновнаяСхемаКомпоновкиДанных.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Reports/КнигаПокупок/Templates/ОсновнаяСхемаКомпоновкиДанных.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Reports/КнигаПродаж/Templates/ОсновнаяСхемаКомпоновкиДанных.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Reports/НалогНаПрибыль/Templates/ОсновнаяСхемаКомпоновкиДанных.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Reports/ОборотноСальдоваяВедомость/Templates/ОсновнаяСхемаКомпоновкиДанных.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Reports/ОстаткиТоваров/Templates/ОсновнаяСхемаКомпоновкиДанных.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Reports/РасчетНДС/Templates/ОсновнаяСхемаКомпоновкиДанных.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Reports/РезервыИЗаказы/Templates/ОсновнаяСхемаКомпоновкиДанных.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Roles/Бухгалтер.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Roles/Кладовщик.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Roles/ОператорПродаж.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Roles/ПолныеПрава.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Roles/Просмотр.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Subsystems/Настройки.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Subsystems/Продажи.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Subsystems/РегламентированныйУчет.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Subsystems/Склад.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Subsystems/Финансы.xml",
+      "check": "metadata-identity",
+      "passed": true
+    },
+    {
+      "path": "Catalogs/БанковскиеСчета/Ext/ObjectModule.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "Catalogs/БанковскиеСчета/Forms/ФормаЭлемента/Ext/Form/Module.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "Catalogs/Договоры/Ext/ObjectModule.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "Catalogs/Договоры/Forms/ФормаЭлемента/Ext/Form/Module.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "Catalogs/ЕдиницыИзмерения/Ext/ObjectModule.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "Catalogs/ЕдиницыИзмерения/Forms/ФормаЭлемента/Ext/Form/Module.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "Catalogs/Контрагенты/Ext/ObjectModule.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "Catalogs/Контрагенты/Forms/ФормаЭлемента/Ext/Form/Module.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "Catalogs/Номенклатура/Ext/ObjectModule.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "Catalogs/Номенклатура/Forms/ФормаЭлемента/Ext/Form/Module.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "Catalogs/Организации/Ext/ObjectModule.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "Catalogs/Организации/Forms/ФормаЭлемента/Ext/Form/Module.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "Catalogs/Склады/Ext/ObjectModule.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "Catalogs/Склады/Forms/ФормаЭлемента/Ext/Form/Module.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "CommonModules/БухгалтерскийУчет/Ext/Module.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "CommonModules/ЗаполнениеДемо/Ext/Module.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "CommonModules/ЗащитаЗаписи/Ext/Module.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "CommonModules/НалоговыйУчетТорговли/Ext/Module.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "CommonModules/ПечатьТорговыхДокументов/Ext/Module.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "CommonModules/ТорговыеОперации/Ext/Module.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "CommonModules/ТорговыеРасчеты/Ext/Module.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "DataProcessors/РабочееМесто/Forms/РабочийСтол/Ext/Form/Module.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "Documents/ВводНачальныхОстатков/Ext/ObjectModule.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "Documents/ВводНачальныхОстатков/Forms/ФормаДокумента/Ext/Form/Module.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "Documents/ВозвратПокупателя/Ext/ObjectModule.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "Documents/ВозвратПокупателя/Forms/ФормаДокумента/Ext/Form/Module.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "Documents/ЗаказПокупателя/Ext/ObjectModule.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "Documents/ЗаказПокупателя/Forms/ФормаДокумента/Ext/Form/Module.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "Documents/ЗакрытиеПериода/Ext/ObjectModule.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "Documents/ЗакрытиеПериода/Forms/ФормаДокумента/Ext/Form/Module.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "Documents/ОтменаРезерва/Ext/ObjectModule.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "Documents/ОтменаРезерва/Forms/ФормаДокумента/Ext/Form/Module.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "Documents/ПеремещениеТоваров/Ext/ObjectModule.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "Documents/ПеремещениеТоваров/Forms/ФормаДокумента/Ext/Form/Module.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "Documents/ПоступлениеДенег/Ext/ObjectModule.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "Documents/ПоступлениеДенег/Forms/ФормаДокумента/Ext/Form/Module.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "Documents/ПоступлениеТоваров/Ext/ObjectModule.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "Documents/ПоступлениеТоваров/Forms/ФормаДокумента/Ext/Form/Module.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "Documents/РеализацияТоваров/Ext/ObjectModule.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "Documents/РеализацияТоваров/Forms/ФормаДокумента/Ext/Form/Module.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "Documents/СписаниеДенег/Ext/ObjectModule.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "Documents/СписаниеДенег/Forms/ФормаДокумента/Ext/Form/Module.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "Documents/СчетФактураАвансовый/Ext/ObjectModule.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "Documents/СчетФактураАвансовый/Forms/ФормаДокумента/Ext/Form/Module.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "Documents/СчетФактураВыданный/Ext/ObjectModule.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "Documents/СчетФактураВыданный/Forms/ФормаДокумента/Ext/Form/Module.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "Documents/СчетФактураКорректировочный/Ext/ObjectModule.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "Documents/СчетФактураКорректировочный/Forms/ФормаДокумента/Ext/Form/Module.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "Documents/СчетФактураПолученный/Ext/ObjectModule.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "Documents/СчетФактураПолученный/Forms/ФормаДокумента/Ext/Form/Module.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "Reports/АнализПродаж/Ext/ObjectModule.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "Reports/Взаиморасчеты/Ext/ObjectModule.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "Reports/КарточкаСчета/Ext/ObjectModule.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "Reports/КнигаПокупок/Ext/ObjectModule.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "Reports/КнигаПродаж/Ext/ObjectModule.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "Reports/НалогНаПрибыль/Ext/ObjectModule.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "Reports/ОборотноСальдоваяВедомость/Ext/ObjectModule.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "Reports/ОстаткиТоваров/Ext/ObjectModule.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "Reports/РасчетНДС/Ext/ObjectModule.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "Reports/РезервыИЗаказы/Ext/ObjectModule.bsl",
+      "check": "module-content",
+      "passed": true
+    },
+    {
+      "path": "Reports/АнализПродаж/Templates/ОсновнаяСхемаКомпоновкиДанных/Ext/Template.xml",
+      "check": "template-present",
+      "passed": true
+    },
+    {
+      "path": "Reports/Взаиморасчеты/Templates/ОсновнаяСхемаКомпоновкиДанных/Ext/Template.xml",
+      "check": "template-present",
+      "passed": true
+    },
+    {
+      "path": "Reports/КарточкаСчета/Templates/ОсновнаяСхемаКомпоновкиДанных/Ext/Template.xml",
+      "check": "template-present",
+      "passed": true
+    },
+    {
+      "path": "Reports/КнигаПокупок/Templates/ОсновнаяСхемаКомпоновкиДанных/Ext/Template.xml",
+      "check": "template-present",
+      "passed": true
+    },
+    {
+      "path": "Reports/КнигаПродаж/Templates/ОсновнаяСхемаКомпоновкиДанных/Ext/Template.xml",
+      "check": "template-present",
+      "passed": true
+    },
+    {
+      "path": "Reports/НалогНаПрибыль/Templates/ОсновнаяСхемаКомпоновкиДанных/Ext/Template.xml",
+      "check": "template-present",
+      "passed": true
+    },
+    {
+      "path": "Reports/ОборотноСальдоваяВедомость/Templates/ОсновнаяСхемаКомпоновкиДанных/Ext/Template.xml",
+      "check": "template-present",
+      "passed": true
+    },
+    {
+      "path": "Reports/ОстаткиТоваров/Templates/ОсновнаяСхемаКомпоновкиДанных/Ext/Template.xml",
+      "check": "template-present",
+      "passed": true
+    },
+    {
+      "path": "Reports/РасчетНДС/Templates/ОсновнаяСхемаКомпоновкиДанных/Ext/Template.xml",
+      "check": "template-present",
+      "passed": true
+    },
+    {
+      "path": "Reports/РезервыИЗаказы/Templates/ОсновнаяСхемаКомпоновкиДанных/Ext/Template.xml",
+      "check": "template-present",
+      "passed": true
+    },
+    {
+      "path": "CommonTemplates/АктСверки/Ext/Template.xml",
+      "check": "template-present",
+      "passed": true
+    },
+    {
+      "path": "CommonTemplates/Возврат/Ext/Template.xml",
+      "check": "template-present",
+      "passed": true
+    },
+    {
+      "path": "CommonTemplates/КорректировочныйСчетФактура/Ext/Template.xml",
+      "check": "template-present",
+      "passed": true
+    },
+    {
+      "path": "CommonTemplates/Накладная/Ext/Template.xml",
+      "check": "template-present",
+      "passed": true
+    },
+    {
+      "path": "CommonTemplates/СчетНаОплату/Ext/Template.xml",
+      "check": "template-present",
+      "passed": true
+    },
+    {
+      "path": "CommonTemplates/СчетФактура/Ext/Template.xml",
+      "check": "template-present",
+      "passed": true
+    }
+  ],
+  "total": 189,
+  "failed": 0,
+  "schema": "trade-flow-roundtrip-v1"
+}

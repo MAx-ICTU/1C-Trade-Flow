@@ -1,0 +1,165 @@
+{
+    "schema":  "trade-flow-orchestration-v1",
+    "startedUtc":  "2026-12-13T21:01:55.4486544Z",
+    "finishedUtc":  "2026-12-13T21:02:42.6456055Z",
+    "platformVersion":  "8.3.27.2342",
+    "epfModuleSha256":  "2B7DB6A1A1D77AA6AB6323C9F60A1CC61CBBE90157ED3131E55913207D9EF41D",
+    "epfBinarySha256":  "E793362D691B2E865B8BD2C71A2D7B137D301B43F41BFD28F2C5D3BE9A083711",
+    "snapshotSha256":  "AC7FC0CC5B4F6C0ECA2C304034F7A39F1681EED58A854558907B74FC2D20EC8D",
+    "sourceFingerprint":  "2BCE956B96D4DE1F49CC3AAA6648C30B400E82673A3B106040FF3CEB00F32A39",
+    "sourceFingerprintAfter":  "2BCE956B96D4DE1F49CC3AAA6648C30B400E82673A3B106040FF3CEB00F32A39",
+    "sourceManifest":  "source-fingerprint.json",
+    "sourceFiles":  404,
+    "complete":  true,
+    "failedStages":  0,
+    "assertions":  477,
+    "failedAssertions":  0,
+    "error":  null,
+    "stages":  [
+                   {
+                       "name":  "build",
+                       "status":  "PASS",
+                       "checks":  0,
+                       "failed":  0,
+                       "detail":  "",
+                       "utc":  "2026-12-13T21:02:01.7292577Z"
+                   },
+                   {
+                       "name":  "compile-epf",
+                       "status":  "PASS",
+                       "checks":  0,
+                       "failed":  0,
+                       "detail":  "",
+                       "utc":  "2026-12-13T21:02:06.4168650Z"
+                   },
+                   {
+                       "name":  "create-demo",
+                       "status":  "PASS",
+                       "checks":  1,
+                       "failed":  0,
+                       "detail":  "create-demo.json",
+                       "utc":  "2026-12-13T21:02:09.3285763Z"
+                   },
+                   {
+                       "name":  "verify-demo",
+                       "status":  "PASS",
+                       "checks":  10,
+                       "failed":  0,
+                       "detail":  "verify-demo.json",
+                       "utc":  "2026-12-13T21:02:11.3685402Z"
+                   },
+                   {
+                       "name":  "snapshot",
+                       "status":  "PASS",
+                       "checks":  0,
+                       "failed":  0,
+                       "detail":  "",
+                       "utc":  "2026-12-13T21:02:12.4889463Z"
+                   },
+                   {
+                       "name":  "suite",
+                       "status":  "PASS",
+                       "checks":  389,
+                       "failed":  0,
+                       "detail":  "suite.json",
+                       "utc":  "2026-12-13T21:02:19.6248042Z"
+                   },
+                   {
+                       "name":  "clone-race",
+                       "status":  "PASS",
+                       "checks":  0,
+                       "failed":  0,
+                       "detail":  "",
+                       "utc":  "2026-12-13T21:02:20.6129184Z"
+                   },
+                   {
+                       "name":  "race-prepare",
+                       "status":  "PASS",
+                       "checks":  1,
+                       "failed":  0,
+                       "detail":  "prepared.json",
+                       "utc":  "2026-12-13T21:02:22.7246803Z"
+                   },
+                   {
+                       "name":  "race-A",
+                       "status":  "PASS",
+                       "checks":  0,
+                       "failed":  0,
+                       "detail":  "participantReturn=1; accepted only together with race-verify",
+                       "utc":  "2026-12-13T21:02:26.2087113Z"
+                   },
+                   {
+                       "name":  "race-B",
+                       "status":  "PASS",
+                       "checks":  0,
+                       "failed":  0,
+                       "detail":  "participantReturn=0; accepted only together with race-verify",
+                       "utc":  "2026-12-13T21:02:26.2102536Z"
+                   },
+                   {
+                       "name":  "race-verify",
+                       "status":  "PASS",
+                       "checks":  4,
+                       "failed":  0,
+                       "detail":  "protocol.json",
+                       "utc":  "2026-12-13T21:02:28.2351941Z"
+                   },
+                   {
+                       "name":  "clone-roles",
+                       "status":  "PASS",
+                       "checks":  0,
+                       "failed":  0,
+                       "detail":  "",
+                       "utc":  "2026-12-13T21:02:29.2283064Z"
+                   },
+                   {
+                       "name":  "roles-prepare",
+                       "status":  "PASS",
+                       "checks":  5,
+                       "failed":  0,
+                       "detail":  "roles-prepare.json",
+                       "utc":  "2026-12-13T21:02:31.2844232Z"
+                   },
+                   {
+                       "name":  "role-1",
+                       "status":  "PASS",
+                       "checks":  15,
+                       "failed":  0,
+                       "detail":  "role-1.json",
+                       "utc":  "2026-12-13T21:02:33.6128617Z"
+                   },
+                   {
+                       "name":  "role-2",
+                       "status":  "PASS",
+                       "checks":  15,
+                       "failed":  0,
+                       "detail":  "role-2.json",
+                       "utc":  "2026-12-13T21:02:35.7865337Z"
+                   },
+                   {
+                       "name":  "role-3",
+                       "status":  "PASS",
+                       "checks":  15,
+                       "failed":  0,
+                       "detail":  "role-3.json",
+                       "utc":  "2026-12-13T21:02:37.9150049Z"
+                   },
+                   {
+                       "name":  "role-4",
+                       "status":  "PASS",
+                       "checks":  15,
+                       "failed":  0,
+                       "detail":  "role-4.json",
+                       "utc":  "2026-12-13T21:02:40.3059318Z"
+                   },
+                   {
+                       "name":  "role-5",
+                       "status":  "PASS",
+                       "checks":  7,
+                       "failed":  0,
+                       "detail":  "role-5.json",
+                       "utc":  "2026-12-13T21:02:42.2830837Z"
+                   }
+               ],
+    "limitations":  "Programmatic checks do not replace visual print review or the open normative E2 gate."
+}

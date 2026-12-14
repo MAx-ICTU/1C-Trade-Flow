@@ -1,0 +1,1 @@
+﻿=== Validation OK: Template.xml (12 checks; XSD not checked: no schemas (/v8-xsd-fetch)) ===

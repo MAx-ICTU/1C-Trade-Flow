@@ -11,5 +11,6 @@
   "resources": [
     "Сумма: Number(18,2)"
   ],
+  "attributes": [],
   "registerType": "Balance"
 }

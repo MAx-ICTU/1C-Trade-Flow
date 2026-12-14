@@ -20,65 +20,64 @@
 		<columnsItem>
 			<index>1</index>
 			<column>
-				<formatIndex>2</formatIndex>
+				<formatIndex>1</formatIndex>
 			</column>
 		</columnsItem>
 		<columnsItem>
 			<index>2</index>
 			<column>
-				<formatIndex>3</formatIndex>
+				<formatIndex>2</formatIndex>
 			</column>
 		</columnsItem>
 		<columnsItem>
 			<index>3</index>
 			<column>
-				<formatIndex>3</formatIndex>
+				<formatIndex>2</formatIndex>
 			</column>
 		</columnsItem>
 		<columnsItem>
 			<index>4</index>
 			<column>
-				<formatIndex>4</formatIndex>
+				<formatIndex>2</formatIndex>
 			</column>
 		</columnsItem>
 		<columnsItem>
 			<index>5</index>
 			<column>
-				<formatIndex>5</formatIndex>
+				<formatIndex>2</formatIndex>
 			</column>
 		</columnsItem>
 		<columnsItem>
 			<index>6</index>
 			<column>
-				<formatIndex>6</formatIndex>
+				<formatIndex>3</formatIndex>
 			</column>
 		</columnsItem>
 		<columnsItem>
 			<index>7</index>
 			<column>
-				<formatIndex>7</formatIndex>
+				<formatIndex>3</formatIndex>
 			</column>
 		</columnsItem>
 		<columnsItem>
 			<index>8</index>
 			<column>
-				<formatIndex>7</formatIndex>
+				<formatIndex>3</formatIndex>
 			</column>
 		</columnsItem>
 		<columnsItem>
 			<index>9</index>
 			<column>
-				<formatIndex>7</formatIndex>
+				<formatIndex>3</formatIndex>
 			</column>
 		</columnsItem>
 	</columns>
 	<rowsItem>
 		<index>0</index>
 		<row>
-			<formatIndex>8</formatIndex>
 			<c>
 				<c>
-					<f>9</f>
+					<f>4</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -92,10 +91,9 @@
 	<rowsItem>
 		<index>1</index>
 		<row>
-			<formatIndex>10</formatIndex>
 			<c>
 				<c>
-					<f>11</f>
+					<f>5</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -109,10 +107,9 @@
 	<rowsItem>
 		<index>2</index>
 		<row>
-			<formatIndex>10</formatIndex>
 			<c>
 				<c>
-					<f>11</f>
+					<f>5</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -126,10 +123,10 @@
 	<rowsItem>
 		<index>3</index>
 		<row>
-			<formatIndex>12</formatIndex>
+			<formatIndex>6</formatIndex>
 			<c>
 				<c>
-					<f>13</f>
+					<f>6</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -141,7 +138,7 @@
 			<c>
 				<i>2</i>
 				<c>
-					<f>13</f>
+					<f>6</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -153,7 +150,7 @@
 			<c>
 				<i>6</i>
 				<c>
-					<f>13</f>
+					<f>6</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -165,7 +162,7 @@
 			<c>
 				<i>8</i>
 				<c>
-					<f>13</f>
+					<f>6</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -179,31 +176,31 @@
 	<rowsItem>
 		<index>4</index>
 		<row>
-			<formatIndex>14</formatIndex>
+			<formatIndex>7</formatIndex>
 			<c>
 				<c>
-					<f>15</f>
+					<f>8</f>
 					<parameter>Дата</parameter>
 				</c>
 			</c>
 			<c>
 				<i>2</i>
 				<c>
-					<f>15</f>
+					<f>8</f>
 					<parameter>Документ</parameter>
 				</c>
 			</c>
 			<c>
 				<i>6</i>
 				<c>
-					<f>16</f>
+					<f>9</f>
 					<parameter>Дебет</parameter>
 				</c>
 			</c>
 			<c>
 				<i>8</i>
 				<c>
-					<f>16</f>
+					<f>9</f>
 					<parameter>Кредит</parameter>
 				</c>
 			</c>
@@ -212,10 +209,9 @@
 	<rowsItem>
 		<index>5</index>
 		<row>
-			<formatIndex>17</formatIndex>
 			<c>
 				<c>
-					<f>18</f>
+					<f>10</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -229,10 +225,9 @@
 	<rowsItem>
 		<index>6</index>
 		<row>
-			<formatIndex>10</formatIndex>
 			<c>
 				<c>
-					<f>11</f>
+					<f>5</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -246,10 +241,9 @@
 	<rowsItem>
 		<index>7</index>
 		<row>
-			<formatIndex>10</formatIndex>
 			<c>
 				<c>
-					<f>11</f>
+					<f>5</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -263,10 +257,9 @@
 	<rowsItem>
 		<index>8</index>
 		<row>
-			<formatIndex>10</formatIndex>
 			<c>
 				<c>
-					<f>11</f>
+					<f>5</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -278,7 +271,7 @@
 		</row>
 	</rowsItem>
 	<centerFooter>
-		<f>19</f>
+		<f>12</f>
 		<tl>
 			<v8:item>
 				<v8:lang>ru</v8:lang>
@@ -287,15 +280,16 @@
 		</tl>
 	</centerFooter>
 	<templateMode>true</templateMode>
-	<defaultFormatIndex>7</defaultFormatIndex>
+	<defaultFormatIndex>11</defaultFormatIndex>
 	<height>9</height>
 	<vgRows>9</vgRows>
 	<printSettings>
 		<pageOrientation>Landscape</pageOrientation>
 		<topMargin>500</topMargin>
 		<leftMargin>500</leftMargin>
-		<bottomMargin>500</bottomMargin>
+		<bottomMargin>1200</bottomMargin>
 		<rightMargin>500</rightMargin>
+		<footerSize>800</footerSize>
 		<fitToPage>true</fitToPage>
 	</printSettings>
 	<merge>
@@ -426,39 +420,22 @@
 	<line width="1" gap="false">
 		<v8ui:style xsi:type="v8ui:SpreadsheetDocumentCellLineType">Solid</v8ui:style>
 	</line>
+	<font faceName="Arial" height="9" bold="false" italic="false" underline="false" strikeout="false" kind="Absolute" scale="100"/>
 	<font faceName="Arial" height="9" bold="true" italic="false" underline="false" strikeout="false" kind="Absolute" scale="100"/>
-	<font faceName="Arial" height="14" bold="true" italic="false" underline="false" strikeout="false" kind="Absolute" scale="100"/>
-	<format>
-		<width>28</width>
-	</format>
-	<format>
-		<width>284</width>
-	</format>
-	<format>
-		<width>43</width>
-	</format>
-	<format>
-		<width>57</width>
-	</format>
+	<font faceName="Arial" height="12" bold="true" italic="false" underline="false" strikeout="false" kind="Absolute" scale="100"/>
 	<format>
 		<width>64</width>
 	</format>
 	<format>
-		<width>50</width>
+		<width>156</width>
 	</format>
 	<format>
-		<width>71</width>
+		<width>106</width>
 	</format>
 	<format>
-		<height>26</height>
-	</format>
-	<format>
-		<font>1</font>
+		<font>2</font>
 		<textPlacement>Wrap</textPlacement>
 		<fillType>Template</fillType>
-	</format>
-	<format>
-		<height>20</height>
 	</format>
 	<format>
 		<verticalAlignment>Top</verticalAlignment>
@@ -466,15 +443,7 @@
 		<fillType>Template</fillType>
 	</format>
 	<format>
-		<font>0</font>
-		<border>0</border>
-		<height>32</height>
-		<horizontalAlignment>Center</horizontalAlignment>
-		<verticalAlignment>Center</verticalAlignment>
-		<textPlacement>Wrap</textPlacement>
-	</format>
-	<format>
-		<font>0</font>
+		<font>1</font>
 		<border>0</border>
 		<horizontalAlignment>Center</horizontalAlignment>
 		<verticalAlignment>Center</verticalAlignment>
@@ -494,6 +463,8 @@
 	<format>
 		<border>0</border>
 		<horizontalAlignment>Right</horizontalAlignment>
+		<verticalAlignment>Top</verticalAlignment>
+		<textPlacement>Block</textPlacement>
 		<fillType>Parameter</fillType>
 		<format>
 			<v8:item>
@@ -503,10 +474,7 @@
 		</format>
 	</format>
 	<format>
-		<height>24</height>
-	</format>
-	<format>
-		<font>0</font>
+		<font>1</font>
 		<topBorder>0</topBorder>
 		<horizontalAlignment>Right</horizontalAlignment>
 		<fillType>Template</fillType>
@@ -518,7 +486,12 @@
 		</format>
 	</format>
 	<format>
+		<width>71</width>
+	</format>
+	<format>
+		<font>0</font>
 		<height>1</height>
 		<width>1</width>
+		<verticalAlignment>Center</verticalAlignment>
 	</format>
 </document>

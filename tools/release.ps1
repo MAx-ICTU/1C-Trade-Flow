@@ -57,6 +57,10 @@ Invoke-Profile 'db-create' @{V8Path=$exe;InfoBasePath=$restore;UseTemplate=$dt}
 & (Join-Path $PSScriptRoot 'check.ps1') -V8Path $exe -InfoBasePath $restore -LogFile (Join-Path $protocols 'check.txt') *> (Join-Path $protocols 'check-wrapper.txt')
 Verify-Protocol 'restored-demo' 'ПроверитьДемо'
 Verify-Protocol 'restored-reports' 'ПроверитьОтчетыИПечать'
+$nativeDump=Join-Path $run 'release-native-xml'
+if(Test-Path -LiteralPath $nativeDump){throw 'Native dump directory unexpectedly exists.'}
+Invoke-Profile 'db-dump-xml' @{V8Path=$exe;InfoBasePath=$restore;ConfigDir=$nativeDump;Mode='Full'}
+& (Join-Path $PSScriptRoot 'check-roundtrip.ps1') -SourceDirectory (Join-Path $projectRoot 'src') -DumpDirectory $nativeDump -OutputFile (Join-Path $protocols 'native-roundtrip.json') *> (Join-Path $protocols 'native-roundtrip.txt')
 $cf=Join-Path $destination 'TradeFlow.cf'
 Invoke-Profile 'db-dump-cf' @{V8Path=$exe;InfoBasePath=$restore;OutputFile=$cf}
 if(-not (Test-Path -LiteralPath $cf) -or (Get-Item -LiteralPath $cf).Length -eq 0){throw 'CF postcondition failed.'}
@@ -71,7 +75,7 @@ foreach($file in Get-ChildItem -LiteralPath $protocols -File){
 $manifest=[ordered]@{
     schema='trade-flow-release-v1';createdUtc=[DateTime]::UtcNow.ToString('o')
     platformVersion=(Get-Item -LiteralPath $exe).VersionInfo.FileVersion
-    restoredExactDt=$true;demoVerified=$true;reportsVerified=$true
+    restoredExactDt=$true;demoVerified=$true;reportsVerified=$true;nativeRoundtripVerified=$true
     snapshotSha256=$summary.snapshotSha256;epfBinarySha256=$summary.epfBinarySha256
     assertions=$summary.assertions;failedAssertions=$summary.failedAssertions
     artifacts=@(@{file='TradeFlow.cf';sha256=(Get-FileHash $cf -Algorithm SHA256).Hash},@{file='TradeFlow-demo.dt';sha256=(Get-FileHash $dt -Algorithm SHA256).Hash})

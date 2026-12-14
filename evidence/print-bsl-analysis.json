@@ -1,0 +1,198 @@
+{
+  "file": "src/CommonModules/ПечатьТорговыхДокументов/Ext/Module.bsl",
+  "diagnosticsCount": 16,
+  "diagnostics": [
+    {
+      "range": {
+        "startLine": 229,
+        "startCharacter": 0,
+        "endLine": 229,
+        "endCharacter": 133
+      },
+      "severity": "Information",
+      "code": "LineLength",
+      "source": "bsl-language-server",
+      "message": "Длина строки 133 превышает максимально допустимую 120"
+    },
+    {
+      "range": {
+        "startLine": 231,
+        "startCharacter": 0,
+        "endLine": 231,
+        "endCharacter": 128
+      },
+      "severity": "Information",
+      "code": "LineLength",
+      "source": "bsl-language-server",
+      "message": "Длина строки 128 превышает максимально допустимую 120"
+    },
+    {
+      "range": {
+        "startLine": 305,
+        "startCharacter": 0,
+        "endLine": 305,
+        "endCharacter": 201
+      },
+      "severity": "Information",
+      "code": "LineLength",
+      "source": "bsl-language-server",
+      "message": "Длина строки 201 превышает максимально допустимую 120"
+    },
+    {
+      "range": {
+        "startLine": 313,
+        "startCharacter": 0,
+        "endLine": 313,
+        "endCharacter": 125
+      },
+      "severity": "Information",
+      "code": "LineLength",
+      "source": "bsl-language-server",
+      "message": "Длина строки 125 превышает максимально допустимую 120"
+    },
+    {
+      "range": {
+        "startLine": 338,
+        "startCharacter": 0,
+        "endLine": 338,
+        "endCharacter": 248
+      },
+      "severity": "Information",
+      "code": "LineLength",
+      "source": "bsl-language-server",
+      "message": "Длина строки 248 превышает максимально допустимую 120"
+    },
+    {
+      "range": {
+        "startLine": 374,
+        "startCharacter": 0,
+        "endLine": 374,
+        "endCharacter": 121
+      },
+      "severity": "Information",
+      "code": "LineLength",
+      "source": "bsl-language-server",
+      "message": "Длина строки 121 превышает максимально допустимую 120"
+    },
+    {
+      "range": {
+        "startLine": 109,
+        "startCharacter": 10,
+        "endLine": 109,
+        "endCharacter": 18
+      },
+      "severity": "Information",
+      "code": "NestedFunctionInParameters",
+      "source": "bsl-language-server",
+      "message": "Уберите инициализацию параметров метода \"Вставить\" вложенными методами"
+    },
+    {
+      "range": {
+        "startLine": 285,
+        "startCharacter": 18,
+        "endLine": 285,
+        "endCharacter": 26
+      },
+      "severity": "Information",
+      "code": "NestedFunctionInParameters",
+      "source": "bsl-language-server",
+      "message": "Уберите инициализацию параметров метода \"Вставить\" вложенными методами"
+    },
+    {
+      "range": {
+        "startLine": 19,
+        "startCharacter": 9,
+        "endLine": 21,
+        "endCharacter": 56
+      },
+      "severity": "Information",
+      "code": "IfConditionComplexity",
+      "source": "bsl-language-server",
+      "message": "Выделите условие оператора Если в отдельный метод или переменную"
+    },
+    {
+      "range": {
+        "startLine": 126,
+        "startCharacter": 23,
+        "endLine": 127,
+        "endCharacter": 103
+      },
+      "severity": "Information",
+      "code": "NumberOfValuesInStructureConstructor",
+      "source": "bsl-language-server",
+      "message": "Уменьшите количество значений свойств, передаваемых в конструктор структуры"
+    },
+    {
+      "range": {
+        "startLine": 313,
+        "startCharacter": 12,
+        "endLine": 313,
+        "endCharacter": 124
+      },
+      "severity": "Information",
+      "code": "NumberOfValuesInStructureConstructor",
+      "source": "bsl-language-server",
+      "message": "Уменьшите количество значений свойств, передаваемых в конструктор структуры"
+    },
+    {
+      "range": {
+        "startLine": 344,
+        "startCharacter": 74,
+        "endLine": 344,
+        "endCharacter": 77
+      },
+      "severity": "Information",
+      "code": "MagicNumber",
+      "source": "bsl-language-server",
+      "message": "Создайте константу с понятным названием, присвойте ей значение \"100\" и используйте эту константу вместо магического числа."
+    },
+    {
+      "range": {
+        "startLine": 21,
+        "startCharacter": 27,
+        "endLine": 21,
+        "endCharacter": 56
+      },
+      "severity": "Information",
+      "code": "DuplicateStringLiteral",
+      "source": "bsl-language-server",
+      "message": "Необходимо избавиться от многократного использования строкового литерала \"КорректировочныйСчетФактура\""
+    },
+    {
+      "range": {
+        "startLine": 20,
+        "startCharacter": 52,
+        "endLine": 20,
+        "endCharacter": 65
+      },
+      "severity": "Information",
+      "code": "DuplicateStringLiteral",
+      "source": "bsl-language-server",
+      "message": "Необходимо избавиться от многократного использования строкового литерала \"СчетФактура\""
+    },
+    {
+      "range": {
+        "startLine": 80,
+        "startCharacter": 30,
+        "endLine": 80,
+        "endCharacter": 43
+      },
+      "severity": "Information",
+      "code": "DuplicateStringLiteral",
+      "source": "bsl-language-server",
+      "message": "Необходимо избавиться от многократного использования строкового литерала \"Организация\""
+    },
+    {
+      "range": {
+        "startLine": 109,
+        "startCharacter": 51,
+        "endLine": 109,
+        "endCharacter": 66
+      },
+      "severity": "Information",
+      "code": "DuplicateStringLiteral",
+      "source": "bsl-language-server",
+      "message": "Необходимо избавиться от многократного использования строкового литерала \"ДФ=dd.MM.yyyy\""
+    }
+  ]
+}

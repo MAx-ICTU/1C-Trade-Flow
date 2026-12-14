@@ -61,6 +61,28 @@
 					<ContextMenu name="УсловияВычетаВыполненыКонтекстноеМеню" id="30"/>
 					<ExtendedTooltip name="УсловияВычетаВыполненыРасширеннаяПодсказка" id="31"/>
 				</CheckBoxField>
+				<InputField name="НомерДокументаСогласования" id="46">
+					<DataPath>Объект.НомерДокументаСогласования</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Документ согласия или уведомления №</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="НомерДокументаСогласованияКонтекстноеМеню" id="47"/>
+					<ExtendedTooltip name="НомерДокументаСогласованияРасширеннаяПодсказка" id="48"/>
+				</InputField>
+				<InputField name="ДатаДокументаСогласования" id="49">
+					<DataPath>Объект.ДатаДокументаСогласования</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дата согласия или уведомления</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ДатаДокументаСогласованияКонтекстноеМеню" id="50"/>
+					<ExtendedTooltip name="ДатаДокументаСогласованияРасширеннаяПодсказка" id="51"/>
+				</InputField>
 			</ChildItems>
 		</UsualGroup>
 		<UsualGroup name="ГруппаИтоги" id="32">

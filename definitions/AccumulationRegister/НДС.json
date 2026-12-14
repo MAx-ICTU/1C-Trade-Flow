@@ -13,5 +13,10 @@
     "База: Number(18,2)",
     "НДС: Number(18,2)"
   ],
+  "attributes": [
+    "НалоговыйПериод: Date",
+    "ДополнительныйЛист: Boolean",
+    "НомерДополнительногоЛиста: Number(6,0)"
+  ],
   "registerType": "Turnovers"
 }

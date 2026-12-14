@@ -54,7 +54,10 @@
         ],
         "dataParameters": "auto",
         "filter": [],
-        "structure": "Организация > Заказ > details"
+        "structure": "Организация > Заказ > details",
+        "outputParameters": {
+          "Заголовок": "Резервы и заказы"
+        }
       }
     }
   ]

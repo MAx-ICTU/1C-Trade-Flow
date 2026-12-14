@@ -7,3 +7,9 @@
 Исправления, выявленные пакетной загрузкой на 8.3.27: `meta-compile` объявляет `xmlns:cfg` в предопределённых данных с `TypeSet`; `cf-edit` создаёт единственный элемент `Column` для начальной страницы `OneColumn`. Эти изменения устраняют ошибки загрузки генераторного XML; UUID существующих объектов сохранены.
 
 Скрипты вызываются с явно переданной платформой и проектной базой. Путь до личного каталога навыков не требуется получателю исходников.
+
+Печатные макеты14.12.2026 сгенерированы `mxl-compile/scripts/mxl-compile.ps1` версии1.61 (из того же MIT-проекта; файл включён в поставку с UTF-8BOM). Этот генератор поддерживает позиционные ячейки, `rowspan`, колонтитулы и `printSettings` актуального DSL. Скрипт `mxl-expert/scripts/mxl-compile.ps1` версии1.0 сохранён как прежний сторонний ресурс, но для текущих `definitions/print/*.json` не применяется: его несовместимое прочтение DSL выявлено фактическим PDF-экспортом и исправлено повторной генерацией. Новую версию следует вызывать явно:
+
+```powershell
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File tools/vendor/cc-1c-skills/mxl-compile/scripts/mxl-compile.ps1 -JsonPath definitions/print/СчетФактура.json -OutputPath src/CommonTemplates/СчетФактура/Ext/Template.xml
+```

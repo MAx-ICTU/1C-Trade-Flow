@@ -1,0 +1,19 @@
+{
+  "comparison": "per protocol multiset, including repeated assertion IDs",
+  "results": [
+    {
+      "baseline": "acceptance-08-c",
+      "previousAssertions": 315,
+      "currentAssertionsInSameProtocols": 583,
+      "missingPreviousOccurrences": [],
+      "passed": true
+    },
+    {
+      "baseline": "acceptance-14-a",
+      "previousAssertions": 477,
+      "currentAssertionsInSameProtocols": 583,
+      "missingPreviousOccurrences": [],
+      "passed": true
+    }
+  ]
+}

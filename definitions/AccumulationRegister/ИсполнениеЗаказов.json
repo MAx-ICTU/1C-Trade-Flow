@@ -11,5 +11,6 @@
     "КоличествоОтгружено: Number(18,3)",
     "КоличествоОтменено: Number(18,3)"
   ],
+  "attributes": [],
   "registerType": "Turnovers"
 }

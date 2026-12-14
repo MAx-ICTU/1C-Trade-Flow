@@ -11,5 +11,6 @@
   "resources": [
     "Количество: Number(18,3)"
   ],
+  "attributes": [],
   "registerType": "Balance"
 }

@@ -10,5 +10,6 @@
     "Количество: Number(18,3)",
     "Стоимость: Number(18,2)"
   ],
+  "attributes": [],
   "registerType": "Balance"
 }

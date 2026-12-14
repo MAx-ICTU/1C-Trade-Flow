@@ -1,0 +1,81 @@
+{
+  "checked": "2026-12-13",
+  "result": "No published amendments to FSBU5/2019 affecting 2026 identified; initial clauses36,39-41 retained",
+  "files": [
+    {
+      "file": "fsbu5-publication-search-20261213.json",
+      "bytes": 1314,
+      "sha256": "CCE7458B65E811BEF83D7C826D2024A50BA40EBD7B36EBE092D4022809A05B5F"
+    },
+    {
+      "file": "fsbu-all-publications-20261213.json",
+      "bytes": 19704,
+      "sha256": "CA61626E3CAF66D16F0AE643071AE96FB9237A1718775E97379D1D015DE19D56"
+    },
+    {
+      "file": "minfin-180n-publications-20261213.json",
+      "bytes": 17029,
+      "sha256": "ED1A0D92E2651A63FE9BC09CD6E8247C3C6BA845F9CF1A5D19EA3C6675E34B38"
+    },
+    {
+      "file": "minfin-accounting-all-20261213-page1.json",
+      "bytes": 197467,
+      "sha256": "E4A186B9D3388917960807E7EDB45D2D5FDA40D88C72645C1FA240D4888D9F91"
+    },
+    {
+      "file": "minfin-standards-publications-20261213.json",
+      "bytes": 31349,
+      "sha256": "EB4B3A6E8FCBAB5581B0017E822A0BB65B9795F3F65FE7922BC1A8A76478E584"
+    },
+    {
+      "file": "publication-inventory-20261208.json",
+      "bytes": 126876,
+      "sha256": "EF721B7B75FF8EE60100621744DCCC5A9F4AE5A794FEA0DE12F175C4A1E01F51"
+    },
+    {
+      "file": "fsbu10-2026-53n-official.pdf",
+      "bytes": 846612,
+      "sha256": "6BD5A48428362F47F4362C472D12E55E60CF761E5DFC3DA4A201128CD0959856"
+    },
+    {
+      "file": "fsbu10-2026-53n-official-ocr.txt",
+      "bytes": 52295,
+      "sha256": "CE6D128D4C335A304220A1EF5E011C3D50B7A5FF728DDEDF1BEAA633E163BA94"
+    },
+    {
+      "file": "fsbu9-2025-56n-official.pdf",
+      "bytes": 1291050,
+      "sha256": "757E5593808301E2F73CF9DF6D3C9ACC3FD371CC574876FED62B75685235498E"
+    },
+    {
+      "file": "fsbu9-2025-56n-official-ocr.txt",
+      "bytes": 79329,
+      "sha256": "19702680A3589C673B3A3EC2F26E439D29758BECF3CCC8FFC9314EB655B6EFAF"
+    },
+    {
+      "file": "fsbu-5-2019-official.pdf",
+      "bytes": 939819,
+      "sha256": "55D32FFAE2CB4BD79B4F846D3A805D8B6988FD7826E2629101603C3BCAE11872"
+    },
+    {
+      "file": "minfin-normative-publications-20261213.json",
+      "bytes": 25832,
+      "sha256": "F2D2B33C61F161C8B0D36BEE7BD4CC96279D3B6CD78F46F49FCDA41F046C710C"
+    },
+    {
+      "file": "minfin-separate-publications-20261213.json",
+      "bytes": 89,
+      "sha256": "C2D2A24FECA222917884F31F3D0D63F3F8C64302ED86D1814E681BB5DE0244C1"
+    },
+    {
+      "file": "minfin-287n-2020-official.pdf",
+      "bytes": 217225,
+      "sha256": "DC641F58D00624CE4C321E27DC64D290C7E672F8D71409FEB4E4A9F4546629E2"
+    },
+    {
+      "file": "minfin-287n-2020-official-ocr.txt",
+      "bytes": 11325,
+      "sha256": "4F845516EC0E67512FA2112E14514B477C14787C195AA20DC11599B74ABC0DDD"
+    }
+  ]
+}

@@ -57,7 +57,10 @@
         ],
         "dataParameters": "auto",
         "filter": [],
-        "structure": "Организация > Счет > details"
+        "structure": "Организация > Счет > details",
+        "outputParameters": {
+          "Заголовок": "Оборотно-сальдовая ведомость"
+        }
       }
     }
   ]

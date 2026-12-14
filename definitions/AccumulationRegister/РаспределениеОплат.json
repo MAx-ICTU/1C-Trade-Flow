@@ -13,5 +13,6 @@
     "СуммаАванса: Number(18,2)",
     "НДСАванса: Number(18,2)"
   ],
+  "attributes": [],
   "registerType": "Balance"
 }

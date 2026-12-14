@@ -55,6 +55,12 @@
 		<field xsi:type="DataSetFieldField">
 			<dataPath>Контрагент</dataPath>
 			<field>Контрагент</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>9. Наименование продавца</v8:content>
+				</v8:item>
+			</title>
 		</field>
 		<field xsi:type="DataSetFieldField">
 			<dataPath>ИННКонтрагента</dataPath>
@@ -96,7 +102,7 @@
 			<title xsi:type="v8:LocalStringType">
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>16. НДС, принимаемый к вычету</v8:content>
+					<v8:content>15. Сумма НДС к вычету</v8:content>
 				</v8:item>
 			</title>
 		</field>
@@ -106,13 +112,19 @@
 			<title xsi:type="v8:LocalStringType">
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>15. Стоимость покупок с НДС</v8:content>
+					<v8:content>14. Стоимость покупок с НДС</v8:content>
 				</v8:item>
 			</title>
 		</field>
 		<field xsi:type="DataSetFieldField">
 			<dataPath>Валюта</dataPath>
 			<field>Валюта</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>13. Наименование и код валюты</v8:content>
+				</v8:item>
+			</title>
 		</field>
 		<field xsi:type="DataSetFieldField">
 			<dataPath>ИсправлениеСФ</dataPath>
@@ -120,7 +132,7 @@
 			<title xsi:type="v8:LocalStringType">
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>4. Исправление счёта-фактуры</v8:content>
+					<v8:content>4. Номер и дата исправления счета-фактуры</v8:content>
 				</v8:item>
 			</title>
 		</field>
@@ -130,17 +142,29 @@
 			<title xsi:type="v8:LocalStringType">
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>6. Исправление корректировочного счёта-фактуры</v8:content>
+					<v8:content>6. Номер и дата исправления корректировочного счета-фактуры</v8:content>
 				</v8:item>
 			</title>
 		</field>
 		<field xsi:type="DataSetFieldField">
 			<dataPath>Посредник</dataPath>
 			<field>Посредник</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>11. Наименование посредника</v8:content>
+				</v8:item>
+			</title>
 		</field>
 		<field xsi:type="DataSetFieldField">
 			<dataPath>ИННКПППосредника</dataPath>
 			<field>ИННКПППосредника</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>12. ИНН/КПП посредника</v8:content>
+				</v8:item>
+			</title>
 		</field>
 		<field xsi:type="DataSetFieldField">
 			<dataPath>КодВидаТовара</dataPath>
@@ -149,18 +173,42 @@
 		<field xsi:type="DataSetFieldField">
 			<dataPath>ДекларацияТовара</dataPath>
 			<field>ДекларацияТовара</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>16. Регистрационный номер декларации / партии прослеживаемого товара</v8:content>
+				</v8:item>
+			</title>
 		</field>
 		<field xsi:type="DataSetFieldField">
 			<dataPath>КодЕдиницыПрослеживаемости</dataPath>
 			<field>КодЕдиницыПрослеживаемости</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>17. Код количественной единицы прослеживаемости</v8:content>
+				</v8:item>
+			</title>
 		</field>
 		<field xsi:type="DataSetFieldField">
 			<dataPath>КоличествоПрослеживаемости</dataPath>
 			<field>КоличествоПрослеживаемости</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>18. Количество прослеживаемого товара</v8:content>
+				</v8:item>
+			</title>
 		</field>
 		<field xsi:type="DataSetFieldField">
 			<dataPath>СтоимостьПрослеживаемости</dataPath>
 			<field>СтоимостьПрослеживаемости</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>19. Стоимость прослеживаемого товара без НДС</v8:content>
+				</v8:item>
+			</title>
 		</field>
 		<field xsi:type="DataSetFieldField">
 			<dataPath>ВидСобытия</dataPath>
@@ -192,9 +240,25 @@
 			<title xsi:type="v8:LocalStringType">
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>8. Дата принятия на учёт</v8:content>
+					<v8:content>8. Дата принятия на учет</v8:content>
 				</v8:item>
 			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>НомерОплаты</dataPath>
+			<field>НомерОплаты</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДатаОплаты</dataPath>
+			<field>ДатаОплаты</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>НомерОтгрузочногоСФ</dataPath>
+			<field>НомерОтгрузочногоСФ</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДатаОтгрузочногоСФ</dataPath>
+			<field>ДатаОтгрузочногоСФ</field>
 		</field>
 		<dataSource>ИсточникДанных1</dataSource>
 		<query>ВЫБРАТЬ С.Ссылка КАК СчетФактура, ВЫБОР КОГДА С.НомерВходящегоДокумента &lt;&gt; "" ТОГДА С.НомерВходящегоДокумента ИНАЧЕ С.Номер КОНЕЦ КАК НомерСФ, ВЫБОР КОГДА С.ДатаВходящегоДокумента &lt;&gt; ДАТАВРЕМЯ(1,1,1) ТОГДА С.ДатаВходящегоДокумента ИНАЧЕ С.Дата КОНЕЦ КАК ДатаСФ,
@@ -238,9 +302,11 @@
 КОГДА Н.ВидСобытия="КнигаПокупокВозврат"
 ТОГДА ВЫРАЗИТЬ(Н.Основание КАК Документ.ВозвратПокупателя).Дата ИНАЧЕ NULL КОНЕЦ КАК ДатаПринятияНаУчет,
 ВЫБОР КОГДА Н.ВидСобытия="КнигаПокупокВходной" ТОГДА С.Контрагент ИНАЧЕ Н.Организация КОНЕЦ КАК Контрагент, ВЫБОР КОГДА Н.ВидСобытия="КнигаПокупокВходной" ТОГДА С.ИННКонтрагента ИНАЧЕ Н.Организация.ИНН КОНЕЦ КАК ИННКонтрагента, ВЫБОР КОГДА Н.ВидСобытия="КнигаПокупокВходной" ТОГДА С.КППКонтрагента ИНАЧЕ Н.Организация.КПП КОНЕЦ КАК КППКонтрагента,
-С.Договор, Н.Основание, О.ОтгрузочныйСФ, Н.Ставка,
-Н.База КАК СтоимостьБезНДС, Н.НДС КАК СуммаНДС, Н.База+Н.НДС КАК СтоимостьСНДС,
-"Российский рубль, 643" КАК Валюта,
+С.Договор, Н.Основание, О.ОтгрузочныйСФ, О.НомерСФ КАК НомерОтгрузочногоСФ, О.ДатаСФ КАК ДатаОтгрузочногоСФ, Н.Ставка,
+Н.База КАК СтоимостьБезНДС, Н.НДС КАК СуммаНДС, ВЫБОР КОГДА Н.ВидСобытия В ("КнигаПокупокЗачетАванса", "КнигаПокупокВозвратАванса") ТОГДА ВЫРАЗИТЬ(Н.СчетФактура КАК Документ.СчетФактураАвансовый).СуммаСНДС ИНАЧЕ Н.База+Н.НДС КОНЕЦ КАК СтоимостьСНДС,
+ВЫБОР КОГДА Н.ВидСобытия="КнигаПокупокВозвратАванса" ТОГДА Н.Основание.Номер ИНАЧЕ "" КОНЕЦ КАК НомерОплаты,
+ВЫБОР КОГДА Н.ВидСобытия="КнигаПокупокВозвратАванса" ТОГДА Н.Основание.Дата ИНАЧЕ NULL КОНЕЦ КАК ДатаОплаты,
+"" КАК Валюта,
 "" КАК ИсправлениеСФ, "" КАК ИсправлениеКорректировки,
 "" КАК Посредник, "" КАК ИННКПППосредника,
 "" КАК КодВидаТовара, "" КАК ДекларацияТовара,
@@ -253,6 +319,143 @@
 ГДЕ Н.Организация=&amp;Организация И Н.Активность И Н.Период МЕЖДУ &amp;НачалоПериода И &amp;КонецПериода
 И Н.ВидСобытия В ("КнигаПокупокВходной", "КнигаПокупокВозврат", "КнигаПокупокЗачетАванса", "КнигаПокупокВозвратАванса")</query>
 	</dataSet>
+	<calculatedField>
+		<dataPath>НомерЗаписи</dataPath>
+		<expression>""</expression>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>1. № п/п</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:string</v8:Type>
+			<v8:StringQualifiers>
+				<v8:Length>1000</v8:Length>
+				<v8:AllowedLength>Variable</v8:AllowedLength>
+			</v8:StringQualifiers>
+		</valueType>
+	</calculatedField>
+	<calculatedField>
+		<dataPath>РеквизитыСФ</dataPath>
+		<expression>ВЫБОР КОГДА ЕСТЬNULL(НомерСФ, "") = "" ТОГДА "" ИНАЧЕ НомерСФ + " от " + Формат(ДатаСФ, "ДФ=dd.MM.yyyy") КОНЕЦ</expression>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>3. Номер и дата счета-фактуры продавца</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:string</v8:Type>
+			<v8:StringQualifiers>
+				<v8:Length>1000</v8:Length>
+				<v8:AllowedLength>Variable</v8:AllowedLength>
+			</v8:StringQualifiers>
+		</valueType>
+	</calculatedField>
+	<calculatedField>
+		<dataPath>РеквизитыКСФ</dataPath>
+		<expression>ВЫБОР КОГДА ЕСТЬNULL(НомерКорректировочногоСФ, "") = "" ТОГДА "" ИНАЧЕ НомерКорректировочногоСФ + " от " + Формат(ДатаКорректировочногоСФ, "ДФ=dd.MM.yyyy") КОНЕЦ</expression>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>5. Номер и дата корректировочного счета-фактуры</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:string</v8:Type>
+			<v8:StringQualifiers>
+				<v8:Length>1000</v8:Length>
+				<v8:AllowedLength>Variable</v8:AllowedLength>
+			</v8:StringQualifiers>
+		</valueType>
+	</calculatedField>
+	<calculatedField>
+		<dataPath>ИННКППКонтрагента</dataPath>
+		<expression>ЕСТЬNULL(ИННКонтрагента, "") + ВЫБОР КОГДА ЕСТЬNULL(КППКонтрагента, "") = "" ТОГДА "" ИНАЧЕ "/" + КППКонтрагента КОНЕЦ</expression>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>10. ИНН/КПП продавца</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:string</v8:Type>
+			<v8:StringQualifiers>
+				<v8:Length>1000</v8:Length>
+				<v8:AllowedLength>Variable</v8:AllowedLength>
+			</v8:StringQualifiers>
+		</valueType>
+	</calculatedField>
+	<calculatedField>
+		<dataPath>РеквизитыОплаты</dataPath>
+		<expression>ВЫБОР КОГДА ЕСТЬNULL(НомерОплаты, "") = "" ТОГДА "" ИНАЧЕ НомерОплаты + " от " + Формат(ДатаОплаты, "ДФ=dd.MM.yyyy") КОНЕЦ</expression>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>7. Номер и дата документа об оплате</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:string</v8:Type>
+			<v8:StringQualifiers>
+				<v8:Length>1000</v8:Length>
+				<v8:AllowedLength>Variable</v8:AllowedLength>
+			</v8:StringQualifiers>
+		</valueType>
+	</calculatedField>
+	<calculatedField>
+		<dataPath>РеквизитыОтгрузочногоСФ</dataPath>
+		<expression>ВЫБОР КОГДА ВидСобытия = "КнигаПокупокЗачетАванса" И ЕСТЬNULL(НомерОтгрузочногоСФ, "") &lt;&gt; "" ТОГДА НомерОтгрузочногоСФ + " от " + Формат(ДатаОтгрузочногоСФ, "ДФ=dd.MM.yyyy") ИНАЧЕ "" КОНЕЦ</expression>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>7а. Номер и дата счета-фактуры при отгрузке в счет аванса</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:string</v8:Type>
+			<v8:StringQualifiers>
+				<v8:Length>1000</v8:Length>
+				<v8:AllowedLength>Variable</v8:AllowedLength>
+			</v8:StringQualifiers>
+		</valueType>
+	</calculatedField>
+	<calculatedField>
+		<dataPath>СтоимостьВИностраннойВалюте</dataPath>
+		<expression>NULL</expression>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>13а. Стоимость продаж с НДС в валюте счета-фактуры</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:decimal</v8:Type>
+			<v8:NumberQualifiers>
+				<v8:Digits>18</v8:Digits>
+				<v8:FractionDigits>2</v8:FractionDigits>
+				<v8:AllowedSign>Any</v8:AllowedSign>
+			</v8:NumberQualifiers>
+		</valueType>
+	</calculatedField>
+	<calculatedField>
+		<dataPath>ДатаПринятияНаУчетТекст</dataPath>
+		<expression>ВЫБОР КОГДА ДатаПринятияНаУчет ЕСТЬ NULL ТОГДА "" ИНАЧЕ Формат(ДатаПринятияНаУчет, "ДФ=dd.MM.yyyy") КОНЕЦ</expression>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>8. Дата принятия на учет</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:string</v8:Type>
+			<v8:StringQualifiers>
+				<v8:Length>10</v8:Length>
+				<v8:AllowedLength>Variable</v8:AllowedLength>
+			</v8:StringQualifiers>
+		</valueType>
+	</calculatedField>
 	<totalField>
 		<dataPath>СтоимостьБезНДС</dataPath>
 		<expression>Сумма(СтоимостьБезНДС)</expression>
@@ -273,7 +476,7 @@
 				<v8:DateFractions>DateTime</v8:DateFractions>
 			</v8:DateQualifiers>
 		</valueType>
-		<value xsi:type="xs:dateTime">2026-01-01T00:00:00</value>
+		<value xsi:type="xs:dateTime">2026-04-01T00:00:00</value>
 		<useRestriction>false</useRestriction>
 	</parameter>
 	<parameter>
@@ -284,7 +487,7 @@
 				<v8:DateFractions>DateTime</v8:DateFractions>
 			</v8:DateQualifiers>
 		</valueType>
-		<value xsi:type="xs:dateTime">2026-12-31T23:59:59</value>
+		<value xsi:type="xs:dateTime">2026-06-30T23:59:59</value>
 		<useRestriction>false</useRestriction>
 	</parameter>
 	<parameter>
@@ -308,79 +511,88 @@
 		<dcsset:presentation xsi:type="v8:LocalStringType">
 			<v8:item>
 				<v8:lang>ru</v8:lang>
-				<v8:content>КнигаПокупок — поддерживаемые операции 2026</v8:content>
+				<v8:content>Книга покупок</v8:content>
 			</v8:item>
 		</dcsset:presentation>
 		<dcsset:settings xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows">
 			<dcsset:selection>
 				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>НомерЗаписи</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
 					<dcsset:field>КодВидаОперации</dcsset:field>
 				</dcsset:item>
 				<dcsset:item xsi:type="dcsset:SelectedItemField">
-					<dcsset:field>НомерСФ</dcsset:field>
-				</dcsset:item>
-				<dcsset:item xsi:type="dcsset:SelectedItemField">
-					<dcsset:field>ДатаСФ</dcsset:field>
-				</dcsset:item>
-				<dcsset:item xsi:type="dcsset:SelectedItemField">
-					<dcsset:field>Контрагент</dcsset:field>
-				</dcsset:item>
-				<dcsset:item xsi:type="dcsset:SelectedItemField">
-					<dcsset:field>ИННКонтрагента</dcsset:field>
-				</dcsset:item>
-				<dcsset:item xsi:type="dcsset:SelectedItemField">
-					<dcsset:field>КППКонтрагента</dcsset:field>
-				</dcsset:item>
-				<dcsset:item xsi:type="dcsset:SelectedItemField">
-					<dcsset:field>СтоимостьБезНДС</dcsset:field>
-				</dcsset:item>
-				<dcsset:item xsi:type="dcsset:SelectedItemField">
-					<dcsset:field>Ставка</dcsset:field>
-				</dcsset:item>
-				<dcsset:item xsi:type="dcsset:SelectedItemField">
-					<dcsset:field>СуммаНДС</dcsset:field>
-				</dcsset:item>
-				<dcsset:item xsi:type="dcsset:SelectedItemField">
-					<dcsset:field>СтоимостьСНДС</dcsset:field>
-				</dcsset:item>
-				<dcsset:item xsi:type="dcsset:SelectedItemField">
-					<dcsset:field>Валюта</dcsset:field>
-				</dcsset:item>
-				<dcsset:item xsi:type="dcsset:SelectedItemField">
-					<dcsset:field>ОтгрузочныйСФ</dcsset:field>
-				</dcsset:item>
-				<dcsset:item xsi:type="dcsset:SelectedItemField">
-					<dcsset:field>НомерКорректировочногоСФ</dcsset:field>
-				</dcsset:item>
-				<dcsset:item xsi:type="dcsset:SelectedItemField">
-					<dcsset:field>ДатаКорректировочногоСФ</dcsset:field>
+					<dcsset:field>РеквизитыСФ</dcsset:field>
 				</dcsset:item>
 				<dcsset:item xsi:type="dcsset:SelectedItemField">
 					<dcsset:field>ИсправлениеСФ</dcsset:field>
 				</dcsset:item>
 				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>РеквизитыКСФ</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
 					<dcsset:field>ИсправлениеКорректировки</dcsset:field>
 				</dcsset:item>
 				<dcsset:item xsi:type="dcsset:SelectedItemField">
-					<dcsset:field>ДатаПринятияНаУчет</dcsset:field>
+					<dcsset:field>РеквизитыОплаты</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>РеквизитыОтгрузочногоСФ</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ДатаПринятияНаУчетТекст</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Контрагент</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ИННКППКонтрагента</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Посредник</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ИННКПППосредника</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Валюта</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>СтоимостьСНДС</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>СуммаНДС</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ДекларацияТовара</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>КодЕдиницыПрослеживаемости</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>КоличествоПрослеживаемости</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>СтоимостьПрослеживаемости</dcsset:field>
 				</dcsset:item>
 			</dcsset:selection>
 			<dcsset:dataParameters>
 				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
 					<dcscor:parameter>НачалоПериода</dcscor:parameter>
-					<dcscor:value xsi:type="xs:dateTime">2026-01-01T00:00:00</dcscor:value>
-					<dcsset:userSettingID>b31d5200-858b-4694-882b-5c60faf7371a</dcsset:userSettingID>
+					<dcscor:value xsi:type="xs:dateTime">2026-04-01T00:00:00</dcscor:value>
+					<dcsset:userSettingID>38a523b8-4466-4f5d-a7eb-330cceb4a326</dcsset:userSettingID>
 				</dcscor:item>
 				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
 					<dcscor:parameter>КонецПериода</dcscor:parameter>
-					<dcscor:value xsi:type="xs:dateTime">2026-12-31T23:59:59</dcscor:value>
-					<dcsset:userSettingID>1028218a-93fc-4b28-ba8c-45cf7f2a1606</dcsset:userSettingID>
+					<dcscor:value xsi:type="xs:dateTime">2026-06-30T23:59:59</dcscor:value>
+					<dcsset:userSettingID>a2c112b8-369b-40f5-9910-2b9a437f8a45</dcsset:userSettingID>
 				</dcscor:item>
 				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
 					<dcscor:use>false</dcscor:use>
 					<dcscor:parameter>Организация</dcscor:parameter>
 					<dcscor:value xsi:nil="true"/>
-					<dcsset:userSettingID>bf4a5141-9259-490e-8473-b3fd0fdb48af</dcsset:userSettingID>
+					<dcsset:userSettingID>0b2b2bfa-992a-4f32-85d4-7d4b06325727</dcsset:userSettingID>
 				</dcscor:item>
 			</dcsset:dataParameters>
 			<dcsset:order>
@@ -393,30 +605,39 @@
 					<dcsset:orderType>Asc</dcsset:orderType>
 				</dcsset:item>
 			</dcsset:order>
+			<dcsset:outputParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>Заголовок</dcscor:parameter>
+					<dcscor:value xsi:type="v8:LocalStringType"/>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>ВыводитьЗаголовок</dcscor:parameter>
+					<dcscor:value xsi:type="dcsset:DataCompositionTextOutputType">DontOutput</dcscor:value>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>Шрифт</dcscor:parameter>
+					<dcscor:value xsi:type="v8ui:Font" faceName="Arial" height="8"/>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>ВертикальноеРасположениеОбщихИтогов</dcscor:parameter>
+					<dcscor:value xsi:type="dcscor:DataCompositionTotalPlacement">End</dcscor:value>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>ВыводитьПараметрыДанных</dcscor:parameter>
+					<dcscor:value xsi:type="dcsset:DataCompositionTextOutputType">DontOutput</dcscor:value>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>ВыводитьОтбор</dcscor:parameter>
+					<dcscor:value xsi:type="dcsset:DataCompositionTextOutputType">DontOutput</dcscor:value>
+				</dcscor:item>
+			</dcsset:outputParameters>
 			<dcsset:item xsi:type="dcsset:StructureItemGroup">
-				<dcsset:groupItems>
-					<dcsset:item xsi:type="dcsset:GroupItemField">
-						<dcsset:field>Организация</dcsset:field>
-						<dcsset:groupType>Items</dcsset:groupType>
-						<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
-						<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
-						<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
-					</dcsset:item>
-				</dcsset:groupItems>
 				<dcsset:order>
 					<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
 				</dcsset:order>
 				<dcsset:selection>
 					<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
 				</dcsset:selection>
-				<dcsset:item xsi:type="dcsset:StructureItemGroup">
-					<dcsset:order>
-						<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
-					</dcsset:order>
-					<dcsset:selection>
-						<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
-					</dcsset:selection>
-				</dcsset:item>
 			</dcsset:item>
 		</dcsset:settings>
 	</settingsVariant>

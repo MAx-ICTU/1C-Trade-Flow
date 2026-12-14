@@ -17,5 +17,6 @@
     "НДС: Number(18,2)",
     "Себестоимость: Number(18,2)"
   ],
+  "attributes": [],
   "registerType": "Turnovers"
 }

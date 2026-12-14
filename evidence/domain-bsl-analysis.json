@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-05",
+  "kind": "Static diagnostics after peer review; not runtime test acceptance",
+  "modules": [
+    {
+      "module": "ЗащитаЗаписи",
+      "diagnosticsCount": 18,
+      "severityCounts": {
+        "Warning": 13,
+        "Information": 3,
+        "Hint": 2
+      },
+      "queryParseWarnings": []
+    },
+    {
+      "module": "ТорговыеОперации",
+      "diagnosticsCount": 40,
+      "severityCounts": {
+        "Warning": 26,
+        "Information": 11,
+        "Hint": 3
+      },
+      "queryParseWarnings": []
+    },
+    {
+      "module": "БухгалтерскийУчет",
+      "diagnosticsCount": 5,
+      "severityCounts": {
+        "Warning": 3,
+        "Information": 2
+      },
+      "queryParseWarnings": []
+    },
+    {
+      "module": "НалоговыйУчетТорговли",
+      "diagnosticsCount": 23,
+      "severityCounts": {
+        "Warning": 18,
+        "Information": 4,
+        "Hint": 1
+      },
+      "queryParseWarnings": [
+        {
+          "range": {
+            "startLine": 214,
+            "startCharacter": 27,
+            "endLine": 214,
+            "endCharacter": 63
+          },
+          "severity": "Warning",
+          "code": "QueryParseError",
+          "source": "bsl-language-server",
+          "message": "Текст запроса должен быть корректным и открываться конструктором запросов"
+        }
+      ]
+    }
+  ]
+}

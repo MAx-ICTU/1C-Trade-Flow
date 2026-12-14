@@ -112,7 +112,8 @@ registers = {
     'РаспределениеОплат': (settle + ['Платеж: ' + ref, 'ОснованиеРасчетов: ' + ref],
                           ['Сумма: Number(18,2)', 'СуммаАванса: Number(18,2)', 'НДСАванса: Number(18,2)'], 'Balance')}
 for name, (dimensions, resources, kind) in registers.items():
-    add('AccumulationRegister', name, dimensions=dimensions, resources=resources, registerType=kind)
+    attributes = ['НалоговыйПериод: Date', 'ДополнительныйЛист: Boolean', 'НомерДополнительногоЛиста: Number(6,0)'] if name == 'НДС' else []
+    add('AccumulationRegister', name, dimensions=dimensions, resources=resources, attributes=attributes, registerType=kind)
 
 info = {
     'СтавкиНалогов': (['ВидНалога: String(30)'], ['Ставка: Number(5,2)'], 'Day'),
@@ -148,7 +149,8 @@ for name in docnames:
              'ВозвратПокупателя':['Document.РеализацияТоваров'], 'СчетФактураВыданный':['Document.РеализацияТоваров'],
              'СчетФактураПолученный':['Document.ПоступлениеТоваров'], 'СчетФактураАвансовый':['Document.ПоступлениеДенег'],
              'СчетФактураКорректировочный':['Document.ВозвратПокупателя'], 'ПоступлениеДенег':['Document.РеализацияТоваров']}
-    add('Document', name, attributes=common, tabularSections=sections, registerRecords=records, basedOn=based.get(name, []),
+    document_attributes = common + (['НомерДокументаСогласования: String(40)', 'ДатаДокументаСогласования: Date'] if name == 'СчетФактураКорректировочный' else [])
+    add('Document', name, attributes=document_attributes, tabularSections=sections, registerRecords=records, basedOn=based.get(name, []),
         numerator='DocumentNumerator.СчетаФактурыПродаж' if name in seller_invoices else '',
         postInPrivilegedMode=True, unpostInPrivilegedMode=True)
 

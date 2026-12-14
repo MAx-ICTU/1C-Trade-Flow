@@ -47,7 +47,10 @@
         ],
         "dataParameters": "auto",
         "filter": [],
-        "structure": "Организация > details"
+        "structure": "Организация > details",
+        "outputParameters": {
+          "Заголовок": "Расчёт НДС"
+        }
       }
     }
   ]

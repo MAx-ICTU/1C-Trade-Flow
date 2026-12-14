@@ -11,5 +11,6 @@
     "Расход: Number(18,2)",
     "Налог: Number(18,2)"
   ],
+  "attributes": [],
   "registerType": "Turnovers"
 }

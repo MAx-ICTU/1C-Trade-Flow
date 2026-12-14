@@ -57,7 +57,10 @@
         ],
         "dataParameters": "auto",
         "filter": [],
-        "structure": "Организация > Контрагент > Договор > details"
+        "structure": "Организация > Контрагент > Договор > details",
+        "outputParameters": {
+          "Заголовок": "Взаиморасчёты"
+        }
       }
     }
   ]

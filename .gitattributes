@@ -7,3 +7,4 @@
 *.png binary
 /evidence/*.txt -text
 /evidence/*.json -text
+/evidence/sources/* -text

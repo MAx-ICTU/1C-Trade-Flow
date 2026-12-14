@@ -1,0 +1,67 @@
+{
+"schema": "trade-flow-tests-v1",
+"checks": [
+{
+"id": "T26-stock-qty",
+"status": "PASS",
+"expected": 16,
+"actual": 16
+},
+{
+"id": "T26-stock-cost",
+"status": "PASS",
+"expected": 1920,
+"actual": 1920
+},
+{
+"id": "T26-reserve",
+"status": "PASS",
+"expected": 0,
+"actual": 0
+},
+{
+"id": "T26-debt",
+"status": "PASS",
+"expected": 244,
+"actual": 244
+},
+{
+"id": "T26-revenue",
+"status": "PASS",
+"expected": 800,
+"actual": 800
+},
+{
+"id": "T26-cost",
+"status": "PASS",
+"expected": 480,
+"actual": 480
+},
+{
+"id": "T26-profit",
+"status": "PASS",
+"expected": 320,
+"actual": 320
+},
+{
+"id": "T26-vat",
+"status": "PASS",
+"expected": 176,
+"actual": 176
+},
+{
+"id": "T17-inventory-ledger",
+"status": "PASS",
+"expected": 2720,
+"actual": 2720
+},
+{
+"id": "T18-seller-invoice-numbers-unique",
+"status": "PASS",
+"expected": 0,
+"actual": 0
+}
+],
+"total": 10,
+"failed": 0
+}

@@ -1,15 +1,10 @@
 {
   "columns": 10,
-  "page": "A4-landscape",
+  "page": "1185",
   "columnWidths": {
-    "1": "0.4x",
-    "2": "4x",
-    "3": "0.6x",
-    "4": "0.6x",
-    "5": "0.8x",
-    "6": "0.9x",
-    "7": "0.7x",
-    "8-10": "1x"
+    "1-2": "0.9x",
+    "3-6": "2.2x",
+    "7-10": "1.5x"
   },
   "fonts": {
     "default": {
@@ -23,7 +18,7 @@
     },
     "title": {
       "face": "Arial",
-      "size": 14,
+      "size": 12,
       "bold": true
     }
   },
@@ -51,17 +46,23 @@
     "money": {
       "border": "Solid",
       "horizontalAlignment": "Right",
-      "format": "ЧЦ=15;ЧДЦ=2"
+      "format": "ЧЦ=15;ЧДЦ=2",
+      "textPlacement": "Block",
+      "verticalAlignment": "Top"
     },
     "quantity": {
       "border": "Solid",
       "horizontalAlignment": "Right",
-      "format": "ЧЦ=15;ЧДЦ=3"
+      "format": "ЧЦ=15;ЧДЦ=3",
+      "textPlacement": "Block",
+      "verticalAlignment": "Top"
     },
     "price": {
       "border": "Solid",
       "horizontalAlignment": "Right",
-      "format": "ЧЦ=15;ЧДЦ=4"
+      "format": "ЧЦ=15;ЧДЦ=4",
+      "textPlacement": "Block",
+      "verticalAlignment": "Top"
     },
     "total": {
       "font": "bold",
@@ -71,7 +72,11 @@
     }
   },
   "footer": {
-    "center": "Стр. [&НомерСтраницы] из [&СтраницВсего]"
+    "center": "Стр. [&НомерСтраницы] из [&СтраницВсего]",
+    "font": "default",
+    "show": true,
+    "startPage": 1,
+    "verticalAlignment": "Center"
   },
   "printSettings": {
     "pageOrientation": "Landscape",
@@ -79,14 +84,14 @@
     "leftMargin": 500,
     "rightMargin": 500,
     "topMargin": 500,
-    "bottomMargin": 500
+    "bottomMargin": 1200,
+    "footerSize": 800
   },
   "areas": [
     {
       "name": "Заголовок",
       "rows": [
         {
-          "height": 26,
           "cells": [
             {
               "col": 1,
@@ -97,7 +102,6 @@
           ]
         },
         {
-          "height": 20,
           "cells": [
             {
               "col": 1,
@@ -108,7 +112,6 @@
           ]
         },
         {
-          "height": 20,
           "cells": [
             {
               "col": 1,
@@ -124,7 +127,6 @@
       "name": "ШапкаТаблицы",
       "rows": [
         {
-          "height": 32,
           "rowStyle": "header",
           "cells": [
             {
@@ -187,7 +189,6 @@
       "name": "Итого",
       "rows": [
         {
-          "height": 24,
           "cells": [
             {
               "col": 1,
@@ -198,7 +199,6 @@
           ]
         },
         {
-          "height": 20,
           "cells": [
             {
               "col": 1,
@@ -214,7 +214,6 @@
       "name": "Подписи",
       "rows": [
         {
-          "height": 20,
           "cells": [
             {
               "col": 1,
@@ -225,7 +224,6 @@
           ]
         },
         {
-          "height": 20,
           "cells": [
             {
               "col": 1,
